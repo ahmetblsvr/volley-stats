@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SetLine — Vodafone Sultanlar Ligi ve SMS Grup Efeler Ligi fikstür, maç sonuçları, puan durumu, detaylı boxscore, pasör asist, 6'lı rotasyon analizi ve momentum istatistikleri.">
+  <meta name="keywords" content="SetLine, Sultanlar Ligi, Efeler Ligi, Voleybol Fikstürü, Maç Sonuçları, VakıfBank, Fenerbahçe, Eczacıbaşı, Galatasaray, Ziraat Bankkart, Halkbank, Boxscore, Rotasyon">
+  <meta name="theme-color" content="#2563EB">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SetLine — Voleybol Fikstür & Detaylı İstatistik Portalı">
+  <meta property="og:description" content="Sultanlar Ligi ve Efeler Ligi maç sonuçları, puan durumu, pasör asist ve oyuncu liderlikleri, 2 takım karşılaştırma, rotasyon analizi ve momentum dalgası.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Ccircle cx='16' cy='13.5' r='7' fill='none' stroke='%23FFFFFF' stroke-width='2.1'/%3E%3Cpath d='M16 6.5c2 2.2 2 11.8 0 14M9.6 12c4.1 1.5 8.7 1.5 12.8 0' fill='none' stroke='%23FFFFFF' stroke-width='1.7' stroke-linecap='round'/%3E%3Cpath d='M7 25h18' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <title>SetLine — Sultanlar Ligi | Fikstür & İstatistikler</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261214b">
+</head>
+<body data-theme="light">
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand" id="brandHomeLink" style="cursor:pointer;" title="SetLine Ana Sayfa">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor" fill-opacity="0.12"></rect>
+            <circle cx="16" cy="13.5" r="7" stroke="currentColor" stroke-width="2.1"></circle>
+            <path d="M16 6.5c2.1 2.3 2.1 11.7 0 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+            <path d="M9.6 12c4.1 1.5 8.7 1.5 12.8 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+            <path d="M7 25h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-wordmark">Set<span class="brand-wordmark-accent">Line</span></span>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="league-switcher" id="leagueSwitcher" role="tablist" aria-label="Lig Seçimi">
+          <button type="button" class="league-switch-btn active" data-league="sultanlar" onclick="switchLeague('sultanlar')">Sultanlar</button>
+          <button type="button" class="league-switch-btn" data-league="efeler" onclick="switchLeague('efeler')">Efeler</button>
+        </div>
+
+        <button id="btnBackToSchedule" class="btn btn-outline" style="display:none;" title="Tüm Fikstüre Dön">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          <span class="back-label-desktop">Lig Fikstürüne Dön</span>
+          <span class="back-label-mobile">Fikstür</span>
+        </button>
+
+        <button id="themeToggle" class="btn-icon" title="Temayı Değiştir">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Top Navigation Bar (Maçlar, Puan durumu, İstatistikler, Takımlar, Oyuncular) -->
+  <nav class="main-top-nav">
+    <div class="main-top-nav-container" id="mainTopNavGroup">
+      <button class="main-nav-btn active" data-main-view="schedule">Maçlar</button>
+      <button class="main-nav-btn" data-main-view="standings">Puan durumu</button>
+      <button class="main-nav-btn" data-main-view="league-stats">İstatistikler</button>
+      <button class="main-nav-btn" data-main-view="teams-dir">Takımlar</button>
+      <button class="main-nav-btn" data-main-view="players-dir">Oyuncular</button>
+    </div>
+  </nav>
+
+  <!-- Main Content Container -->
+  <main class="main-content">
+
+    <!-- ================================================================= -->
+    <!-- VIEW 1: LANDING SCHEDULE & FIXTURE HUB (Default View)            -->
+    <!-- ================================================================= -->
+    <div id="view-schedule" class="view-pane active">
+      
+      <!-- Top Recent Results Score Ticker Bar -->
+      <div class="top-matches-ticker-bar mb-4" id="topMatchesTickerBar">
+        <div class="ticker-label-badge">
+          <span>🏆</span>
+          <span>SON SONUÇLAR</span>
+        </div>
+        <div class="top-matches-ticker-container" id="topMatchesTicker">
+          <!-- Dynamically populated recent match chips -->
+        </div>
+      </div>
+
+      <!-- Hero Banner -->
+      <section class="schedule-hero-banner mb-4">
+        <div class="hero-bg-overlay"></div>
+        <div class="banner-content">
+          <div class="banner-badge-group">
+            <span class="badge badge-league">2026 - 2027 SEZONU</span>
+          </div>
+          <h1 class="banner-title" id="scheduleHeroTitle">Vodafone Sultanlar Ligi Fikstürü & Maç Merkezi</h1>
+          <p class="banner-subtitle">Tüm hafta maçları, maç sonuçları ve detaylı oyuncu analitikleri. Detaylarını incelemek istediğiniz maçı seçin.</p>
+        </div>
+      </section>
+
+      <!-- Fixture Hub Main Navigation Tabs (Sonuçlar vs Gelecek Maçlar) -->
+      <div class="hub-main-tabs" id="hubMainTabGroup">
+        <button class="btn btn-filter active" data-hub-tab="results">
+          <span>🏆</span> <span class="tab-txt-full">Oynanan Maç Sonuçları</span><span class="tab-txt-short">Sonuçlar</span>
+        </button>
+        <button class="btn btn-filter" data-hub-tab="upcoming">
+          <span>📅</span> <span class="tab-txt-full">Gelecek Maçlar (Fikstür)</span><span class="tab-txt-short">Fikstür</span>
+        </button>
+        <button class="btn btn-filter" data-hub-tab="all">
+          <span>🌐</span> <span class="tab-txt-full">Tüm Lig Maçları</span><span class="tab-txt-short">Tümü</span>
+        </button>
+      </div>
+
+      <!-- Fixture Filter & Smart Week Navigator -->
+      <section class="card mb-4 hub-filter-card">
+        <div class="hub-filter-stack">
+          <!-- Search input with instant clear -->
+          <div class="search-input-wrapper hub-search-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" id="hubSearchInput" class="fixture-search-input" placeholder="Takım veya salon ara...">
+            <button type="button" id="hubSearchClear" class="hub-search-clear" style="display:none;" aria-label="Aramayı temizle">&times;</button>
+          </div>
+
+          <!-- Context-Aware Horizontal Week Pills Strip -->
+          <div class="hub-round-nav" aria-label="Hafta Seçimi">
+            <button type="button" class="hub-round-arrow" id="hubRoundPrev" title="Önceki Haftalar" aria-label="Sola kaydır">‹</button>
+            <div class="hub-round-pills" id="hubRoundPills">
+              <!-- Rendered dynamically for active tab -->
+            </div>
+            <button type="button" class="hub-round-arrow" id="hubRoundNext" title="Sonraki Haftalar" aria-label="Sağa kaydır">›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fixture Grid -->
+      <section class="fixture-cards-grid" id="hubFixtureGrid">
+        <!-- Rendered dynamically -->
+      </section>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- VIEW 2: DETAILED MATCH ANALYTICS DASHBOARD                        -->
+    <!-- ================================================================= -->
+    <div id="view-match" class="view-pane">
+      
+      <!-- Match Scoreboard Hero Card -->
+      <section class="scoreboard-hero" id="scoreboardHero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+          <div class="match-meta-bar">
+            <div class="match-meta-group">
+              <span class="badge badge-league" id="metaCompetition">VODAFONE SULTANLAR LİGİ</span>
+              <span class="meta-item" id="metaRound">🏆 1. Hafta</span>
+              <span class="meta-item" id="metaDate">📅 03 Ekim 2026</span>
+            </div>
+            <div class="match-meta-group">
+              <span class="badge badge-tv" id="metaTVChannel">📺 TRT Spor Yıldız</span>
+              <span class="meta-item meta-hall-pill" id="metaHall">📍 VakıfBank Spor Sarayı, İstanbul</span>
+            </div>
+          </div>
+
+          <div class="scoreboard-main">
+            <!-- Home Team -->
+            <div class="team-block home-team" id="homeBlock">
+              <div id="homeTeamLogoContainer" class="team-logo-container"></div>
+              <div class="team-info">
+                <h2 class="team-name" id="homeName">VAKIFBANK</h2>
+                <span class="team-coach" id="homeCoach">Teknik Direktör: Giovanni Guidetti</span>
+              </div>
+              <div class="match-set-score" id="homeSetScore">3</div>
+            </div>
+
+            <div class="score-separator">
+              <span class="vs-text">VS</span>
+              <span class="match-status badge badge-finished">MAÇ SONUCU</span>
+            </div>
+
+            <!-- Away Team -->
+            <div class="team-block away-team" id="awayBlock">
+              <div class="match-set-score" id="awaySetScore">1</div>
+              <div class="team-info align-right">
+                <h2 class="team-name" id="awayName">BEŞİKTAŞ</h2>
+                <span class="team-coach" id="awayCoach">Teknik Direktör: Lorenzo Micelli</span>
+              </div>
+              <div id="awayTeamLogoContainer" class="team-logo-container"></div>
+            </div>
+          </div>
+
+          <!-- Set Breakdowns Row -->
+          <div class="sets-breakdown-card" id="setsBreakdown">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Navigation Tabs -->
+      <nav class="nav-tabs-wrapper">
+        <div class="nav-tabs" role="tablist">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="overview">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+            Genel Bakış
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="boxscore">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path><path d="M3 15h18"></path><path d="M9 3v18"></path></svg>
+            Boxscore
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="rotation">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><line x1="12" y1="4" x2="12" y2="20"></line><circle cx="7" cy="12" r="2"></circle><circle cx="17" cy="12" r="2"></circle></svg>
+            Saha & Rotasyon
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="momentum">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+            Momentum
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="challenges">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            GDS (VAR)
+          </button>
+        </div>
+      </nav>
+
+      <!-- Tab Contents Container -->
+      <div class="tab-content-container">
+
+        <!-- Dynamic Notice Container for Unplayed / Loading States -->
+        <div id="tab-notice" class="tab-pane">
+          <div id="noticeCardContent"></div>
+        </div>
+
+        <!-- TAB 1: OVERVIEW -->
+        <div id="tab-overview" class="tab-pane active">
+          <div class="section-title-wrapper">
+            <h3 class="section-title">Maçın Öne Çıkan Performansları (MVP & Liderler)</h3>
+          </div>
+          <div class="mvp-cards-grid" id="mvpGrid">
+            <!-- Rendered dynamically -->
+          </div>
+
+          <div class="overview-charts-grid">
+            <div class="card glass-card">
+              <div class="card-header">
+                <h3 class="card-title">Takım Karşılaştırma Analizi</h3>
+              </div>
+              <div class="card-body">
+                <div class="chart-container" style="position: relative; height:320px;">
+                  <canvas id="teamComparisonChart"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="card glass-card">
+              <div class="card-header">
+                <h3 class="card-title">Skor Dağılımı ve Sayı Kaynakları</h3>
+              </div>
+              <div class="card-body">
+                <div class="score-source-grid" id="scoreSourceGrid">
+                  <!-- Rendered dynamically -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Advanced Team Analytics Grid (Side-out, Break point, Serve Run, Defense/Dig) -->
+          <div class="card glass-card mt-4" style="margin-top: 1.5rem;">
+            <div class="card-header">
+              <h3 class="card-title">📊 Detaylı Rotasyon, Hücum & Savunma Metrikleri</h3>
+            </div>
+            <div class="card-body">
+              <div class="advanced-metrics-grid" id="advancedMetricsGrid">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: DETAILED BOXSCORE -->
+        <div id="tab-boxscore" class="tab-pane">
+          <div class="boxscore-filter-card">
+            <div class="filter-row-primary">
+              <div class="filter-group">
+                <span class="filter-label">TAKIM:</span>
+                <div class="btn-group" id="teamFilterGroup">
+                  <button class="btn btn-sm btn-filter active" data-filter-team="all">Tüm Takımlar</button>
+                  <button class="btn btn-sm btn-filter" data-filter-team="home" id="btnHomeTeam">Ev Sahibi</button>
+                  <button class="btn btn-sm btn-filter" data-filter-team="away" id="btnAwayTeam">Deplasman</button>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <span class="filter-label">SET FİLTRESİ:</span>
+                <div class="btn-group" id="setFilterGroup">
+                  <button class="btn btn-sm btn-filter active" data-filter-set="all">Maç Geneli</button>
+                  <button class="btn btn-sm btn-filter" data-filter-set="1">Set 1</button>
+                  <button class="btn btn-sm btn-filter" data-filter-set="2">Set 2</button>
+                  <button class="btn btn-sm btn-filter" data-filter-set="3">Set 3</button>
+                  <button class="btn btn-sm btn-filter" data-filter-set="4">Set 4</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="subtabs-wrapper">
+              <button class="subtab-btn active" data-subtab="all">📊 Tüm Detaylar</button>
+              <button class="subtab-btn" data-subtab="attack">⚔️ Hücum Analizi</button>
+              <button class="subtab-btn" data-subtab="serve">🎯 Servis Analizi</button>
+              <button class="subtab-btn" data-subtab="reception">🏐 Manşet / Karşılama</button>
+              <button class="subtab-btn" data-subtab="setting">👐 Pas / Asist</button>
+              <button class="subtab-btn" data-subtab="defense">🛡️ Blok & Savunma</button>
+            </div>
+          </div>
+
+          <div class="boxscore-tables-wrapper" id="boxscoreTablesContainer">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- TAB 3: ROTATION & COURT VIEWER -->
+        <div id="tab-rotation" class="tab-pane">
+          
+          <!-- Rotation Subtab Switcher -->
+          <div class="subtabs-group mb-4" id="rotationSubtabsGroup">
+            <button class="subtab-btn active" id="subtabLineupsBtn" onclick="switchRotationSubtab('lineups')">🏆 Öne Çıkan Takım 6'lıları (Rotasyon Analizi)</button>
+            <button class="subtab-btn" id="subtabCourtBtn" onclick="switchRotationSubtab('court')">🏐 2D Saha Pozisyon Dizilimi</button>
+          </div>
+
+          <!-- SUBPANE 1: 6-PLAYER ROTATION ANALYTICS (DEFAULT) -->
+          <div id="rotation-subpane-lineups">
+            <div class="card mb-4">
+              <div class="card-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+                <div>
+                  <h3 class="card-title">Öne Çıkan Takım 6'lıları (Saha Kadroları)</h3>
+                  <p style="color:var(--text-secondary); font-size:0.82rem; margin-top:0.25rem;">
+                    Sahada birlikte en çok oynayan ve en verimli 6 oyuncu kombinasyonları
+                  </p>
+                </div>
+                <div class="btn-group" id="lineupTeamFilterGroup">
+                  <button class="btn btn-sm btn-filter active" id="btnLineupHome" data-lineup-team="home">Ev Sahibi Takım</button>
+                  <button class="btn btn-sm btn-filter" id="btnLineupAway" data-lineup-team="away">Deplasman Takımı</button>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="ts-lineups-grid mb-4" id="lineupHighlightsGrid">
+                  <!-- Highlight Mini-Court Cards -->
+                </div>
+
+                <div style="border-top:1px solid var(--border-subtle); margin:1.25rem 0 1rem 0; padding-top:1rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+                  <div>
+                    <h4 style="font-family:var(--font-heading); font-size:1rem; color:var(--text-primary); margin-bottom:0.25rem;">Tüm 6'lı Saha Rotasyonu Kadroları</h4>
+                    <p style="color:var(--text-secondary); font-size:0.78rem; margin:0;">Bir kombinasyona tıklayarak detaylı scout raporunu ve ralli akışını görüntüleyebilirsiniz.</p>
+                  </div>
+                  
+                  <div style="display:flex; flex-wrap:wrap; gap:0.65rem; align-items:center;">
+                    <div class="btn-group" id="lineupModeGroup">
+                      <button class="btn btn-sm btn-filter active" data-lineup-mode="summary">Temel Özet</button>
+                      <button class="btn btn-sm btn-filter" data-lineup-mode="scout">Detaylı Scout</button>
+                    </div>
+
+                    <div class="btn-group" id="lineupFilterGroup">
+                      <button class="btn btn-sm btn-filter active" data-lineup-filter="all">Tüm Kadrolar</button>
+                      <button class="btn btn-sm btn-filter" data-lineup-filter="min5">Min 5 Ralli</button>
+                      <button class="btn btn-sm btn-filter" data-lineup-filter="plus">Pozitif Fark (+)</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="lineupCombinationsList" class="ml-combo-list">
+                  <!-- Rendered dynamically -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUBPANE 2: 2D COURT POSITION VIEW (SECONDARY) -->
+          <div id="rotation-subpane-court" style="display:none;">
+            <div class="card mb-4">
+              <div class="court-controls-bar" style="display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1rem;">
+                <div class="set-selector" style="display:flex; align-items:center; gap:0.5rem;">
+                  <label for="courtSetSelect" style="font-size:0.85rem; font-weight:600; color:var(--text-secondary)">Set Seçin:</label>
+                  <select id="courtSetSelect" class="match-select">
+                    <option value="1">1. Set</option>
+                    <option value="2">2. Set</option>
+                    <option value="3">3. Set</option>
+                    <option value="4">4. Set</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="volleyball-court-wrapper">
+                <div class="court-team-header home-court-header" id="courtHomeHeader" style="margin-bottom:0.5rem; text-align:center;">
+                  <h3>EV SAHİBİ</h3>
+                </div>
+
+                <div class="volleyball-court" id="volleyballCourt">
+                  <div class="net-line">
+                    <span class="net-label">NET</span>
+                  </div>
+
+                  <div class="court-half court-home" id="courtHomeHalf">
+                    <div class="zone-grid">
+                      <div class="court-zone zone-4" data-zone="4">
+                        <span class="zone-badge">Z4 (Ön Sol)</span>
+                        <div class="player-card-in-zone" id="zone-home-4">--</div>
+                      </div>
+                      <div class="court-zone zone-3" data-zone="3">
+                        <span class="zone-badge">Z3 (Ön Orta)</span>
+                        <div class="player-card-in-zone" id="zone-home-3">--</div>
+                      </div>
+                      <div class="court-zone zone-2" data-zone="2">
+                        <span class="zone-badge">Z2 (Ön Sağ)</span>
+                        <div class="player-card-in-zone" id="zone-home-2">--</div>
+                      </div>
+                      <div class="court-zone zone-5" data-zone="5">
+                        <span class="zone-badge">Z5 (Arka Sol)</span>
+                        <div class="player-card-in-zone" id="zone-home-5">--</div>
+                      </div>
+                      <div class="court-zone zone-6" data-zone="6">
+                        <span class="zone-badge">Z6 (Arka Orta)</span>
+                        <div class="player-card-in-zone" id="zone-home-6">--</div>
+                      </div>
+                      <div class="court-zone zone-1" data-zone="1">
+                        <span class="zone-badge">Z1 (Servis / Arka Sağ)</span>
+                        <div class="player-card-in-zone" id="zone-home-1">--</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="court-half court-away" id="courtAwayHalf">
+                    <div class="zone-grid">
+                      <div class="court-zone zone-2" data-zone="2">
+                        <span class="zone-badge">Z2 (Ön Sağ)</span>
+                        <div class="player-card-in-zone" id="zone-away-2">--</div>
+                      </div>
+                      <div class="court-zone zone-3" data-zone="3">
+                        <span class="zone-badge">Z3 (Ön Orta)</span>
+                        <div class="player-card-in-zone" id="zone-away-3">--</div>
+                      </div>
+                      <div class="court-zone zone-4" data-zone="4">
+                        <span class="zone-badge">Z4 (Ön Sol)</span>
+                        <div class="player-card-in-zone" id="zone-away-4">--</div>
+                      </div>
+                      <div class="court-zone zone-1" data-zone="1">
+                        <span class="zone-badge">Z1 (Servis / Arka Sağ)</span>
+                        <div class="player-card-in-zone" id="zone-away-1">--</div>
+                      </div>
+                      <div class="court-zone zone-6" data-zone="6">
+                        <span class="zone-badge">Z6 (Arka Orta)</span>
+                        <div class="player-card-in-zone" id="zone-away-6">--</div>
+                      </div>
+                      <div class="court-zone zone-5" data-zone="5">
+                        <span class="zone-badge">Z5 (Arka Sol)</span>
+                        <div class="player-card-in-zone" id="zone-away-5">--</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="court-team-header away-court-header" id="courtAwayHeader" style="margin-top:0.5rem; text-align:center;">
+                  <h3>DEPLASMAN</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- TAB 4: MOMENTUM & RALLY TIMELINE -->
+        <div id="tab-momentum" class="tab-pane">
+          <div class="card glass-card mb-4">
+            <div class="card-header mom-card-header">
+              <div>
+                <h3 class="card-title">📈 Set Momentum & Skor Farkı Dalgası</h3>
+                <span class="mom-header-sub">Skor farkı (+ Ev Sahibi / - Deplasman) — ralli noktalarına dokunarak detayı görün</span>
+              </div>
+              <div class="btn-group" id="momentumSetFilter">
+                <button class="btn btn-sm btn-filter active" data-mset="1">Set 1</button>
+                <button class="btn btn-sm btn-filter" data-mset="2">Set 2</button>
+                <button class="btn btn-sm btn-filter" data-mset="3">Set 3</button>
+                <button class="btn btn-sm btn-filter" data-mset="4">Set 4</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div id="momentumLegendBar" class="mom-legend-bar"></div>
+              <div id="momentumSummaryRow" class="mom-summary-row"></div>
+              <div id="momentumChartBox" class="mom-chart-box">
+                <!-- Interactive SVG Momentum Wave rendered dynamically -->
+              </div>
+              <div id="momentumInspectBar" class="mom-inspect-bar">
+                <!-- Active / hovered rally detail -->
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass-card">
+            <div class="card-header mom-card-header">
+              <h3 class="card-title">🏐 Ralli Ralli Skor Akışı</h3>
+              <div class="btn-group" id="ralliesFilterGroup">
+                <button type="button" class="btn btn-sm btn-filter active" data-rfilter="all">Tümü</button>
+                <button type="button" class="btn btn-sm btn-filter" data-rfilter="runs">🔥 Seriler (3+)</button>
+                <button type="button" class="btn btn-sm btn-filter" data-rfilter="var">🎥 GDS</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rallies-stream-container" id="ralliesStream">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: VIDEO CHALLENGES (VAR) -->
+        <div id="tab-challenges" class="tab-pane">
+          <div class="card glass-card mb-4">
+            <div class="card-header">
+              <h3 class="card-title">Görüntülü Değerlendirme (GDS / VAR) Raporu</h3>
+            </div>
+            <div class="card-body">
+              <div class="challenges-summary-grid" id="challengesSummaryGrid">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass-card">
+            <div class="card-header">
+              <h3 class="card-title">İtiraz Detayları Listesi</h3>
+            </div>
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Set</th>
+                      <th>Rally #</th>
+                      <th>İtiraz Eden Takım</th>
+                      <th>İtiraz Nedeni</th>
+                      <th>Hakem Kararı</th>
+                      <th>Skor Değişimi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="challengesTableBody">
+                    <!-- Rendered dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- VIEW 4: PUAN DURUMU (League Standings Table)                      -->
+    <!-- ================================================================= -->
+    <div id="view-standings" class="view-pane">
+      <div class="card glass-card mb-4">
+        <div class="card-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <h3 class="card-title" id="standingsCardTitle">🏆 Sultanlar Ligi Puan Durumu</h3>
+            <p style="color:var(--text-secondary); font-size:0.85rem; margin-top:0.25rem;">
+              2026-2027 Sezonu Güncel Takım Sıralaması & Averaj Analizi
+            </p>
+          </div>
+          <span class="badge badge-league">3 PUANLI SİSTEM</span>
+        </div>
+        <div class="card-body">
+          <div class="standings-info-banner" style="background:rgba(59,130,246,0.08); border:1px solid rgba(59,130,246,0.2); padding:0.75rem 1.25rem; border-radius:10px; margin-bottom:1.25rem; font-size:0.85rem; color:var(--text-secondary); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem;">
+            <div class="st-info-points">
+              <strong style="color:var(--accent-blue);">🏐 TVF Puanlama:</strong>
+              <span style="margin-left:0.35rem;"><strong>3-0 / 3-1:</strong> 3P | <strong>3-2:</strong> 2P-1P | <strong>0-3 / 1-3:</strong> 0P</span>
+            </div>
+            <span class="st-info-tiebreak" style="font-size:0.78rem; color:var(--text-muted);">Sıralama: 1) Galibiyet 2) Puan 3) Set Averajı</span>
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table standings-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th class="text-left">Takım</th>
+                  <th>O</th>
+                  <th>G</th>
+                  <th>M</th>
+                  <th>Puan</th>
+                  <th>AS</th>
+                  <th>VS</th>
+                  <th>SAV</th>
+                  <th>Son Form</th>
+                </tr>
+              </thead>
+              <tbody id="standingsTableBody">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standings-legend">
+            <span class="sl-item"><span class="sl-dot sl-playoff-top"></span> 1–4. Sıra: Play-off 1-4 (Şampiyonluk & CEV ŞL)</span>
+            <span class="sl-item"><span class="sl-dot sl-playoff-mid"></span> 5–8. Sıra: Play-off 5-8 (Avrupa Kupaları)</span>
+            <span class="sl-item"><span class="sl-dot sl-relegation"></span> 13–14. Sıra: Küme Düşme Hattı</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- VIEW 5: LİG İSTATİSTİKLERİ & LİDERLER (League Statistics & Leaders) -->
+    <!-- ================================================================= -->
+    <div id="view-league-stats" class="view-pane">
+      <div class="card glass-card mb-4 section-header-card">
+        <div class="card-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.85rem; border-bottom:none; padding-bottom:0; margin-bottom:0;">
+          <div>
+            <h3 class="card-title" id="leagueStatsCardTitle">📊 Sultanlar Ligi İstatistik Merkezi</h3>
+            <p class="section-sub-desc" style="color:var(--text-secondary); font-size:0.85rem; margin-top:0.25rem;">
+              Bireysel lig liderlikleri, pasör asist istatistikleri ve 14 takımın karşılaştırmalı performans tablosu
+            </p>
+          </div>
+          <div class="btn-group" id="leagueStatsModeToggle">
+            <button class="btn btn-sm btn-filter active" id="btnLeagueStatsPlayers" onclick="switchLeagueStatsMode('players')">👤 <span class="tab-txt-full">Oyuncu Liderlikleri</span><span class="tab-txt-short">Oyuncular</span></button>
+            <button class="btn btn-sm btn-filter" id="btnLeagueStatsTeams" onclick="switchLeagueStatsMode('teams')">🛡️ <span class="tab-txt-full">Takım Sıralamaları</span><span class="tab-txt-short">Takımlar</span></button>
+            <button class="btn btn-sm btn-filter" id="btnLeagueStatsCompare" onclick="switchLeagueStatsMode('compare')">⚔️ <span class="tab-txt-full">2 Takım Karşılaştır</span><span class="tab-txt-short">Karşılaştır</span></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Player Leaderboard Filters Bar -->
+      <div class="card glass-card mb-4 ls-filter-card" id="leagueStatsFilterBar">
+        <div class="ls-cat-pills" id="lsCategoryPills" role="tablist" aria-label="İstatistik Kategorisi">
+          <button type="button" class="ls-cat-pill active" data-ls-cat="all">Tümü</button>
+          <button type="button" class="ls-cat-pill" data-ls-cat="scoring">🔥 Sayı</button>
+          <button type="button" class="ls-cat-pill" data-ls-cat="setting">👐 Pas / Asist</button>
+          <button type="button" class="ls-cat-pill" data-ls-cat="block">🧱 Blok</button>
+          <button type="button" class="ls-cat-pill" data-ls-cat="serve">⚡ Servis</button>
+          <button type="button" class="ls-cat-pill" data-ls-cat="defense">🛡️ Savunma & Manşet</button>
+          <button type="button" class="ls-cat-pill" data-ls-cat="attack">⚔️ Hücum %</button>
+        </div>
+
+        <div class="ls-controls-row">
+          <select id="lsTeamFilter" class="ls-select" aria-label="Takım Filtresi">
+            <option value="all">🛡️ Tüm Takımlar</option>
+          </select>
+
+          <select id="lsTeam2Filter" class="ls-select" aria-label="2. Takım Karşılaştır" style="display:none;">
+            <option value="all">➕ 2. Takım Ekle...</option>
+          </select>
+
+          <select id="lsPosFilter" class="ls-select" aria-label="Mevki Filtresi">
+            <option value="all">👤 Tüm Mevkiler</option>
+            <option value="Smaçör">Smaçör (OH)</option>
+            <option value="Pasör Çaprazı">Pasör Çaprazı (OPP)</option>
+            <option value="Orta Oyuncu">Orta Oyuncu (MB)</option>
+            <option value="Pasör">Pasör (S)</option>
+            <option value="Libero">Libero (L)</option>
+          </select>
+
+          <select id="lsMinSetsFilter" class="ls-select" aria-label="Minimum Set Filtresi">
+            <option value="0">📊 Min Set: Tümü</option>
+            <option value="10">Min 10 Set</option>
+            <option value="20">Min 20 Set</option>
+            <option value="30">Min 30 Set</option>
+          </select>
+
+          <button type="button" id="lsResetFiltersBtn" class="ls-reset-btn" style="display:none;" onclick="resetLeagueStatsFilters()">
+            🔄 Sıfırla
+          </button>
+        </div>
+
+        <div id="lsActiveFilterStatus" class="ls-active-status" style="display:none;"></div>
+      </div>
+
+      <div class="league-leaders-grid" id="leagueLeadersGrid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem;">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div id="leagueTeamStatsContainer" style="display:none;">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div id="leagueCompareTeamsContainer" style="display:none;">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- VIEW 6: TAKIMLAR REHBERİ (Teams Directory Grid)                   -->
+    <!-- ================================================================= -->
+    <div id="view-teams-dir" class="view-pane">
+      <div class="card glass-card mb-4 section-header-card">
+        <div class="card-header" style="border-bottom:none; padding-bottom:0; margin-bottom:0;">
+          <div>
+            <h3 class="card-title" id="teamsDirCardTitle">🛡️ Vodafone Sultanlar Ligi Kulüpleri (14 Takım)</h3>
+            <p class="section-sub-desc" style="color:var(--text-secondary); font-size:0.85rem; margin-top:0.25rem;">
+              İncelemek istediğiniz takımın profil sayfasına gitmek için karta tıklayın.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="teams-directory-grid" id="teamsDirectoryGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:1.25rem;">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- VIEW 7: OYUNCULAR VERİTABANI (Players Directory & Search)         -->
+    <!-- ================================================================= -->
+    <div id="view-players-dir" class="view-pane">
+      <!-- Players Hero Banner -->
+      <section class="schedule-hero-banner mb-4">
+        <div class="hero-bg-overlay"></div>
+        <div class="banner-content">
+          <div class="banner-badge-group">
+            <span class="badge badge-league" id="playersLeagueBadge">VODAFONE SULTANLAR LİGİ</span>
+            <span class="badge badge-finished" id="totalPlayersBadge">200+ Oyuncu</span>
+          </div>
+          <h1 class="banner-title">Oyuncu Performans & İstatistik Portalı</h1>
+          <p class="banner-subtitle">Tüm oyuncuların canlı performans kartları, skor liderlikleri, mevki filtreleri ve detaylı istatistik tabloları.</p>
+        </div>
+      </section>
+
+      <!-- Leaders Spotlight Grid (🔥 Sayı, 🧱 Blok, ⚡ Ace Liderleri) -->
+      <div class="mvp-cards-grid players-spotlight-grid mb-4" id="playersSpotlightGrid">
+        <!-- Dynamically rendered top 4 leader spotlight cards -->
+      </div>
+
+      <!-- Controls & Filter Bar -->
+      <section class="card glass-card mb-4 players-filter-card" style="padding: 1rem 1.25rem;">
+        <div class="players-filter-bar" style="display:flex; gap:0.85rem; flex-wrap:wrap; align-items:center; justify-content:space-between;">
+          
+          <!-- Search input -->
+          <div class="search-input-wrapper" style="flex:1; min-width:220px; max-width:380px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" id="leaguePlayerSearchInput" class="fixture-search-input" placeholder="Oyuncu Adı veya Forma No Ara...">
+          </div>
+
+          <!-- Position Filter Select -->
+          <div class="filter-group">
+            <label for="leaguePlayerPosSelect" class="filter-label">Mevki:</label>
+            <select id="leaguePlayerPosSelect" class="hub-round-select" style="min-width:140px;">
+              <option value="all">🌐 Tüm Mevkiler</option>
+              <option value="Smaçör">Smaçör (OH)</option>
+              <option value="Pasör Çaprazı">Pasör Çaprazı (OPP)</option>
+              <option value="Orta Oyuncu">Orta Oyuncu (MB)</option>
+              <option value="Pasör">Pasör (Setter)</option>
+              <option value="Libero">Libero (L)</option>
+            </select>
+          </div>
+
+          <!-- Team Filter Select -->
+          <div class="filter-group">
+            <label for="leaguePlayerTeamSelect" class="filter-label">Takım:</label>
+            <select id="leaguePlayerTeamSelect" class="hub-round-select" style="min-width:150px;">
+              <option value="all">🛡️ Tüm Takımlar</option>
+            </select>
+          </div>
+
+          <!-- View Mode Toggle Buttons (Kartlar vs Tablo) -->
+          <div class="btn-group" id="playerViewModeToggle">
+            <button class="btn btn-filter active" id="btnPlayerViewCards" title="Kart Görünümü">
+              🎴 Kartlar
+            </button>
+            <button class="btn btn-filter" id="btnPlayerViewTable" title="Detaylı Tablo Görünümü">
+              📊 Tablo
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Player Cards Grid View Container (Default) -->
+      <div id="playersCardsViewContainer" class="players-cards-grid mb-4">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <!-- Player Table View Container (Togglable) -->
+      <div id="playersTableViewContainer" class="card glass-card mb-4" style="display:none;">
+        <div class="card-body">
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr style="user-select:none;">
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('shirt')" title="Forma No'ya Göre Sırala">Forma ↕</th>
+                  <th class="text-left" style="cursor:pointer;" onclick="sortLeaguePlayersTable('name')" title="Oyuncu Adına Göre Sırala">Oyuncu Adı ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('teamCode')" title="Takıma Göre Sırala">Takım ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('position')" title="Mevkiye Göre Sırala">Mevki ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('matches_played')" title="Oynanan Maç Sayısına Göre Sırala">Maç ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('points')" title="Toplam Sayılara Göre Sırala">Sayı ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('wl')" title="Net W/L Katkısına Göre Sırala">W/L (+/-) ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('kill_pct')" title="Hücum Yüzdesine Göre Sırala">Hücum % ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('aces')" title="Ace Sayısına Göre Sırala">Ace ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('blocks')" title="Blok Sayısına Göre Sırala">Blok ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('assists')" title="Pasör Asist Sayısına Göre Sırala">Asist ↕</th>
+                  <th style="cursor:pointer;" onclick="sortLeaguePlayersTable('digs')" title="Savunma (Dig) Sayısına Göre Sırala">Dig ↕</th>
+                  <th style="text-align:center;">İşlem</th>
+                </tr>
+              </thead>
+              <tbody id="leaguePlayersTableBody">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- VIEW 3: DEDICATED TEAM PROFILE DASHBOARD                          -->
+    <!-- ================================================================= -->
+    <div id="view-team" class="view-pane">
+      
+      <!-- Team Profile Hero Banner -->
+      <section class="scoreboard-hero mb-4" id="teamScoreboardHero">
+        <div class="hero-bg-overlay" id="teamHeroOverlay"></div>
+        <div class="hero-content">
+          <div class="match-meta-bar" style="border-bottom:1px solid var(--border-subtle); padding-bottom:0.75rem; margin-bottom:1.25rem;">
+            <div class="match-meta-group">
+              <span class="badge badge-league" id="teamHeroLeagueBadge">SULTANLAR LİGİ KULÜBÜ</span>
+              <span class="badge badge-finished" id="teamProfileCodeBadge">VAK</span>
+            </div>
+            <div class="match-meta-group">
+              <span class="meta-item" id="teamProfileCity">📍 İstanbul</span>
+              <span class="meta-item meta-hall-pill" id="teamProfileHall">🏟️ VakıfBank Spor Sarayı</span>
+            </div>
+          </div>
+
+          <div class="team-hero-body" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.5rem;">
+            <div class="team-hero-identity" style="display:flex; align-items:center; gap:1.25rem;">
+              <div id="teamProfileLogoContainer" class="team-logo-container"></div>
+              <div style="min-width:0;">
+                <h1 class="team-hero-title" style="font-family:var(--font-heading); font-size:2rem; font-weight:900; color:var(--text-primary); margin:0;" id="teamProfileFullName">VakıfBank Spor Kulübü</h1>
+                <p class="team-hero-coach" style="color:var(--text-secondary); font-size:0.9rem; margin-top:0.25rem; font-weight:600;" id="teamProfileCoach">Başantrenör: Giovanni Guidetti</p>
+              </div>
+            </div>
+
+            <div id="teamHeroQuickStats" class="team-hero-kpis" style="display:flex; gap:1rem; flex-wrap:wrap;">
+              <!-- Quick stats rendered dynamically -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team Navigation Bar (Matching User Mockup: Takım, Oyuncular, Maçlar, İstatistikler) -->
+      <div class="team-nav-tabs-wrapper mb-4">
+        <div class="team-nav-tabs" id="teamTabGroup">
+          <button class="team-tab-btn active" data-team-tab="overview">
+            Takım
+          </button>
+          <button class="team-tab-btn" data-team-tab="players">
+            Oyuncular
+          </button>
+          <button class="team-tab-btn" data-team-tab="matches">
+            Maçlar
+          </button>
+          <button class="team-tab-btn" data-team-tab="stats">
+            İstatistikler
+          </button>
+        </div>
+      </div>
+
+      <!-- Team Tab Content Panes -->
+      <div class="team-tab-content-container">
+        <!-- PANE 1: TAKIM (Overview, Bio, Achievements) -->
+        <div id="team-pane-overview" class="team-pane active">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- PANE 2: OYUNCULAR (Squad Roster) -->
+        <div id="team-pane-players" class="team-pane">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- PANE 3: MAÇLAR (Fixtures & Results) -->
+        <div id="team-pane-matches" class="team-pane">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- PANE 4: İSTATİSTİKLER (Season Analytics & Leaders) -->
+        <div id="team-pane-stats" class="team-pane">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- VIEW 8: DEDICATED PLAYER PROFILE PAGE (Oyuncu Detay Sayfası)       -->
+    <!-- ================================================================= -->
+    <div id="view-player" class="view-pane">
+      
+      <!-- Player Profile Hero Banner -->
+      <section class="scoreboard-hero mb-4" id="playerProfileHero">
+        <!-- Rendered dynamically -->
+      </section>
+
+      <!-- Player Content Container -->
+      <div id="playerProfileContent">
+        <!-- Rendered dynamically -->
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Player Detail Modal -->
+  <div class="modal-overlay" id="playerModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-header" id="modalHeader">
+        <!-- Rendered dynamically -->
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Lineup Detail Modal -->
+  <div class="modal-overlay" id="lineupModal" aria-hidden="true">
+    <div class="modal-card" style="max-width:760px;">
+      <button class="modal-close" id="lineupModalClose">&times;</button>
+      <div class="modal-header" id="lineupModalHeader">
+        <!-- Rendered dynamically -->
+      </div>
+      <div class="modal-body" id="lineupModalBody">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Leaderboard Ranking Modal -->
+  <div class="modal-overlay" id="leaderboardModal" aria-hidden="true">
+    <div class="modal-card" style="max-width:880px;">
+      <button class="modal-close" id="leaderboardModalClose">&times;</button>
+      <div class="modal-header" id="leaderboardModalHeader">
+        <!-- Rendered dynamically -->
+      </div>
+      <div class="modal-body" id="leaderboardModalBody">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Player Comparison Modal -->
+  <div class="modal-overlay" id="compareModal" aria-hidden="true">
+    <div class="modal-card" style="max-width:960px;">
+      <button class="modal-close" id="compareModalClose">&times;</button>
+      <div class="modal-header" id="compareModalHeader">
+        <!-- Rendered dynamically -->
+      </div>
+      <div class="modal-body" id="compareModalBody">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <p id="footerBrandText">&copy; 2026 SetLine — Vodafone Sultanlar Ligi & SMS Grup Efeler Ligi İstatistik Portalı</p>
+    </div>
+  </footer>
+
+  <script src="data/sultanlar/embedded_stats.js?v=20261214"></script>
+  <script src="js/app.js?v=20261214e"></script></script>
+</body>
+</html>

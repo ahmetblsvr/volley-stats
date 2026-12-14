@@ -1,0 +1,249 @@
+{
+  "VAKIFBANK": {
+    "name": "VAKIFBANK",
+    "full_name": "VakıfBank Spor Kulübü",
+    "short_name": "VakıfBank",
+    "code": "VAK",
+    "color": "#FFD700",
+    "logo": "assets/logos/vak.png",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "coach": "Giovanni Guidetti",
+    "founded": 1986,
+    "bio": "Türk kadın voleybolunun ve dünya voleybolunun en başarılı kulüplerinden biri olan VakıfBank Spor Kulübü, Uluslararası Voleybol Federasyonu (FIVB) tarafından Dünya Kulüpler Şampiyonası'nı 4 kez kazanan ilk takım olarak tescillenmiştir.",
+    "achievements": [
+      "4x FIVB Dünya Kulüpler Şampiyonu",
+      "6x CEV Şampiyonlar Ligi Şampiyonu",
+      "14x Türkiye Sultanlar Ligi Şampiyonu",
+      "9x Kupa Voley (Türkiye Kupası) Şampiyonu",
+      "5x Şampiyonlar Kupası (Süper Kupa) Şampiyonu"
+    ]
+  },
+  "BEŞİKTAŞ": {
+    "name": "BEŞİKTAŞ",
+    "full_name": "Beşiktaş JK Voleybol",
+    "short_name": "Beşiktaş",
+    "code": "BJK",
+    "color": "#111111",
+    "logo": "assets/logos/bjk.png",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "coach": "Lorenzo Micelli",
+    "founded": 1965,
+    "bio": "Beşiktaş Kadın Voleybol Takımı, Siyah-Beyazlı kulübün köklü voleybol geleneğini Sultanlar Ligi'nde temsil eden, hırslı ve tutkulu taraftar desteğine sahip güzide bir ekiptir.",
+    "achievements": [
+      "1x Balkan Kupası Şampiyonu",
+      "CEV Challenge Cup Yarı Finalisti",
+      "Kupa Voley Yarı Finalisti"
+    ]
+  },
+  "ECZACIBAŞI PERON İSTANBUL": {
+    "name": "ECZACIBAŞI PERON İSTANBUL",
+    "full_name": "Eczacıbaşı Peron İstanbul",
+    "short_name": "Eczacıbaşı",
+    "code": "ECZ",
+    "color": "#FF6600",
+    "logo": "assets/logos/ecz.png",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "coach": "Giulio Cesare Bregoli",
+    "founded": 1966,
+    "bio": "Türk voleybolunun öncüsü kabul edilen Eczacıbaşı Spor Kulübü, 28 Türkiye Lig Şampiyonluğu ile kırılması güç bir rekoru elinde tutmakta ve dünya çapında yıldız oyuncuları kadrosunda barındırmaktadır.",
+    "achievements": [
+      "2x FIVB Dünya Kulüpler Şampiyonu",
+      "1x CEV Şampiyonlar Ligi Şampiyonu",
+      "28x Türkiye Sultanlar Ligi Şampiyonu",
+      "9x Kupa Voley Şampiyonu",
+      "5x Şampiyonlar Kupası Şampiyonu"
+    ]
+  },
+  "FENERBAHÇE MEDICANA": {
+    "name": "FENERBAHÇE MEDICANA",
+    "full_name": "Fenerbahçe Medicana Voleybol",
+    "short_name": "Fenerbahçe",
+    "code": "FB",
+    "color": "#002B66",
+    "logo": "assets/logos/fb.png",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "coach": "Stefano Lavarini",
+    "founded": 1954,
+    "bio": "Sarı Melekler unvanıyla anılan Fenerbahçe Kadın Voleybol Takımı, Dünya Şampiyonluğu ve CEV Şampiyonlar Ligi zaferleriyle Türk spor tarihine damga vurmuş köklü bir dünya markasıdır.",
+    "achievements": [
+      "1x FIVB Dünya Kulüpler Şampiyonu",
+      "1x CEV Şampiyonlar Ligi Şampiyonu",
+      "7x Türkiye Sultanlar Ligi Şampiyonu",
+      "4x Kupa Voley Şampiyonu",
+      "5x Şampiyonlar Kupası Şampiyonu"
+    ]
+  },
+  "GALATASARAY DAIKIN": {
+    "name": "GALATASARAY DAIKIN",
+    "full_name": "Galatasaray Daikin Voleybol",
+    "short_name": "Galatasaray",
+    "code": "GS",
+    "color": "#A90429",
+    "logo": "assets/logos/gs.png",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "coach": "Alberto Bigarelli",
+    "founded": 1922,
+    "bio": "Galatasaray Kadın Voleybol Takımı, Türkiye'nin en eski voleybol şubelerinden biri olarak CEV Kupası finalleri ve ligdeki üst sıra mücadelesiyle camiasını başarıyla temsil etmektedir.",
+    "achievements": [
+      "5x İstanbul Şampiyonluğu",
+      "CEV Kupası Finalisti (2012, 2016)",
+      "CEV Şampiyonlar Ligi 4.'lüğü",
+      "Kupa Voley Finalisti"
+    ]
+  },
+  "TÜRK HAVA YOLLARI": {
+    "name": "TÜRK HAVA YOLLARI",
+    "full_name": "Türk Hava Yolları Spor Kulübü",
+    "short_name": "Türk Hava Yolları",
+    "code": "THY",
+    "color": "#E30613",
+    "logo": "assets/logos/thy.png",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "coach": "Davide Mazzanti",
+    "founded": 1979,
+    "bio": "Türk Hava Yolları Spor Kulübü, son yıllarda Sultanlar Ligi ve Avrupa organizasyonlarında sergilediği istikrarlı performans ve iddalı kadrosu ile dikkat çekmektedir.",
+    "achievements": [
+      "2x Balkan Kupası Şampiyonu",
+      "CEV Challenge Cup Yarı Finalisti",
+      "Sultanlar Ligi 3.'lüğü"
+    ]
+  },
+  "KUZEYBORU": {
+    "name": "KUZEYBORU",
+    "full_name": "Kuzeyboru Spor Kulübü",
+    "short_name": "Kuzeyboru",
+    "code": "KUZ",
+    "color": "#0099FF",
+    "logo": "assets/logos/kuz.png",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "coach": "Lorenzo Pintus",
+    "founded": 2017,
+    "bio": "Aksaray temsilcisi Kuzeyboru, Sultanlar Ligi'nde Ege ve Anadolu voleybolunun yükselen değeri olup ateşli taraftar kitlesi ve Avrupa kupası hedefleriyle öne çıkmaktadır.",
+    "achievements": [
+      "1x Balkan Kupası Şampiyonu (2024)",
+      "Sultanlar Ligi Play-Off 5.'liği"
+    ]
+  },
+  "NİLÜFER BELEDİYESPOR EKER": {
+    "name": "NİLÜFER BELEDİYESPOR EKER",
+    "full_name": "Nilüfer Belediyespor Eker Kulübü",
+    "short_name": "Nilüfer Bld.",
+    "code": "NIL",
+    "color": "#009944",
+    "logo": "assets/logos/nil.png",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "coach": "Gökhan Durmaz",
+    "founded": 1999,
+    "bio": "Bursa temsilcisi Nilüfer Belediyespor, güçlü altyapı organizasyonu ve mücadeleci kadrosuyla Sultanlar Ligi'nde sürekli yer alan köklü kulüplerdendir.",
+    "achievements": [
+      "1x Balkan Kupası Şampiyonu",
+      "CEV Challenge Cup Yarı Finalisti"
+    ]
+  },
+  "ARAS KARGO": {
+    "name": "ARAS KARGO",
+    "full_name": "Aras Kargo Spor Kulübü",
+    "short_name": "Aras Kargo",
+    "code": "ARS",
+    "color": "#E60000",
+    "logo": "assets/logos/ars.png",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "coach": "Suphi Doğancı",
+    "founded": 2023,
+    "bio": "İzmir'i Sultanlar Ligi'nde temsil eden Aras Kargo Spor Kulübü, 1. Lig şampiyonluğunun ardından lige hızlı bir giriş yapan hırslı bir Ege ekibidir.",
+    "achievements": [
+      "2023-2024 Kadınlar 1. Ligi Şampiyonluğu"
+    ]
+  },
+  "ZEREN SPOR": {
+    "name": "ZEREN SPOR",
+    "full_name": "Zeren Spor Kulübü",
+    "short_name": "Zeren Spor",
+    "code": "ZER",
+    "color": "#660099",
+    "logo": "assets/logos/zer.png",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "coach": "Ahmet Can Erşimşek",
+    "founded": 2022,
+    "bio": "Ankara temsilcisi Zeren Spor, güçlü kurumsal desteği ve yıldız transferleri ile Sultanlar Ligi'nde zirve yarışına ortak olmayı hedeflemektedir.",
+    "achievements": [
+      "Kadınlar 1. Ligi Şampiyonluğu ve Sultanlar Ligi'ne Yükselme"
+    ]
+  },
+  "GÖZTEPE YUPPO": {
+    "name": "GÖZTEPE YUPPO",
+    "full_name": "Göztepe Yuppo Spor Kulübü",
+    "short_name": "Göztepe",
+    "code": "GOZ",
+    "color": "#FFCC00",
+    "logo": "assets/logos/goz.png",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "coach": "Radoslav Arsov",
+    "founded": 1925,
+    "bio": "İzmir'in asırlık çınarı Göztepe, kadın voleybol branşındaki büyük taraftar coşkusu ve köklü geleneğiyle ligde heyecan yaratmaktadır.",
+    "achievements": [
+      "Kadınlar 1. Ligi Şampiyonluğu",
+      "Ege Bölgesi Voleybol Dereceleri"
+    ]
+  },
+  "İLBANK": {
+    "name": "İLBANK",
+    "full_name": "İlbank Spor Kulübü",
+    "short_name": "İlbank",
+    "code": "ILB",
+    "color": "#0066CC",
+    "logo": "assets/logos/ilb.png",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "coach": "Mehmet Duygun",
+    "founded": 1995,
+    "bio": "Ankara'nın milli takımlara en çok altyapı oyuncusu kazandıran kulüplerinden İlbank, genç ve dinamik kadro yapısıyla bilinir.",
+    "achievements": [
+      "Kupa Voley Yarı Finalisti",
+      "Kadınlar 1. Ligi Şampiyonlukları"
+    ]
+  },
+  "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR": {
+    "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+    "full_name": "Manisa Büyükşehir Belediye Spor",
+    "short_name": "Manisa Bld.",
+    "code": "MAN",
+    "color": "#008080",
+    "logo": "assets/logos/man.png",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "coach": "Görkem Kazan",
+    "founded": 1994,
+    "bio": "Manisa Büyükşehir Belediye Spor Kulübü, Ege voleybolunun gelişimi ve Sultanlar Ligi kalıcılığı hedefiyle mücadele etmektedir.",
+    "achievements": [
+      "1. Lig Play-Off Şampiyonluğu"
+    ]
+  },
+  "SİNNADA HOTELS AFYON BLD. YÜNTAŞ": {
+    "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+    "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+    "short_name": "Afyon Bld.",
+    "code": "AFY",
+    "color": "#800080",
+    "logo": "assets/logos/afy.png",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "coach": "Gökhan Rahman Çokşen",
+    "founded": 2013,
+    "bio": "Afyonkarahisar kulübü Afyon Bld. Yüntaş, bölgedeki voleybol sevgisini en üst lig seviyesinde yaşatmaktadır.",
+    "achievements": [
+      "1. Lig Şampiyonluğu"
+    ]
+  }
+}

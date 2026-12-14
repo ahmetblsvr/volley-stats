@@ -1,0 +1,4846 @@
+[
+  {
+    "match_id": 2585654,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "4 Ekim 2026, Pazar",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-12",
+      "25-17",
+      "25-14"
+    ],
+    "stats_file": "data/match_2585654_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2585652,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "4 Ekim 2026, Pazar",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "25-19",
+      "23-25",
+      "25-23",
+      "13-15"
+    ],
+    "stats_file": "data/match_2585652_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2585656,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "4 Ekim 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-16",
+      "25-20",
+      "25-20"
+    ],
+    "stats_file": "data/match_2585656_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2585653,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "4 Ekim 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "İlbank",
+      "code": "İLB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "Göztepe",
+      "code": "GÖZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "25-22",
+      "25-27",
+      "25-17"
+    ],
+    "stats_file": "data/match_2585653_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2585655,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "4 Ekim 2026, Pazar",
+    "time": "19:00",
+    "tv_channel": "TRT Spor",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "23-25",
+      "19-25",
+      "25-23",
+      "25-22",
+      "15-13"
+    ],
+    "stats_file": "data/match_2585655_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587683,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "turquoise",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "periwinkle",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "25-15",
+      "17-25",
+      "25-20"
+    ],
+    "stats_file": "data/match_2587683_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587680,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "iris",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "charcoal",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "18-25",
+      "18-25",
+      "20-25"
+    ],
+    "stats_file": "data/match_2587680_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587682,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "cadmiumOrange",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "scarlet",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-14",
+      "25-16",
+      "25-17"
+    ],
+    "stats_file": "data/match_2587682_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587681,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "violet",
+      "logo": "assets/logos/zer.png",
+      "coach": "Ahmet Can Ersimsek"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "scarlet",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "28-30",
+      "25-21",
+      "32-30",
+      "25-21"
+    ],
+    "stats_file": "data/match_2587681_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587685,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "scarlet",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "charcoal",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "22-25",
+      "19-25"
+    ],
+    "stats_file": "data/match_2587685_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587686,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "charcoal",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem Kazan"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "scarlet",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo  Pıntus"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-18",
+      "26-29",
+      "25-21",
+      "25-22"
+    ],
+    "stats_file": "data/match_2587686_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587684,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "charcoal",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Lorenzo Micelli"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "platinum",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-23",
+      "16-26",
+      "23-25",
+      "12-15"
+    ],
+    "stats_file": "data/match_2587684_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587687,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "scarlet",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pintus"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "charcoal",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "18-25",
+      "25-19",
+      "25-20",
+      "25-22"
+    ],
+    "stats_file": "data/match_2587687_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587692,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "scarlet",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "sapphire",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "16-25",
+      "25-18",
+      "25-20",
+      "15-9"
+    ],
+    "stats_file": "data/match_2587692_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587689,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "gray",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "iris",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-20",
+      "25-14"
+    ],
+    "stats_file": "data/match_2587689_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587691,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "yellowOrange",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "violet",
+      "logo": "assets/logos/zer.png",
+      "coach": "Ahmet Can Ersimsek"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-23",
+      "25-19",
+      "27-25"
+    ],
+    "stats_file": "data/match_2587691_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587688,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "sapphire",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "away_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "sunsetOrange",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "23-25",
+      "17-25",
+      "14-25"
+    ],
+    "stats_file": "data/match_2587688_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587690,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "8 Aralık 2026, Salı",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "navy",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "scarlet",
+      "logo": "assets/logos/goz.png",
+      "coach": "Mustafa Kilinc"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-14",
+      "25-14",
+      "25-21"
+    ],
+    "stats_file": "data/match_2587690_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587693,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "shamrock",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem Kazan"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "charcoal",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Micelli Lorenzo"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "26-24",
+      "15-25",
+      "22-25",
+      "22-25"
+    ],
+    "stats_file": "data/match_2587693_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587697,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "brightYellow",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Micelli Lorenzo"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "scarlet",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Pıntus Lorenzo"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "16-25",
+      "25-22",
+      "24-26",
+      "25-18",
+      "12-15"
+    ],
+    "stats_file": "data/match_2587697_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587695,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "iris",
+      "logo": "assets/logos/zer.png",
+      "coach": "Ahmet Can Ersimsek"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "vanilla",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "12-25",
+      "17-26",
+      "18-25"
+    ],
+    "stats_file": "data/match_2587695_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587694,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "violet",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "scarlet",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "21-25",
+      "20-25",
+      "23-25"
+    ],
+    "stats_file": "data/match_2587694_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587698,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "charcoal",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "brightBlue",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gökhan Durmaz"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-13",
+      "18-25",
+      "25-11",
+      "25-19"
+    ],
+    "stats_file": "data/match_2587698_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587700,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "cherry",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "charcoal",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem Kazan"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-15",
+      "25-20",
+      "25-16"
+    ],
+    "stats_file": "data/match_2587700_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587696,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "charcoal",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "goldenYellow",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-14",
+      "25-18",
+      "18-25",
+      "22-25",
+      "9-15"
+    ],
+    "stats_file": "data/match_2587696_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587699,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "İlbank",
+      "code": "İLB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "21-25",
+      "25-21",
+      "25-23",
+      "25-15"
+    ],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2587703,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "charcoal",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Micelli Lorenzo"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "brightYellow",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "18-25",
+      "25-18",
+      "19-25",
+      "25-26"
+    ],
+    "stats_file": "data/match_2587703_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587701,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "brightBlue",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pıntus"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "sunsetOrange",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "25-27",
+      "25-17",
+      "25-18",
+      "15-13"
+    ],
+    "stats_file": "data/match_2587701_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587705,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "cadmiumOrange",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "charcoal",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-20",
+      "25-22"
+    ],
+    "stats_file": "data/match_2587705_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587707,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "scarlet",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem Kazan"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "violet",
+      "logo": "assets/logos/zer.png",
+      "coach": "Ahmet Can Ersimsek"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "23-25",
+      "25-18",
+      "23-25",
+      "25-18",
+      "11-15"
+    ],
+    "stats_file": "data/match_2587707_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587706,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "cherry",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "charcoal",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "16-25",
+      "25-23",
+      "21-25"
+    ],
+    "stats_file": "data/match_2587706_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587702,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "navy",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "scarlet",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-17",
+      "28-26",
+      "19-25",
+      "25-21"
+    ],
+    "stats_file": "data/match_2587702_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2587704,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "sapphire",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "away_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "yellowOrange",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-27",
+      "27-25",
+      "25-21",
+      "25-22"
+    ],
+    "stats_file": "data/match_2587704_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2585650,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "3 Ekim 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TRT Spor Yıldız",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "Nilüfer Bld.",
+      "code": "NİL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
+    },
+    "away_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-19",
+      "18-25",
+      "19-25",
+      "12-15"
+    ],
+    "stats_file": "data/match_2585650_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2585651,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "3 Ekim 2026, Cumartesi",
+    "time": "14:00",
+    "tv_channel": "TRT Spor Yıldız",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-16",
+      "25-18",
+      "23-25",
+      "25-19"
+    ],
+    "stats_file": "data/match_2585651_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602778,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602781,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602783,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "Göztepe",
+      "code": "GÖZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "İlbank",
+      "code": "İLB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602779,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602784,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602780,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "18:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "Nilüfer Bld.",
+      "code": "NİL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602782,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2591758,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602777,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "15:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615663,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615666,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615668,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "Göztepe",
+      "code": "GÖZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615664,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "İlbank",
+      "code": "İLB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615667,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615665,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "3 Ocak 2027, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "Nilüfer Bld.",
+      "code": "NİL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615669,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "3 Ocak 2027, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "Nilüfer Bld.",
+      "code": "NİL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615670,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "5 Ocak 2027, Salı",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
+    },
+    "away_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615671,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "6 Ocak 2027, Çarşamba",
+    "time": "18:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615672,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "16",
+    "date": "8 Ocak 2027, Cuma",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615676,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "16",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615673,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "16",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "15:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "Nilüfer Bld.",
+      "code": "NİL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615678,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "16",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "Göztepe",
+      "code": "GÖZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615674,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "16",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615677,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "16",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615675,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "16",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "18:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "İlbank",
+      "code": "İLB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615679,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "17",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615683,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "17",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "away_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615681,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "17",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "Nilüfer Bld.",
+      "code": "NİL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615685,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "17",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "Göztepe",
+      "code": "GÖZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615682,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "17",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615684,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "17",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615680,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "17",
+    "date": "20 Aralık 2026, Pazar",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "İlbank",
+      "code": "İLB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615686,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "19 Ocak 2027, Salı",
+    "time": "17:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602776,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "brightYellow",
+      "logo": "assets/logos/goz.png",
+      "coach": "Mustafa Kilinc"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "scarlet",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "16-25",
+      "25-22",
+      "25-23",
+      "23-25",
+      "18-20"
+    ],
+    "stats_file": "data/match_2602776_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602775,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "jetBlack",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Lorenzo Micelli"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "navy",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "15-25",
+      "27-25",
+      "25-14",
+      "25-21"
+    ],
+    "stats_file": "data/match_2602775_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602773,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "cherry",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pıntus"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "navy",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "9-25",
+      "26-24",
+      "11-25",
+      "19-25"
+    ],
+    "stats_file": "data/match_2602773_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602774,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "charcoal",
+      "logo": "assets/logos/zer.png",
+      "coach": "Alper Hamurcu"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "periwinkle",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "20-25",
+      "25-23",
+      "16-25",
+      "11-15"
+    ],
+    "stats_file": "data/match_2602774_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602772,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "scarlet",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "violet",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-14",
+      "25-19",
+      "25-23"
+    ],
+    "stats_file": "data/match_2602772_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602771,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "7 Aralık 2026, Pazartesi",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "cherry",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "charcoal",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Lorenzo Micelli"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "21-25",
+      "22-25",
+      "25-17",
+      "16-25"
+    ],
+    "stats_file": "data/match_2602771_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602770,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "scarlet",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "violet",
+      "logo": "assets/logos/zer.png",
+      "coach": "Alper Hamurcu"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "28-26",
+      "28-26",
+      "25-22"
+    ],
+    "stats_file": "data/match_2602770_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602768,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "navy",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "silver",
+      "logo": "assets/logos/goz.png",
+      "coach": "Mustafa Kılınç"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "25-22",
+      "25-23",
+      "17-25",
+      "10-15"
+    ],
+    "stats_file": "data/match_2602768_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602767,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "sapphire",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "charcoal",
+      "logo": "assets/logos/man.png",
+      "coach": "Görkem Kazan"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-13",
+      "25-11",
+      "25-12"
+    ],
+    "stats_file": "data/match_2602767_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602769,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "charcoal",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "silver",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pıntus"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "25-17",
+      "25-16"
+    ],
+    "stats_file": "data/match_2602769_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591763,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "charcoal",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Lorenzo Micelli"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "sapphire",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "21-25",
+      "25-16",
+      "15-25",
+      "25-22",
+      "12-15"
+    ],
+    "stats_file": "data/match_2591763_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591761,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "brightBlue",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "charcoal",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-15",
+      "25-14",
+      "25-19"
+    ],
+    "stats_file": "data/match_2591761_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591764,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "scarlet",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "charcoal",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "12-25",
+      "23-25",
+      "25-27"
+    ],
+    "stats_file": "data/match_2591764_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591765,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2591760,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "shamrock",
+      "logo": "assets/logos/zer.png",
+      "coach": "Saraba Vladan"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "violet",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "25-22",
+      "26-24",
+      "25-20"
+    ],
+    "stats_file": "data/match_2591760_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591762,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "iris",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "platinum",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-17",
+      "25-14",
+      "25-18"
+    ],
+    "stats_file": "data/match_2591762_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591759,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "28 Kasım 2026, Cumartesi",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "scarlet",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pintus"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "charcoal",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-27",
+      "13-25",
+      "14-25"
+    ],
+    "stats_file": "data/match_2591759_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591757,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "scarlet",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "charcoal",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Lorenzo Micelli"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "26-24",
+      "25-21",
+      "25-19"
+    ],
+    "stats_file": "data/match_2591757_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591754,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "cornflowerBlue",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "jetBlack",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem Kazan"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "25-22",
+      "25-19"
+    ],
+    "stats_file": "data/match_2591754_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591753,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "sapphire",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "gray",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "19-25",
+      "25-20",
+      "21-25",
+      "25-23",
+      "9-15"
+    ],
+    "stats_file": "data/match_2591753_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591752,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "violet",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "scarlet",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-16",
+      "25-21",
+      "25-23"
+    ],
+    "stats_file": "data/match_2591752_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591756,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "charcoal",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "iris",
+      "logo": "assets/logos/zer.png",
+      "coach": "ALPER HAMURCU"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "26-24",
+      "25-20",
+      "20-25",
+      "25-14"
+    ],
+    "stats_file": "data/match_2591756_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591755,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "21 Kasım 2026, Cumartesi",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "navy",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "scarlet",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pıntus"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-15",
+      "25-23",
+      "25-22"
+    ],
+    "stats_file": "data/match_2591755_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591748,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "charcoal",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Micelli Lorenzo"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "violet",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-17",
+      "25-17",
+      "25-18"
+    ],
+    "stats_file": "data/match_2591748_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591745,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "rose",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pıntus"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "navy",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "27-29",
+      "25-16",
+      "23-25",
+      "25-21",
+      "11-15"
+    ],
+    "stats_file": "data/match_2591745_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591750,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "cherry",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "charcoal",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "23-25",
+      "18-25",
+      "24-26"
+    ],
+    "stats_file": "data/match_2591750_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591751,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "shamrock",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem KAZAN"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "charcoal",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide MAZZANTİ"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "14-25",
+      "17-25",
+      "25-20",
+      "21-25"
+    ],
+    "stats_file": "data/match_2591751_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591749,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "charcoal",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "scarlet",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-15",
+      "25-19",
+      "25-17"
+    ],
+    "stats_file": "data/match_2591749_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591746,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "pink",
+      "logo": "assets/logos/zer.png",
+      "coach": "Alper Hamurcu"
+    },
+    "away_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "copper",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "15-25",
+      "19-25",
+      "25-20",
+      "16-25"
+    ],
+    "stats_file": "data/match_2591746_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591747,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "offWhite",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "apple",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-17",
+      "25-19",
+      "25-22"
+    ],
+    "stats_file": "data/match_2591747_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591743,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "scarlet",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Mazzanti"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "violet",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "18-25",
+      "17-25",
+      "20-25"
+    ],
+    "stats_file": "data/match_2591743_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591739,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "violet",
+      "logo": "assets/logos/zer.png",
+      "coach": "Vladan Saraba"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "scarlet",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pıntus"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "24-26",
+      "24-26",
+      "23-25"
+    ],
+    "stats_file": "data/match_2591739_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591744,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "scarlet",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "navy",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "25-22",
+      "25-18"
+    ],
+    "stats_file": "data/match_2591744_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591740,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "apple",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "offWhite",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "18-25",
+      "22-25",
+      "14-25"
+    ],
+    "stats_file": "data/match_2591740_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591741,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "scarlet",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "charcoal",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-18",
+      "25-18"
+    ],
+    "stats_file": "data/match_2591741_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591738,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "iris",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "scarlet",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem Kazan"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "29-27",
+      "21-25",
+      "25-20",
+      "20-25",
+      "15-13"
+    ],
+    "stats_file": "data/match_2591738_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591742,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "scarlet",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "offWhite",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Micelli Lorenzo"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "17-25",
+      "25-17",
+      "25-18"
+    ],
+    "stats_file": "data/match_2591742_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591736,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "navy",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "scarlet",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "17-25",
+      "22-25",
+      "13-25"
+    ],
+    "stats_file": "data/match_2591736_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591737,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "platinum",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "charcoal",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-10",
+      "25-15",
+      "25-18"
+    ],
+    "stats_file": "data/match_2591737_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591732,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "charcoal",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Micelli Lorenzo"
+    },
+    "away_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "cadmiumOrange",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "15-25",
+      "16-25",
+      "17-25"
+    ],
+    "stats_file": "data/match_2591732_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591733,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "goldenYellow",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "charcoal",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "25-22",
+      "25-11"
+    ],
+    "stats_file": "data/match_2591733_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591731,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "chocolate",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pıntus"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "offWhite",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "21-25",
+      "25-18",
+      "21-25",
+      "25-20",
+      "15-7"
+    ],
+    "stats_file": "data/match_2591731_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591734,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "scarlet",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "iris",
+      "logo": "assets/logos/zer.png",
+      "coach": "Ahmet Can Ersimsek"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "16-25",
+      "25-20",
+      "25-20",
+      "19-25",
+      "15-12"
+    ],
+    "stats_file": "data/match_2591734_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591735,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "emerald",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem Kazan"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "scarlet",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "29-31",
+      "22-25",
+      "25-27"
+    ],
+    "stats_file": "data/match_2591735_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591729,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "GAL",
+      "code": "21190",
+      "color": "scarlet",
+      "logo": "assets/logos/gs.png",
+      "coach": "Alberto Bigarelli"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "FEN",
+      "code": "20759",
+      "color": "navy",
+      "logo": "assets/logos/fb.png",
+      "coach": "Stefano Lavarini"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "18-25",
+      "18-25"
+    ],
+    "stats_file": "data/match_2591729_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591730,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "GOZ",
+      "code": "22125",
+      "color": "brightYellow",
+      "logo": "assets/logos/goz.png",
+      "coach": "Radoslav Arsov"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "KBR",
+      "code": "24862",
+      "color": "cherry",
+      "logo": "assets/logos/kuz.png",
+      "coach": "Lorenzo Pintus"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "25-22",
+      "25-23",
+      "25-21"
+    ],
+    "stats_file": "data/match_2591730_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591728,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "THY",
+      "code": "26766",
+      "color": "scarlet",
+      "logo": "assets/logos/thy.png",
+      "coach": "Davide Manzatti"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "ILB",
+      "code": "23773",
+      "color": "navy",
+      "logo": "assets/logos/ilb.png",
+      "coach": "Mehmet Duygun"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-22",
+      "25-20"
+    ],
+    "stats_file": "data/match_2591728_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591727,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "ECZ",
+      "code": "19592",
+      "color": "cadmiumOrange",
+      "logo": "assets/logos/ecz.png",
+      "coach": "Giulio Cesare Bregoli"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "MBB",
+      "code": "91852",
+      "color": "charcoal",
+      "logo": "assets/logos/man.png",
+      "coach": "Gorkem Kazan"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "30-28",
+      "25-11",
+      "25-20"
+    ],
+    "stats_file": "data/match_2591727_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591726,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "NBS",
+      "code": "25688",
+      "color": "navy",
+      "logo": "assets/logos/nil.png",
+      "coach": "Gokhan Durmaz"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "ASK",
+      "code": "15409",
+      "color": "scarlet",
+      "logo": "assets/logos/ars.png",
+      "coach": "Mustafa Suphi Doganci"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-21",
+      "22-25",
+      "24-26",
+      "10-15"
+    ],
+    "stats_file": "data/match_2591726_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591725,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "ZRN",
+      "code": "28388",
+      "color": "jetBlack",
+      "logo": "assets/logos/zer.png",
+      "coach": "Ahmet Can Ersimsek"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "BJK",
+      "code": "1867",
+      "color": "silver",
+      "logo": "assets/logos/bjk.png",
+      "coach": "Micelli Lorenzo"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "23-25",
+      "28-26",
+      "25-22",
+      "24-26",
+      "9-15"
+    ],
+    "stats_file": "data/match_2591725_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591724,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "AFY",
+      "code": "92608",
+      "color": "violet",
+      "logo": "assets/logos/afy.png",
+      "coach": "Gokhan Rahman Coksen"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VKF",
+      "code": "27593",
+      "color": "goldenYellow",
+      "logo": "assets/logos/vak.png",
+      "coach": "Giovanni Guidetti"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "35-33",
+      "19-25",
+      "17-25"
+    ],
+    "stats_file": "data/match_2591724_stats.json",
+    "processed": true
+  }
+]

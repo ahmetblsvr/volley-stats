@@ -1,0 +1,221 @@
+{
+  "ZIR": {
+    "code": "ZIR",
+    "name": "ZİRAAT BANKKART",
+    "short_name": "Ziraat Bankkart",
+    "full_name": "Ziraat Bankkart Voleybol",
+    "color": "#D90429",
+    "logo": "assets/logos/efeler_zir.png",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "founded": "1981",
+    "coach": "Mustafa Kavaz",
+    "achievements": [
+      "4x Türkiye Efeler Ligi Şampiyonu",
+      "1x CEV Cup Şampiyonu",
+      "4x Türkiye Süper Kupa Şampiyonu"
+    ]
+  },
+  "HLK": {
+    "code": "HLK",
+    "name": "HALKBANK",
+    "short_name": "Halkbank",
+    "full_name": "Halkbank Spor Kulübü",
+    "color": "#0055A4",
+    "logo": "assets/logos/efeler_hlk.png",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "founded": "1983",
+    "coach": "Radostin Stoychev",
+    "achievements": [
+      "10x Türkiye Efeler Ligi Şampiyonu",
+      "9x Kupa Voley Şampiyonu",
+      "1x CEV Cup Şampiyonu"
+    ]
+  },
+  "FB": {
+    "code": "FB",
+    "name": "FENERBAHÇE MEDICANA",
+    "short_name": "Fenerbahçe",
+    "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+    "color": "#002B66",
+    "logo": "assets/logos/efeler_fb.png",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "founded": "1927",
+    "coach": "Taner Atik",
+    "achievements": [
+      "5x Türkiye Efeler Ligi Şampiyonu",
+      "5x Kupa Voley Şampiyonu",
+      "1x CEV Challenge Cup Şampiyonu"
+    ]
+  },
+  "GS": {
+    "code": "GS",
+    "name": "GALATASARAY MADEŞ MOBİLYA",
+    "short_name": "Galatasaray",
+    "full_name": "Galatasaray Madeş Mobilya",
+    "color": "#A90429",
+    "logo": "assets/logos/efeler_gs.png",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "founded": "1922",
+    "coach": "Andrea Gardini",
+    "achievements": [
+      "4x Türkiye Efeler Ligi Şampiyonu",
+      "1x Kupa Voley Şampiyonu"
+    ]
+  },
+  "GEB": {
+    "code": "GEB",
+    "name": "GEBZE BELEDİYESİ SPOR",
+    "short_name": "Gebze Bld.",
+    "full_name": "Gebze Belediyesi Spor Kulübü",
+    "color": "#0EA5E9",
+    "logo": "assets/logos/efeler_geb.png",
+    "city": "Kocaeli",
+    "hall": "Gebze Spor Salonu",
+    "founded": "2015",
+    "coach": "Fikret Ayan",
+    "achievements": [
+      "1x 1. Lig Yükselme"
+    ]
+  },
+  "SPT": {
+    "code": "SPT",
+    "name": "SPOR TOTO",
+    "short_name": "Spor Toto",
+    "full_name": "Spor Toto Spor Kulübü",
+    "color": "#1D4ED8",
+    "logo": "assets/logos/efeler_spt.png",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "founded": "1995",
+    "coach": "Nedim Ozbey",
+    "achievements": [
+      "1x Kupa Voley Şampiyonu",
+      "1x Balkan Kupası Şampiyonu"
+    ]
+  },
+  "IBB": {
+    "code": "IBB",
+    "name": "İBB SPOR KULÜBÜ",
+    "short_name": "İBB Spor",
+    "full_name": "İstanbul Büyükşehir Belediyesi SK",
+    "color": "#F97316",
+    "logo": "assets/logos/efeler_ibb.png",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "founded": "1990",
+    "coach": "Zharko Ristoski",
+    "achievements": [
+      "1x Türkiye Efeler Ligi Şampiyonu",
+      "2x Balkan Kupası Şampiyonu"
+    ]
+  },
+  "ALA": {
+    "code": "ALA",
+    "name": "ON HOTELS ALANYA BELEDİYESPOR",
+    "short_name": "Alanya Bld.",
+    "full_name": "On Hotels Alanya Belediyespor",
+    "color": "#EA580C",
+    "logo": "assets/logos/efeler_ala.png",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "founded": "2010",
+    "coach": "Serkan Oguz",
+    "achievements": [
+      "1x 1. Lig Şampiyonu"
+    ]
+  },
+  "ALT": {
+    "code": "ALT",
+    "name": "ALTEKMA",
+    "short_name": "Altekma",
+    "full_name": "Altekma Spor Kulübü",
+    "color": "#0284C7",
+    "logo": "assets/logos/efeler_alt.png",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "founded": "1998",
+    "coach": "Omer Tok",
+    "achievements": [
+      "Efeler Ligi Play-off 5-8"
+    ]
+  },
+  "SUL": {
+    "code": "SUL",
+    "name": "SULTANBEYLİ BELEDİYE SPOR",
+    "short_name": "Sultanbeyli",
+    "full_name": "Sultanbeyli Belediye Spor",
+    "color": "#0D9488",
+    "logo": "assets/logos/efeler_sul.png",
+    "city": "İstanbul",
+    "hall": "Sultanbeyli Bld. Spor Salonu",
+    "founded": "2016",
+    "coach": "Cemal Bora Sensoy",
+    "achievements": [
+      "Efeler Ligi Kulübü"
+    ]
+  },
+  "GZG": {
+    "code": "GZG",
+    "name": "GAZİANTEP GENÇLİK SPOR",
+    "short_name": "Gaziantep GS",
+    "full_name": "Gaziantep Gençlik Spor",
+    "color": "#DC2626",
+    "logo": "assets/logos/efeler_gzg.png",
+    "city": "Gaziantep",
+    "hall": "Şahinbey Spor Salonu",
+    "founded": "2014",
+    "coach": "Ali Bagci",
+    "achievements": [
+      "Efeler Ligi Kulübü"
+    ]
+  },
+  "ONI": {
+    "code": "ONI",
+    "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+    "short_name": "Onikişubat",
+    "full_name": "Akedaş Onikişubat Belediye Spor",
+    "color": "#7C3AED",
+    "logo": "assets/logos/efeler_oni.png",
+    "city": "Kahramanmaraş",
+    "hall": "Merkez 1 Spor Salonu",
+    "founded": "2018",
+    "coach": "Mehmet Aydin",
+    "achievements": [
+      "Efeler Ligi Kulübü"
+    ]
+  },
+  "IGS": {
+    "code": "IGS",
+    "name": "İSTANBUL GENÇLİK",
+    "short_name": "İstanbul Gençlik",
+    "full_name": "İstanbul Gençlik Spor",
+    "color": "#2563EB",
+    "logo": "assets/logos/efeler_igs.png",
+    "city": "İstanbul",
+    "hall": "Şehit Mustafa Özel Spor Kompleksi",
+    "founded": "2017",
+    "coach": "Mustafa Ramazanoglu",
+    "achievements": [
+      "Efeler Ligi Kulübü"
+    ]
+  },
+  "SUN": {
+    "code": "SUN",
+    "name": "SUNGURLU BELEDİYESİ SPOR",
+    "short_name": "Sungurlu Bld.",
+    "full_name": "Sungurlu Belediyesi Spor",
+    "color": "#16A34A",
+    "logo": "assets/logos/efeler_sun.png",
+    "city": "Çorum",
+    "hall": "Sungurlu Mahmut Atalay Spor Salonu",
+    "founded": "2018",
+    "coach": "Orhan Okan Demirbas",
+    "achievements": [
+      "Efeler Ligi Kulübü"
+    ]
+  }
+}

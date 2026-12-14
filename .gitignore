@@ -1,0 +1,35 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Heavy raw WebSocket / parsed dumps (re-generated on demand)
+raw_data/
+
+# Scratch, logs & one-off debug/test files
+scratch/
+*.log
+match_*.png
+raw_*.txt
+page_text.txt
+file_proto_text.txt
+schedule_body.txt
+schedule_ws.json
+live_schedule_dom.json
+test_*.py
+debug_*.py
+inspect_*.py
+check_*.py
+capture_*.py
+log_requests.py
+quick_test.py
+prototype_lineups.py
+verify_*.py
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

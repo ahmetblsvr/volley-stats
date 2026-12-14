@@ -1,0 +1,4125 @@
+[
+  {
+    "match_id": 2602742,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "away_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-14",
+      "25-21",
+      "25-18"
+    ],
+    "stats_file": "data/efeler/match_2602742_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602741,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "away_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "29-31",
+      "25-21",
+      "25-14",
+      "20-25",
+      "15-12"
+    ],
+    "stats_file": "data/efeler/match_2602741_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602744,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Sultanbeyli Bld. Spor Salonu",
+    "home_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "away_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "25-16",
+      "25-18"
+    ],
+    "stats_file": "data/efeler/match_2602744_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602745,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "away_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "25-17",
+      "25-20"
+    ],
+    "stats_file": "data/efeler/match_2602745_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602743,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Çorum",
+    "hall": "Sungurlu Mahmut Atalay Spor Salonu",
+    "home_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "23-25",
+      "27-29"
+    ],
+    "stats_file": "data/efeler/match_2602743_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602746,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "VakıfBank Spor Sarayı",
+    "home_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "away_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 2,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [
+      "25-19",
+      "30-30",
+      "25-19"
+    ],
+    "stats_file": "data/efeler/match_2602746_stats.json",
+    "processed": false
+  },
+  {
+    "match_id": 2602734,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "31-29",
+      "27-25",
+      "25-18"
+    ],
+    "stats_file": "data/efeler/match_2602734_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602739,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "away_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-23",
+      "25-22",
+      "25-14"
+    ],
+    "stats_file": "data/efeler/match_2602739_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602737,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "home_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "away_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "17-25",
+      "25-19",
+      "16-25"
+    ],
+    "stats_file": "data/efeler/match_2602737_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602740,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "away_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "16-25",
+      "15-25",
+      "25-23",
+      "8-15"
+    ],
+    "stats_file": "data/efeler/match_2602740_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602735,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "home_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "25-22",
+      "16-25",
+      "18-25",
+      "25-21",
+      "15-12"
+    ],
+    "stats_file": "data/efeler/match_2602735_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602738,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Şehit Mustafa Özel Spor Kompleksi",
+    "home_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "away_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "22-25",
+      "22-25"
+    ],
+    "stats_file": "data/efeler/match_2602738_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602736,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "9",
+    "date": "4 Aralık 2026, Cuma",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Gaziantep",
+    "hall": "Şahinbey Spor Salonu",
+    "home_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "18-25",
+      "25-21",
+      "25-23",
+      "27-29",
+      "11-15"
+    ],
+    "stats_file": "data/efeler/match_2602736_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591792,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "29 Kasım 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kahramanmaraş",
+    "hall": "Merkez 1 Spor Salonu",
+    "home_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "away_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "19-25",
+      "25-12",
+      "17-25",
+      "26-21",
+      "13-15"
+    ],
+    "stats_file": "data/efeler/match_2591792_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591788,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "away_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "25-15",
+      "25-22",
+      "21-25",
+      "16-25",
+      "15-13"
+    ],
+    "stats_file": "data/efeler/match_2591788_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591791,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "away_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-15",
+      "25-20"
+    ],
+    "stats_file": "data/efeler/match_2591791_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591790,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "home_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "away_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-23",
+      "28-26",
+      "25-21"
+    ],
+    "stats_file": "data/efeler/match_2591790_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591787,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "27-25",
+      "24-26",
+      "23-25",
+      "25-20",
+      "15-12"
+    ],
+    "stats_file": "data/efeler/match_2591787_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591789,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Çorum",
+    "hall": "Sungurlu Mahmut Atalay Spor Salonu",
+    "home_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "away_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "22-25",
+      "20-25",
+      "21-25"
+    ],
+    "stats_file": "data/efeler/match_2591789_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591793,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "8",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kocaeli",
+    "hall": "Gebze Spor Salonu",
+    "home_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "away_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "27-29",
+      "25-20",
+      "25-22",
+      "15-13"
+    ],
+    "stats_file": "data/efeler/match_2591793_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591794,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "10",
+    "date": "24 Kasım 2026, Salı",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kahramanmaraş",
+    "hall": "Merkez 1 Spor Salonu",
+    "home_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "away_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "19-25",
+      "20-25",
+      "16-25"
+    ],
+    "stats_file": "data/efeler/match_2591794_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591784,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "22 Kasım 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Şehit Mustafa Özel Spor Kompleksi",
+    "home_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "24-26",
+      "25-21",
+      "18-25"
+    ],
+    "stats_file": "data/efeler/match_2591784_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591785,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-17",
+      "25-15",
+      "25-17"
+    ],
+    "stats_file": "data/efeler/match_2591785_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591786,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "away_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "25-18",
+      "22-25",
+      "22-25",
+      "26-24",
+      "15-10"
+    ],
+    "stats_file": "data/efeler/match_2591786_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591781,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "home_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "away_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "21-25",
+      "25-21",
+      "19-25"
+    ],
+    "stats_file": "data/efeler/match_2591781_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591783,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Sultanbeyli Bld. Spor Salonu",
+    "home_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "away_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "18-25",
+      "25-23",
+      "17-25",
+      "25-23",
+      "15-12"
+    ],
+    "stats_file": "data/efeler/match_2591783_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591782,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Gaziantep",
+    "hall": "Şahinbey Spor Salonu",
+    "home_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "away_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "27-25",
+      "25-20",
+      "25-19"
+    ],
+    "stats_file": "data/efeler/match_2591782_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591780,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "7",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-18",
+      "25-23",
+      "32-30"
+    ],
+    "stats_file": "data/efeler/match_2591780_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591774,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "away_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-23",
+      "25-20",
+      "25-17"
+    ],
+    "stats_file": "data/efeler/match_2591774_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591777,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "25-19",
+      "23-25",
+      "18-25",
+      "13-15"
+    ],
+    "stats_file": "data/efeler/match_2591777_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591776,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "home_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "away_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-17",
+      "25-18",
+      "25-22"
+    ],
+    "stats_file": "data/efeler/match_2591776_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591773,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "away_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "31-29",
+      "25-22",
+      "25-19"
+    ],
+    "stats_file": "data/efeler/match_2591773_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591778,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kahramanmaraş",
+    "hall": "Merkez 1 Spor Salonu",
+    "home_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "away_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "25-21",
+      "25-23",
+      "23-25",
+      "15-11"
+    ],
+    "stats_file": "data/efeler/match_2591778_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591779,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kocaeli",
+    "hall": "Gebze Spor Salonu",
+    "home_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "away_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "28-30",
+      "25-22",
+      "20-25",
+      "20-25"
+    ],
+    "stats_file": "data/efeler/match_2591779_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591775,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "6",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "home_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "away_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-15",
+      "25-16",
+      "25-17"
+    ],
+    "stats_file": "data/efeler/match_2591775_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591771,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "away_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "24-26",
+      "25-23",
+      "25-18"
+    ],
+    "stats_file": "data/efeler/match_2591771_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591767,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Çorum",
+    "hall": "Sungurlu Mahmut Atalay Spor Salonu",
+    "home_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "17-25",
+      "23-25",
+      "21-25"
+    ],
+    "stats_file": "data/efeler/match_2591767_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591769,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Sultanbeyli Bld. Spor Salonu",
+    "home_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "21-25",
+      "25-21",
+      "25-18",
+      "21-25",
+      "13-15"
+    ],
+    "stats_file": "data/efeler/match_2591769_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591766,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "25-17",
+      "25-14"
+    ],
+    "stats_file": "data/efeler/match_2591766_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591768,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Gaziantep",
+    "hall": "Şahinbey Spor Salonu",
+    "home_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "away_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "25-18",
+      "26-23",
+      "22-25",
+      "21-25",
+      "15-10"
+    ],
+    "stats_file": "data/efeler/match_2591768_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591772,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "away_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "17-25",
+      "27-25",
+      "19-25",
+      "25-22",
+      "15-13"
+    ],
+    "stats_file": "data/efeler/match_2591772_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591770,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "5",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Şehit Mustafa Özel Spor Kompleksi",
+    "home_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-18",
+      "15-25",
+      "26-28",
+      "23-25"
+    ],
+    "stats_file": "data/efeler/match_2591770_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591795,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "25-22",
+      "25-22"
+    ],
+    "stats_file": "data/efeler/match_2591795_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2591723,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Şehit Mustafa Özel Spor Kompleksi",
+    "home_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "away_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "24-25",
+      "25-18",
+      "25-23",
+      "22-25",
+      "17-19"
+    ],
+    "stats_file": "data/efeler/match_2591723_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590487,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "away_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-23",
+      "25-17",
+      "25-22"
+    ],
+    "stats_file": "data/efeler/match_2590487_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590480,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "home_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "18-25",
+      "21-25",
+      "15-25"
+    ],
+    "stats_file": "data/efeler/match_2590480_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590477,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "away_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-20",
+      "20-25",
+      "25-23",
+      "25-19"
+    ],
+    "stats_file": "data/efeler/match_2590477_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590479,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "Kamil Ocak Spor Salonu",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Gaziantep",
+    "hall": "Kamil Ocak Spor Salonu",
+    "home_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "away_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "29-31",
+      "23-25",
+      "23-25"
+    ],
+    "stats_file": "data/efeler/match_2590479_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590478,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "home_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "away_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-19",
+      "19-25",
+      "27-25",
+      "25-27",
+      "7-15"
+    ],
+    "stats_file": "data/efeler/match_2590478_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590488,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kocaeli",
+    "hall": "Gebze Spor Salonu",
+    "home_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "away_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "25-19",
+      "17-25",
+      "25-23"
+    ],
+    "stats_file": "data/efeler/match_2590488_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590476,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "4",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "away_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-15",
+      "26-20",
+      "25-17"
+    ],
+    "stats_file": "data/efeler/match_2590476_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590473,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "away_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-23",
+      "25-20",
+      "25-18"
+    ],
+    "stats_file": "data/efeler/match_2590473_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590469,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "25-21",
+      "24-26",
+      "25-17",
+      "25-18"
+    ],
+    "stats_file": "data/efeler/match_2590469_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590475,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kahramanmaraş",
+    "hall": "Merkez 1 Spor Salonu",
+    "home_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "17-25",
+      "25-19",
+      "25-21",
+      "15-25",
+      "15-12"
+    ],
+    "stats_file": "data/efeler/match_2590475_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590470,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Çorum",
+    "hall": "Sungurlu Mahmut Atalay Spor Salonu",
+    "home_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-26",
+      "19-25",
+      "25-19",
+      "21-25"
+    ],
+    "stats_file": "data/efeler/match_2590470_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590471,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Sultanbeyli Bld. Spor Salonu",
+    "home_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "away_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "17-25",
+      "18-25",
+      "22-25"
+    ],
+    "stats_file": "data/efeler/match_2590471_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590474,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "12-25",
+      "22-25"
+    ],
+    "stats_file": "data/efeler/match_2590474_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590472,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "3",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Şehit Mustafa Özel Spor Kompleksi",
+    "home_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "away_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "20-25",
+      "25-20",
+      "25-19",
+      "26-28",
+      "15-11"
+    ],
+    "stats_file": "data/efeler/match_2590472_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590463,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "14-25",
+      "25-21",
+      "22-25",
+      "25-15",
+      "15-10"
+    ],
+    "stats_file": "data/efeler/match_2590463_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590466,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "home_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "away_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "25-15",
+      "17-25",
+      "20-25",
+      "25-21",
+      "15-12"
+    ],
+    "stats_file": "data/efeler/match_2590466_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590462,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "27-25",
+      "23-25",
+      "25-20",
+      "33-35",
+      "9-15"
+    ],
+    "stats_file": "data/efeler/match_2590462_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590465,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "Kamil Ocak Spor Salonu",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Gaziantep",
+    "hall": "Kamil Ocak Spor Salonu",
+    "home_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 2,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "25-23",
+      "25-19",
+      "21-25",
+      "22-25",
+      "13-15"
+    ],
+    "stats_file": "data/efeler/match_2590465_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590464,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "home_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "away_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-19",
+      "25-19",
+      "25-21"
+    ],
+    "stats_file": "data/efeler/match_2590464_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590468,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kocaeli",
+    "hall": "Gebze Spor Salonu",
+    "home_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "away_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-19",
+      "25-19",
+      "25-12"
+    ],
+    "stats_file": "data/efeler/match_2590468_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590467,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "2",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "away_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 0,
+      "is_played": true
+    },
+    "sets": [
+      "25-14",
+      "25-20",
+      "31-29"
+    ],
+    "stats_file": "data/efeler/match_2590467_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590401,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "away_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 0,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "22-25",
+      "21-25",
+      "22-25"
+    ],
+    "stats_file": "data/efeler/match_2590401_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590398,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
+    },
+    "sets": [
+      "23-25",
+      "25-20",
+      "27-25",
+      "25-23"
+    ],
+    "stats_file": "data/efeler/match_2590398_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590403,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kahramanmaraş",
+    "hall": "Merkez 1 Spor Salonu",
+    "home_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "away_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "23-25",
+      "30-28",
+      "16-25",
+      "20-25"
+    ],
+    "stats_file": "data/efeler/match_2590403_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590402,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
+    },
+    "sets": [
+      "27-29",
+      "21-25",
+      "25-9",
+      "27-25",
+      "15-13"
+    ],
+    "stats_file": "data/efeler/match_2590402_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2590400,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Sultanbeyli Bld. Spor Salonu",
+    "home_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "away_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "data/efeler/match_2590400_stats.json",
+    "processed": false
+  },
+  {
+    "match_id": 2590399,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "1",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Çorum",
+    "hall": "Sungurlu Mahmut Atalay Spor Salonu",
+    "home_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "away_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "result": {
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
+    },
+    "sets": [
+      "21-25",
+      "14-25",
+      "25-23",
+      "22-25"
+    ],
+    "stats_file": "data/efeler/match_2590399_stats.json",
+    "processed": true
+  },
+  {
+    "match_id": 2602752,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kocaeli",
+    "hall": "Gebze Spor Salonu",
+    "home_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602748,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Gaziantep",
+    "hall": "Şahinbey Spor Salonu",
+    "home_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "away_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602747,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "home_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602749,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:30",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "home_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602750,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "away_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602751,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "11",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "away_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602756,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Şehit Mustafa Özel Spor Kompleksi",
+    "home_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602753,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602757,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:30",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "away_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602755,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Çorum",
+    "hall": "Sungurlu Mahmut Atalay Spor Salonu",
+    "home_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "away_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602754,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602758,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kahramanmaraş",
+    "hall": "Merkez 1 Spor Salonu",
+    "home_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "away_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602759,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "12",
+    "date": "23 Aralık 2026, Çarşamba",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Sultanbeyli Bld. Spor Salonu",
+    "home_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "away_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602766,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kocaeli",
+    "hall": "Gebze Spor Salonu",
+    "home_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602760,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602761,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "home_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "away_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602762,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Gaziantep",
+    "hall": "Şahinbey Spor Salonu",
+    "home_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "away_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602765,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602763,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:30",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "home_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "away_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2602764,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "13",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615691,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kocaeli",
+    "hall": "Gebze Spor Salonu",
+    "home_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "away_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615687,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615688,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Antalya",
+    "hall": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "home_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "away_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615689,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Gaziantep",
+    "hall": "Şahinbey Spor Salonu",
+    "home_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "away_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615690,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:30",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "İBB Cebeci Spor Kompleksi",
+    "home_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "away_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615699,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615692,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "14",
+    "date": "11 Ocak 2027, Pazartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615693,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "16 Ocak 2027, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ALTEKMA",
+      "full_name": "Altekma Spor Kulübü",
+      "short_name": "Altekma",
+      "code": "ALT",
+      "color": "#0284C7",
+      "logo": "assets/logos/efeler_alt.png"
+    },
+    "away_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615695,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Çorum",
+    "hall": "Sungurlu Mahmut Atalay Spor Salonu",
+    "home_team": {
+      "name": "SUNGURLU BELEDİYESİ SPOR",
+      "full_name": "Sungurlu Belediyesi Spor",
+      "short_name": "Sungurlu Bld.",
+      "code": "SUN",
+      "color": "#16A34A",
+      "logo": "assets/logos/efeler_sun.png"
+    },
+    "away_team": {
+      "name": "GEBZE BELEDİYESİ SPOR",
+      "full_name": "Gebze Belediyesi Spor Kulübü",
+      "short_name": "Gebze Bld.",
+      "code": "GEB",
+      "color": "#0EA5E9",
+      "logo": "assets/logos/efeler_geb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615697,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Şehit Mustafa Özel Spor Kompleksi",
+    "home_team": {
+      "name": "İSTANBUL GENÇLİK",
+      "full_name": "İstanbul Gençlik Spor",
+      "short_name": "İstanbul Gençlik",
+      "code": "IGS",
+      "color": "#2563EB",
+      "logo": "assets/logos/efeler_igs.png"
+    },
+    "away_team": {
+      "name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "full_name": "On Hotels Alanya Belediyespor",
+      "short_name": "Alanya Bld.",
+      "code": "ALA",
+      "color": "#EA580C",
+      "logo": "assets/logos/efeler_ala.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615700,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/efeler_fb.png"
+    },
+    "away_team": {
+      "name": "GAZİANTEP GENÇLİK SPOR",
+      "full_name": "Gaziantep Gençlik Spor",
+      "short_name": "Gaziantep GS",
+      "code": "GZG",
+      "color": "#DC2626",
+      "logo": "assets/logos/efeler_gzg.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615698,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Kahramanmaraş",
+    "hall": "Merkez 1 Spor Salonu",
+    "home_team": {
+      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "full_name": "Akedaş Onikişubat Belediye Spor",
+      "short_name": "Onikişubat",
+      "code": "ONI",
+      "color": "#7C3AED",
+      "logo": "assets/logos/efeler_oni.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY MADEŞ MOBİLYA",
+      "full_name": "Galatasaray Madeş Mobilya",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/efeler_gs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615696,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Sultanbeyli Bld. Spor Salonu",
+    "home_team": {
+      "name": "SULTANBEYLİ BELEDİYE SPOR",
+      "full_name": "Sultanbeyli Belediye Spor",
+      "short_name": "Sultanbeyli",
+      "code": "SUL",
+      "color": "#0D9488",
+      "logo": "assets/logos/efeler_sul.png"
+    },
+    "away_team": {
+      "name": "İBB SPOR KULÜBÜ",
+      "full_name": "İstanbul Büyükşehir Belediyesi SK",
+      "short_name": "İBB Spor",
+      "code": "IBB",
+      "color": "#F97316",
+      "logo": "assets/logos/efeler_ibb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2615694,
+    "competition": "SMS GRUP EFELER LİGİ",
+    "phase": "1",
+    "round": "15",
+    "date": "19 Aralık 2026, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "HALKBANK",
+      "full_name": "Halkbank Spor Kulübü",
+      "short_name": "Halkbank",
+      "code": "HLK",
+      "color": "#0055A4",
+      "logo": "assets/logos/efeler_hlk.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  }
+]
