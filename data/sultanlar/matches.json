@@ -4,8 +4,8 @@
     "competition": "VODAFONE SULTANLAR LİGİ",
     "phase": "1",
     "round": "1",
-    "date": "4 Ekim 2026, Pazar",
-    "time": "13:00",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
@@ -44,8 +44,8 @@
     "competition": "VODAFONE SULTANLAR LİGİ",
     "phase": "1",
     "round": "1",
-    "date": "4 Ekim 2026, Pazar",
-    "time": "14:00",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "Aksaray",
     "hall": "Aksaray Spor Salonu",
@@ -86,8 +86,8 @@
     "competition": "VODAFONE SULTANLAR LİGİ",
     "phase": "1",
     "round": "1",
-    "date": "4 Ekim 2026, Pazar",
-    "time": "16:00",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İzmir",
     "hall": "TVF Atatürk Voleybol Spor Kompleksi",
@@ -126,8 +126,8 @@
     "competition": "VODAFONE SULTANLAR LİGİ",
     "phase": "1",
     "round": "1",
-    "date": "4 Ekim 2026, Pazar",
-    "time": "16:00",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
@@ -135,7 +135,7 @@
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
       "short_name": "İlbank",
-      "code": "İLB",
+      "code": "ILB",
       "color": "#0066CC",
       "logo": "assets/logos/ilb.png"
     },
@@ -143,7 +143,7 @@
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
       "short_name": "Göztepe",
-      "code": "GÖZ",
+      "code": "GOZ",
       "color": "#FFCC00",
       "logo": "assets/logos/goz.png"
     },
@@ -167,9 +167,9 @@
     "competition": "VODAFONE SULTANLAR LİGİ",
     "phase": "1",
     "round": "1",
-    "date": "4 Ekim 2026, Pazar",
-    "time": "19:00",
-    "tv_channel": "TRT Spor",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
     "home_team": {
@@ -217,20 +217,18 @@
     "home_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "turquoise",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "away_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "periwinkle",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "result": {
       "winner": "home",
@@ -260,20 +258,18 @@
     "home_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "iris",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "away_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "charcoal",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "result": {
       "winner": "away",
@@ -303,20 +299,18 @@
     "home_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "cadmiumOrange",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "away_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "scarlet",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "result": {
       "winner": "home",
@@ -345,20 +339,18 @@
     "home_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "violet",
-      "logo": "assets/logos/zer.png",
-      "coach": "Ahmet Can Ersimsek"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "away_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "scarlet",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "result": {
       "winner": "home",
@@ -388,20 +380,18 @@
     "home_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "scarlet",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "away_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "charcoal",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "result": {
       "winner": "away",
@@ -430,20 +420,18 @@
     "home_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "charcoal",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "away_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "scarlet",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo  Pıntus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "result": {
       "winner": "home",
@@ -473,20 +461,18 @@
     "home_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "charcoal",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Lorenzo Micelli"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "away_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "platinum",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "result": {
       "winner": "away",
@@ -517,20 +503,18 @@
     "home_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "scarlet",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pintus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "away_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "charcoal",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "result": {
       "winner": "home",
@@ -560,20 +544,18 @@
     "home_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "scarlet",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "away_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "sapphire",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "result": {
       "winner": "home",
@@ -604,20 +586,18 @@
     "home_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "gray",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "away_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "iris",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "result": {
       "winner": "home",
@@ -646,20 +626,18 @@
     "home_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "yellowOrange",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "away_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "violet",
-      "logo": "assets/logos/zer.png",
-      "coach": "Ahmet Can Ersimsek"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "result": {
       "winner": "home",
@@ -688,20 +666,18 @@
     "home_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "sapphire",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "away_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "sunsetOrange",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "result": {
       "winner": "away",
@@ -730,20 +706,18 @@
     "home_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "navy",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "away_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "scarlet",
-      "logo": "assets/logos/goz.png",
-      "coach": "Mustafa Kilinc"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "result": {
       "winner": "home",
@@ -772,20 +746,18 @@
     "home_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "shamrock",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "away_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "charcoal",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Micelli Lorenzo"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "result": {
       "winner": "away",
@@ -815,20 +787,18 @@
     "home_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "brightYellow",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Micelli Lorenzo"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "away_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "scarlet",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Pıntus Lorenzo"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "result": {
       "winner": "away",
@@ -859,20 +829,18 @@
     "home_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "iris",
-      "logo": "assets/logos/zer.png",
-      "coach": "Ahmet Can Ersimsek"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "away_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "vanilla",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "result": {
       "winner": "away",
@@ -901,20 +869,18 @@
     "home_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "violet",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "away_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "scarlet",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "result": {
       "winner": "away",
@@ -944,20 +910,18 @@
     "home_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "charcoal",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "away_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "brightBlue",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gökhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "result": {
       "winner": "home",
@@ -987,20 +951,18 @@
     "home_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "cherry",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "away_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "charcoal",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "result": {
       "winner": "home",
@@ -1029,20 +991,18 @@
     "home_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "charcoal",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "away_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "goldenYellow",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "result": {
       "winner": "away",
@@ -1082,7 +1042,7 @@
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
       "short_name": "İlbank",
-      "code": "İLB",
+      "code": "ILB",
       "color": "#0066CC",
       "logo": "assets/logos/ilb.png"
     },
@@ -1114,20 +1074,18 @@
     "home_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "charcoal",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Micelli Lorenzo"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "away_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "brightYellow",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "result": {
       "winner": "away",
@@ -1157,20 +1115,18 @@
     "home_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "brightBlue",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pıntus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "away_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "sunsetOrange",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "result": {
       "winner": "home",
@@ -1201,20 +1157,18 @@
     "home_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "cadmiumOrange",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "away_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "charcoal",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "result": {
       "winner": "home",
@@ -1243,20 +1197,18 @@
     "home_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "scarlet",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "away_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "violet",
-      "logo": "assets/logos/zer.png",
-      "coach": "Ahmet Can Ersimsek"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "result": {
       "winner": "away",
@@ -1287,20 +1239,18 @@
     "home_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "cherry",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "away_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "charcoal",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "result": {
       "winner": "away",
@@ -1330,20 +1280,18 @@
     "home_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "navy",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "away_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "scarlet",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "result": {
       "winner": "home",
@@ -1373,20 +1321,18 @@
     "home_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "sapphire",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "away_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "yellowOrange",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "result": {
       "winner": "home",
@@ -1408,16 +1354,16 @@
     "competition": "VODAFONE SULTANLAR LİGİ",
     "phase": "1",
     "round": "1",
-    "date": "3 Ekim 2026, Cumartesi",
-    "time": "16:00",
-    "tv_channel": "TRT Spor Yıldız",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
     "city": "Bursa",
     "hall": "TVF Cengiz Göllü Voleybol Salonu",
     "home_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
       "short_name": "Nilüfer Bld.",
-      "code": "NİL",
+      "code": "NIL",
       "color": "#009944",
       "logo": "assets/logos/nil.png"
     },
@@ -1450,9 +1396,9 @@
     "competition": "VODAFONE SULTANLAR LİGİ",
     "phase": "1",
     "round": "1",
-    "date": "3 Ekim 2026, Cumartesi",
-    "time": "14:00",
-    "tv_channel": "TRT Spor Yıldız",
+    "date": "13 Aralık 2026, Pazar",
+    "time": "Oynandı",
+    "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "VakıfBank Spor Sarayı",
     "home_team": {
@@ -2687,20 +2633,18 @@
     "home_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "brightYellow",
-      "logo": "assets/logos/goz.png",
-      "coach": "Mustafa Kilinc"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "away_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "scarlet",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "result": {
       "winner": "away",
@@ -2731,20 +2675,18 @@
     "home_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "jetBlack",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Lorenzo Micelli"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "away_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "navy",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "result": {
       "winner": "home",
@@ -2774,20 +2716,18 @@
     "home_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "cherry",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pıntus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "away_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "navy",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "result": {
       "winner": "away",
@@ -2817,20 +2757,18 @@
     "home_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "charcoal",
-      "logo": "assets/logos/zer.png",
-      "coach": "Alper Hamurcu"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "away_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "periwinkle",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "result": {
       "winner": "away",
@@ -2861,20 +2799,18 @@
     "home_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "scarlet",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "away_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "violet",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "result": {
       "winner": "home",
@@ -2903,20 +2839,18 @@
     "home_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "cherry",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "away_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "charcoal",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Lorenzo Micelli"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "result": {
       "winner": "away",
@@ -2946,20 +2880,18 @@
     "home_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "scarlet",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "away_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "violet",
-      "logo": "assets/logos/zer.png",
-      "coach": "Alper Hamurcu"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "result": {
       "winner": "home",
@@ -2988,20 +2920,18 @@
     "home_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "navy",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "away_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "silver",
-      "logo": "assets/logos/goz.png",
-      "coach": "Mustafa Kılınç"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "result": {
       "winner": "away",
@@ -3032,20 +2962,18 @@
     "home_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "sapphire",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "away_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "charcoal",
-      "logo": "assets/logos/man.png",
-      "coach": "Görkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "result": {
       "winner": "home",
@@ -3074,20 +3002,18 @@
     "home_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "charcoal",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "away_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "silver",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pıntus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "result": {
       "winner": "home",
@@ -3116,20 +3042,18 @@
     "home_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "charcoal",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Lorenzo Micelli"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "away_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "sapphire",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "result": {
       "winner": "away",
@@ -3160,20 +3084,18 @@
     "home_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "brightBlue",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "away_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "charcoal",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "result": {
       "winner": "home",
@@ -3202,20 +3124,18 @@
     "home_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "scarlet",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "away_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "charcoal",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "result": {
       "winner": "away",
@@ -3280,20 +3200,18 @@
     "home_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "shamrock",
-      "logo": "assets/logos/zer.png",
-      "coach": "Saraba Vladan"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "away_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "violet",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "result": {
       "winner": "home",
@@ -3323,20 +3241,18 @@
     "home_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "iris",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "away_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "platinum",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "result": {
       "winner": "home",
@@ -3365,20 +3281,18 @@
     "home_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "scarlet",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pintus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "away_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "charcoal",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "result": {
       "winner": "away",
@@ -3407,20 +3321,18 @@
     "home_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "scarlet",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "away_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "charcoal",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Lorenzo Micelli"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "result": {
       "winner": "home",
@@ -3449,20 +3361,18 @@
     "home_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "cornflowerBlue",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "away_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "jetBlack",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "result": {
       "winner": "home",
@@ -3491,20 +3401,18 @@
     "home_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "sapphire",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "away_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "gray",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "result": {
       "winner": "away",
@@ -3535,20 +3443,18 @@
     "home_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "violet",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "away_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "scarlet",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "result": {
       "winner": "home",
@@ -3577,20 +3483,18 @@
     "home_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "charcoal",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "away_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "iris",
-      "logo": "assets/logos/zer.png",
-      "coach": "ALPER HAMURCU"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "result": {
       "winner": "home",
@@ -3620,20 +3524,18 @@
     "home_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "navy",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "away_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "scarlet",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pıntus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "result": {
       "winner": "home",
@@ -3662,20 +3564,18 @@
     "home_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "charcoal",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Micelli Lorenzo"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "away_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "violet",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "result": {
       "winner": "home",
@@ -3704,20 +3604,18 @@
     "home_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "rose",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pıntus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "away_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "navy",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "result": {
       "winner": "away",
@@ -3748,20 +3646,18 @@
     "home_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "cherry",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "away_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "charcoal",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "result": {
       "winner": "away",
@@ -3791,20 +3687,18 @@
     "home_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "shamrock",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem KAZAN"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "away_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "charcoal",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide MAZZANTİ"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "result": {
       "winner": "away",
@@ -3834,20 +3728,18 @@
     "home_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "charcoal",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "away_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "scarlet",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "result": {
       "winner": "home",
@@ -3876,20 +3768,18 @@
     "home_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "pink",
-      "logo": "assets/logos/zer.png",
-      "coach": "Alper Hamurcu"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "away_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "copper",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "result": {
       "winner": "away",
@@ -3919,20 +3809,18 @@
     "home_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "offWhite",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "away_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "apple",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "result": {
       "winner": "home",
@@ -3961,20 +3849,18 @@
     "home_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "scarlet",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Mazzanti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "away_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "violet",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "result": {
       "winner": "away",
@@ -4003,20 +3889,18 @@
     "home_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "violet",
-      "logo": "assets/logos/zer.png",
-      "coach": "Vladan Saraba"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "away_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "scarlet",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pıntus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "result": {
       "winner": "away",
@@ -4045,20 +3929,18 @@
     "home_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "scarlet",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "away_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "navy",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "result": {
       "winner": "home",
@@ -4087,20 +3969,18 @@
     "home_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "apple",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "away_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "offWhite",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "result": {
       "winner": "away",
@@ -4129,20 +4009,18 @@
     "home_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "scarlet",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "away_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "charcoal",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "result": {
       "winner": "home",
@@ -4171,20 +4049,18 @@
     "home_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "iris",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "away_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "scarlet",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "result": {
       "winner": "home",
@@ -4215,20 +4091,18 @@
     "home_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "scarlet",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "away_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "offWhite",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Micelli Lorenzo"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "result": {
       "winner": "home",
@@ -4258,20 +4132,18 @@
     "home_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "navy",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "away_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "scarlet",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "result": {
       "winner": "away",
@@ -4300,20 +4172,18 @@
     "home_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "platinum",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "away_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "charcoal",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "result": {
       "winner": "home",
@@ -4342,20 +4212,18 @@
     "home_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "charcoal",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Micelli Lorenzo"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "away_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "cadmiumOrange",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "result": {
       "winner": "away",
@@ -4384,20 +4252,18 @@
     "home_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "goldenYellow",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "away_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "charcoal",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "result": {
       "winner": "home",
@@ -4426,20 +4292,18 @@
     "home_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "chocolate",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pıntus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "away_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "offWhite",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "result": {
       "winner": "home",
@@ -4470,20 +4334,18 @@
     "home_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "scarlet",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "away_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "iris",
-      "logo": "assets/logos/zer.png",
-      "coach": "Ahmet Can Ersimsek"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "result": {
       "winner": "home",
@@ -4514,20 +4376,18 @@
     "home_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "emerald",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "away_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "scarlet",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "result": {
       "winner": "away",
@@ -4556,20 +4416,18 @@
     "home_team": {
       "name": "GALATASARAY DAIKIN",
       "full_name": "Galatasaray Daikin Voleybol",
-      "short_name": "GAL",
-      "code": "21190",
-      "color": "scarlet",
-      "logo": "assets/logos/gs.png",
-      "coach": "Alberto Bigarelli"
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
     },
     "away_team": {
       "name": "FENERBAHÇE MEDICANA",
       "full_name": "Fenerbahçe Medicana Voleybol",
-      "short_name": "FEN",
-      "code": "20759",
-      "color": "navy",
-      "logo": "assets/logos/fb.png",
-      "coach": "Stefano Lavarini"
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
     },
     "result": {
       "winner": "away",
@@ -4598,20 +4456,18 @@
     "home_team": {
       "name": "GÖZTEPE YUPPO",
       "full_name": "Göztepe Yuppo Spor Kulübü",
-      "short_name": "GOZ",
-      "code": "22125",
-      "color": "brightYellow",
-      "logo": "assets/logos/goz.png",
-      "coach": "Radoslav Arsov"
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
     },
     "away_team": {
       "name": "KUZEYBORU",
       "full_name": "Kuzeyboru Spor Kulübü",
-      "short_name": "KBR",
-      "code": "24862",
-      "color": "cherry",
-      "logo": "assets/logos/kuz.png",
-      "coach": "Lorenzo Pintus"
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
     },
     "result": {
       "winner": "home",
@@ -4641,20 +4497,18 @@
     "home_team": {
       "name": "TÜRK HAVA YOLLARI",
       "full_name": "Türk Hava Yolları Spor Kulübü",
-      "short_name": "THY",
-      "code": "26766",
-      "color": "scarlet",
-      "logo": "assets/logos/thy.png",
-      "coach": "Davide Manzatti"
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
     },
     "away_team": {
       "name": "İLBANK",
       "full_name": "İlbank Spor Kulübü",
-      "short_name": "ILB",
-      "code": "23773",
-      "color": "navy",
-      "logo": "assets/logos/ilb.png",
-      "coach": "Mehmet Duygun"
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
     },
     "result": {
       "winner": "home",
@@ -4683,20 +4537,18 @@
     "home_team": {
       "name": "ECZACIBAŞI PERON İSTANBUL",
       "full_name": "Eczacıbaşı Peron İstanbul",
-      "short_name": "ECZ",
-      "code": "19592",
-      "color": "cadmiumOrange",
-      "logo": "assets/logos/ecz.png",
-      "coach": "Giulio Cesare Bregoli"
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
     },
     "away_team": {
       "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
       "full_name": "Manisa Büyükşehir Belediye Spor",
-      "short_name": "MBB",
-      "code": "91852",
-      "color": "charcoal",
-      "logo": "assets/logos/man.png",
-      "coach": "Gorkem Kazan"
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
     },
     "result": {
       "winner": "home",
@@ -4725,20 +4577,18 @@
     "home_team": {
       "name": "NİLÜFER BELEDİYESPOR EKER",
       "full_name": "Nilüfer Belediyespor Eker Kulübü",
-      "short_name": "NBS",
-      "code": "25688",
-      "color": "navy",
-      "logo": "assets/logos/nil.png",
-      "coach": "Gokhan Durmaz"
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
     },
     "away_team": {
       "name": "ARAS KARGO",
       "full_name": "Aras Kargo Spor Kulübü",
-      "short_name": "ASK",
-      "code": "15409",
-      "color": "scarlet",
-      "logo": "assets/logos/ars.png",
-      "coach": "Mustafa Suphi Doganci"
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
     },
     "result": {
       "winner": "away",
@@ -4769,20 +4619,18 @@
     "home_team": {
       "name": "ZEREN SPOR",
       "full_name": "Zeren Spor Kulübü",
-      "short_name": "ZRN",
-      "code": "28388",
-      "color": "jetBlack",
-      "logo": "assets/logos/zer.png",
-      "coach": "Ahmet Can Ersimsek"
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
     },
     "away_team": {
       "name": "BEŞİKTAŞ",
       "full_name": "Beşiktaş JK Voleybol",
-      "short_name": "BJK",
-      "code": "1867",
-      "color": "silver",
-      "logo": "assets/logos/bjk.png",
-      "coach": "Micelli Lorenzo"
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
     },
     "result": {
       "winner": "away",
@@ -4813,20 +4661,18 @@
     "home_team": {
       "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
       "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
-      "short_name": "AFY",
-      "code": "92608",
-      "color": "violet",
-      "logo": "assets/logos/afy.png",
-      "coach": "Gokhan Rahman Coksen"
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
     },
     "away_team": {
       "name": "VAKIFBANK",
       "full_name": "VakıfBank Spor Kulübü",
-      "short_name": "VKF",
-      "code": "27593",
-      "color": "goldenYellow",
-      "logo": "assets/logos/vak.png",
-      "coach": "Giovanni Guidetti"
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
     },
     "result": {
       "winner": "away",

@@ -10,20 +10,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "HALKBANK",
       "full_name": "Halkbank Spor Kulübü",
       "short_name": "Halkbank",
       "code": "HLK",
       "color": "#0055A4",
       "logo": "assets/logos/efeler_hlk.png"
-    },
-    "away_team": {
-      "name": "GAZİANTEP GENÇLİK SPOR",
-      "full_name": "Gaziantep Gençlik Spor",
-      "short_name": "Gaziantep GS",
-      "code": "GZG",
-      "color": "#DC2626",
-      "logo": "assets/logos/efeler_gzg.png"
     },
     "result": {
       "winner": "home",
@@ -50,20 +50,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "SPOR TOTO",
       "full_name": "Spor Toto Spor Kulübü",
       "short_name": "Spor Toto",
       "code": "SPT",
       "color": "#1D4ED8",
       "logo": "assets/logos/efeler_spt.png"
-    },
-    "away_team": {
-      "name": "ON HOTELS ALANYA BELEDİYESPOR",
-      "full_name": "On Hotels Alanya Belediyespor",
-      "short_name": "Alanya Bld.",
-      "code": "ALA",
-      "color": "#EA580C",
-      "logo": "assets/logos/efeler_ala.png"
     },
     "result": {
       "winner": "home",
@@ -581,20 +581,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
-      "name": "SPOR TOTO",
-      "full_name": "Spor Toto Spor Kulübü",
-      "short_name": "Spor Toto",
-      "code": "SPT",
-      "color": "#1D4ED8",
-      "logo": "assets/logos/efeler_spt.png"
-    },
-    "away_team": {
       "name": "ZİRAAT BANKKART",
       "full_name": "Ziraat Bankkart Voleybol",
       "short_name": "Ziraat Bankkart",
       "code": "ZIR",
       "color": "#D90429",
       "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
+      "name": "SPOR TOTO",
+      "full_name": "Spor Toto Spor Kulübü",
+      "short_name": "Spor Toto",
+      "code": "SPT",
+      "color": "#1D4ED8",
+      "logo": "assets/logos/efeler_spt.png"
     },
     "result": {
       "winner": "home",
@@ -703,20 +703,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "HALKBANK",
       "full_name": "Halkbank Spor Kulübü",
       "short_name": "Halkbank",
       "code": "HLK",
       "color": "#0055A4",
       "logo": "assets/logos/efeler_hlk.png"
-    },
-    "away_team": {
-      "name": "FENERBAHÇE MEDICANA",
-      "full_name": "Fenerbahçe Medicana Erkek Voleybol",
-      "short_name": "Fenerbahçe",
-      "code": "FB",
-      "color": "#002B66",
-      "logo": "assets/logos/efeler_fb.png"
     },
     "result": {
       "winner": "home",
@@ -1154,20 +1154,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "HALKBANK",
       "full_name": "Halkbank Spor Kulübü",
       "short_name": "Halkbank",
       "code": "HLK",
       "color": "#0055A4",
       "logo": "assets/logos/efeler_hlk.png"
-    },
-    "away_team": {
-      "name": "SULTANBEYLİ BELEDİYE SPOR",
-      "full_name": "Sultanbeyli Belediye Spor",
-      "short_name": "Sultanbeyli",
-      "code": "SUL",
-      "color": "#0D9488",
-      "logo": "assets/logos/efeler_sul.png"
     },
     "result": {
       "winner": "home",
@@ -1276,20 +1276,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "SPOR TOTO",
       "full_name": "Spor Toto Spor Kulübü",
       "short_name": "Spor Toto",
       "code": "SPT",
       "color": "#1D4ED8",
       "logo": "assets/logos/efeler_spt.png"
-    },
-    "away_team": {
-      "name": "İSTANBUL GENÇLİK",
-      "full_name": "İstanbul Gençlik Spor",
-      "short_name": "İstanbul Gençlik",
-      "code": "IGS",
-      "color": "#2563EB",
-      "logo": "assets/logos/efeler_igs.png"
     },
     "result": {
       "winner": "home",
@@ -1890,20 +1890,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "SPOR TOTO",
       "full_name": "Spor Toto Spor Kulübü",
       "short_name": "Spor Toto",
       "code": "SPT",
       "color": "#1D4ED8",
       "logo": "assets/logos/efeler_spt.png"
-    },
-    "away_team": {
-      "name": "SUNGURLU BELEDİYESİ SPOR",
-      "full_name": "Sungurlu Belediyesi Spor",
-      "short_name": "Sungurlu Bld.",
-      "code": "SUN",
-      "color": "#16A34A",
-      "logo": "assets/logos/efeler_sun.png"
     },
     "result": {
       "winner": "home",
@@ -2054,20 +2054,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "HALKBANK",
       "full_name": "Halkbank Spor Kulübü",
       "short_name": "Halkbank",
       "code": "HLK",
       "color": "#0055A4",
       "logo": "assets/logos/efeler_hlk.png"
-    },
-    "away_team": {
-      "name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
-      "full_name": "Akedaş Onikişubat Belediye Spor",
-      "short_name": "Onikişubat",
-      "code": "ONI",
-      "color": "#7C3AED",
-      "logo": "assets/logos/efeler_oni.png"
     },
     "result": {
       "winner": "home",
@@ -2464,20 +2464,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "SPOR TOTO",
       "full_name": "Spor Toto Spor Kulübü",
       "short_name": "Spor Toto",
       "code": "SPT",
       "color": "#1D4ED8",
       "logo": "assets/logos/efeler_spt.png"
-    },
-    "away_team": {
-      "name": "HALKBANK",
-      "full_name": "Halkbank Spor Kulübü",
-      "short_name": "Halkbank",
-      "code": "HLK",
-      "color": "#0055A4",
-      "logo": "assets/logos/efeler_hlk.png"
     },
     "result": {
       "winner": "away",
@@ -2708,20 +2708,20 @@
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
     "home_team": {
+      "name": "ZİRAAT BANKKART",
+      "full_name": "Ziraat Bankkart Voleybol",
+      "short_name": "Ziraat Bankkart",
+      "code": "ZIR",
+      "color": "#D90429",
+      "logo": "assets/logos/efeler_zir.png"
+    },
+    "away_team": {
       "name": "HALKBANK",
       "full_name": "Halkbank Spor Kulübü",
       "short_name": "Halkbank",
       "code": "HLK",
       "color": "#0055A4",
       "logo": "assets/logos/efeler_hlk.png"
-    },
-    "away_team": {
-      "name": "GALATASARAY MADEŞ MOBİLYA",
-      "full_name": "Galatasaray Madeş Mobilya",
-      "short_name": "Galatasaray",
-      "code": "GS",
-      "color": "#A90429",
-      "logo": "assets/logos/efeler_gs.png"
     },
     "result": {
       "winner": "home",
@@ -2848,13 +2848,17 @@
       "logo": "assets/logos/efeler_ala.png"
     },
     "result": {
-      "winner": null,
+      "winner": "away",
       "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "sets_away": 3,
+      "is_played": true
     },
-    "sets": [],
-    "stats_file": "data/efeler/match_2590400_stats.json",
+    "sets": [
+      "0-25",
+      "0-25",
+      "0-25"
+    ],
+    "stats_file": "",
     "processed": false
   },
   {
