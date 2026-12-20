@@ -1642,7 +1642,7 @@
     "phase": "1",
     "round": "14",
     "date": "20 Aralık 2026, Pazar",
-    "time": "16:00",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
@@ -1663,12 +1663,17 @@
       "logo": "assets/logos/nil.png"
     },
     "result": {
-      "winner": null,
-      "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
     },
-    "sets": [],
+    "sets": [
+      "20-25",
+      "25-23",
+      "24-26",
+      "23-25"
+    ],
     "stats_file": "",
     "processed": false
   },
@@ -1678,7 +1683,7 @@
     "phase": "1",
     "round": "14",
     "date": "20 Aralık 2026, Pazar",
-    "time": "16:00",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
@@ -1699,12 +1704,16 @@
       "logo": "assets/logos/thy.png"
     },
     "result": {
-      "winner": null,
+      "winner": "away",
       "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "sets_away": 3,
+      "is_played": true
     },
-    "sets": [],
+    "sets": [
+      "23-25",
+      "19-25",
+      "28-30"
+    ],
     "stats_file": "",
     "processed": false
   },
