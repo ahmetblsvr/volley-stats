@@ -1633,8 +1633,8 @@
       "18-25",
       "18-25"
     ],
-    "stats_file": "",
-    "processed": false
+    "stats_file": "data/sultanlar/match_2602784_stats.json",
+    "processed": true
   },
   {
     "match_id": 2602780,
@@ -1714,8 +1714,8 @@
       "19-25",
       "28-30"
     ],
-    "stats_file": "",
-    "processed": false
+    "stats_file": "data/sultanlar/match_2602782_stats.json",
+    "processed": true
   },
   {
     "match_id": 2591758,
