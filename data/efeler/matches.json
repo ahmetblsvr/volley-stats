@@ -3124,7 +3124,7 @@
     "phase": "1",
     "round": "12",
     "date": "22 Aralık 2026, Salı",
-    "time": "14:00",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "Şehit Mustafa Özel Spor Kompleksi",
@@ -3145,12 +3145,16 @@
       "logo": "assets/logos/efeler_fb.png"
     },
     "result": {
-      "winner": null,
+      "winner": "away",
       "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "sets_away": 3,
+      "is_played": true
     },
-    "sets": [],
+    "sets": [
+      "23-25",
+      "19-25",
+      "20-25"
+    ],
     "stats_file": "",
     "processed": false
   },
@@ -3160,7 +3164,7 @@
     "phase": "1",
     "round": "12",
     "date": "22 Aralık 2026, Salı",
-    "time": "16:00",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
@@ -3181,12 +3185,17 @@
       "logo": "assets/logos/efeler_spt.png"
     },
     "result": {
-      "winner": null,
-      "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
     },
-    "sets": [],
+    "sets": [
+      "25-27",
+      "21-25",
+      "25-23",
+      "15-25"
+    ],
     "stats_file": "",
     "processed": false
   },
@@ -3196,7 +3205,7 @@
     "phase": "1",
     "round": "12",
     "date": "22 Aralık 2026, Salı",
-    "time": "16:30",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
@@ -3217,12 +3226,17 @@
       "logo": "assets/logos/efeler_alt.png"
     },
     "result": {
-      "winner": null,
-      "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 1,
+      "is_played": true
     },
-    "sets": [],
+    "sets": [
+      "20-25",
+      "25-18",
+      "25-22",
+      "25-23"
+    ],
     "stats_file": "",
     "processed": false
   },
@@ -3232,7 +3246,7 @@
     "phase": "1",
     "round": "12",
     "date": "22 Aralık 2026, Salı",
-    "time": "17:30",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "Çorum",
     "hall": "Sungurlu Mahmut Atalay Spor Salonu",
@@ -3253,14 +3267,19 @@
       "logo": "assets/logos/efeler_gzg.png"
     },
     "result": {
-      "winner": null,
-      "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
     },
-    "sets": [],
-    "stats_file": "",
-    "processed": false
+    "sets": [
+      "25-18",
+      "31-33",
+      "22-25",
+      "23-25"
+    ],
+    "stats_file": "data/efeler/match_2602755_stats.json",
+    "processed": true
   },
   {
     "match_id": 2602754,
@@ -3268,7 +3287,7 @@
     "phase": "1",
     "round": "12",
     "date": "22 Aralık 2026, Salı",
-    "time": "19:00",
+    "time": "16:00",
     "tv_channel": "TVF Voleybol TV",
     "city": "Ankara",
     "hall": "TVF Ziraat Bankkart Voleybol Salonu",
@@ -3304,7 +3323,7 @@
     "phase": "1",
     "round": "12",
     "date": "22 Aralık 2026, Salı",
-    "time": "19:00",
+    "time": "16:00",
     "tv_channel": "TVF Voleybol TV",
     "city": "Kahramanmaraş",
     "hall": "Merkez 1 Spor Salonu",

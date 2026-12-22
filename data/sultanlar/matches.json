@@ -1723,7 +1723,7 @@
     "phase": "1",
     "round": "10",
     "date": "22 Aralık 2026, Salı",
-    "time": "13:00",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İzmir",
     "hall": "TVF Atatürk Voleybol Spor Kompleksi",
@@ -1744,12 +1744,16 @@
       "logo": "assets/logos/fb.png"
     },
     "result": {
-      "winner": null,
+      "winner": "away",
       "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "sets_away": 3,
+      "is_played": true
     },
-    "sets": [],
+    "sets": [
+      "24-26",
+      "15-25",
+      "19-25"
+    ],
     "stats_file": "",
     "processed": false
   },
@@ -1759,7 +1763,7 @@
     "phase": "1",
     "round": "13",
     "date": "22 Aralık 2026, Salı",
-    "time": "15:00",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
@@ -1780,12 +1784,18 @@
       "logo": "assets/logos/thy.png"
     },
     "result": {
-      "winner": null,
-      "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "winner": "home",
+      "sets_home": 3,
+      "sets_away": 2,
+      "is_played": true
     },
-    "sets": [],
+    "sets": [
+      "16-25",
+      "25-20",
+      "27-25",
+      "30-32",
+      "17-15"
+    ],
     "stats_file": "",
     "processed": false
   },
