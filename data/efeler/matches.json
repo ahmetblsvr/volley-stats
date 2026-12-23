@@ -3359,7 +3359,7 @@
     "phase": "1",
     "round": "12",
     "date": "23 Aralık 2026, Çarşamba",
-    "time": "16:00",
+    "time": "Oynandı",
     "tv_channel": "TVF Voleybol TV",
     "city": "İstanbul",
     "hall": "Sultanbeyli Bld. Spor Salonu",
@@ -3380,12 +3380,17 @@
       "logo": "assets/logos/efeler_zir.png"
     },
     "result": {
-      "winner": null,
-      "sets_home": 0,
-      "sets_away": 0,
-      "is_played": false
+      "winner": "away",
+      "sets_home": 1,
+      "sets_away": 3,
+      "is_played": true
     },
-    "sets": [],
+    "sets": [
+      "25-11",
+      "19-25",
+      "22-25",
+      "18-25"
+    ],
     "stats_file": "",
     "processed": false
   },
