@@ -3199,8 +3199,8 @@
     "competition": "VODAFONE SULTANLAR LİGİ",
     "phase": "1",
     "round": "11",
-    "date": "13 Aralık 2026, Pazar",
-    "time": "16:00",
+    "date": "26 Ocak 2027, Salı",
+    "time": "19:00",
     "tv_channel": "TVF Voleybol TV",
     "city": "Manisa",
     "hall": "Muradiye Spor Salonu",
@@ -4731,5 +4731,509 @@
     ],
     "stats_file": "data/sultanlar/match_2591724_stats.json",
     "processed": true
+  },
+  {
+    "match_id": 2625176,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "18",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
+    },
+    "away_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625173,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "18",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
+    },
+    "away_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625172,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "18",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "15:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Afyonkarahisar",
+    "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "home_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
+    },
+    "away_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625174,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "18",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "15:30",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Bursa",
+    "hall": "TVF Cengiz Göllü Voleybol Salonu",
+    "home_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
+    },
+    "away_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625178,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "18",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
+    },
+    "away_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625175,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "18",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "home_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
+    },
+    "away_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625177,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "18",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "away_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625182,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "19",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "Vakıfbank Spor Sarayı",
+    "home_team": {
+      "name": "VAKIFBANK",
+      "full_name": "VakıfBank Spor Kulübü",
+      "short_name": "VakıfBank",
+      "code": "VAK",
+      "color": "#FFD700",
+      "logo": "assets/logos/vak.png"
+    },
+    "away_team": {
+      "name": "SİNNADA HOTELS AFYON BLD. YÜNTAŞ",
+      "full_name": "Sinnada Hotels Afyon Bld. Yüntaş",
+      "short_name": "Afyon Bld.",
+      "code": "AFY",
+      "color": "#800080",
+      "logo": "assets/logos/afy.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625179,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "19",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "14:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Aksaray",
+    "hall": "Aksaray Spor Salonu",
+    "home_team": {
+      "name": "KUZEYBORU",
+      "full_name": "Kuzeyboru Spor Kulübü",
+      "short_name": "Kuzeyboru",
+      "code": "KUZ",
+      "color": "#0099FF",
+      "logo": "assets/logos/kuz.png"
+    },
+    "away_team": {
+      "name": "GÖZTEPE YUPPO",
+      "full_name": "Göztepe Yuppo Spor Kulübü",
+      "short_name": "Göztepe",
+      "code": "GOZ",
+      "color": "#FFCC00",
+      "logo": "assets/logos/goz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625183,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "19",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İzmir",
+    "hall": "TVF Atatürk Voleybol Spor Kompleksi",
+    "home_team": {
+      "name": "ARAS KARGO",
+      "full_name": "Aras Kargo Spor Kulübü",
+      "short_name": "Aras Kargo",
+      "code": "ARS",
+      "color": "#E60000",
+      "logo": "assets/logos/ars.png"
+    },
+    "away_team": {
+      "name": "NİLÜFER BELEDİYESPOR EKER",
+      "full_name": "Nilüfer Belediyespor Eker Kulübü",
+      "short_name": "Nilüfer Bld.",
+      "code": "NIL",
+      "color": "#009944",
+      "logo": "assets/logos/nil.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625184,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "19",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "16:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Manisa",
+    "hall": "Muradiye Spor Salonu",
+    "home_team": {
+      "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "full_name": "Manisa Büyükşehir Belediye Spor",
+      "short_name": "Manisa Bld.",
+      "code": "MAN",
+      "color": "#008080",
+      "logo": "assets/logos/man.png"
+    },
+    "away_team": {
+      "name": "ECZACIBAŞI PERON İSTANBUL",
+      "full_name": "Eczacıbaşı Peron İstanbul",
+      "short_name": "Eczacıbaşı",
+      "code": "ECZ",
+      "color": "#FF6600",
+      "logo": "assets/logos/ecz.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625181,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "19",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "BEŞİKTAŞ",
+      "full_name": "Beşiktaş JK Voleybol",
+      "short_name": "Beşiktaş",
+      "code": "BJK",
+      "color": "#111111",
+      "logo": "assets/logos/bjk.png"
+    },
+    "away_team": {
+      "name": "ZEREN SPOR",
+      "full_name": "Zeren Spor Kulübü",
+      "short_name": "Zeren Spor",
+      "code": "ZER",
+      "color": "#660099",
+      "logo": "assets/logos/zer.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625180,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "19",
+    "date": "2 Ocak 2027, Cumartesi",
+    "time": "19:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "Ankara",
+    "hall": "TVF Ziraat Bankkart Voleybol Salonu",
+    "home_team": {
+      "name": "İLBANK",
+      "full_name": "İlbank Spor Kulübü",
+      "short_name": "İlbank",
+      "code": "ILB",
+      "color": "#0066CC",
+      "logo": "assets/logos/ilb.png"
+    },
+    "away_team": {
+      "name": "TÜRK HAVA YOLLARI",
+      "full_name": "Türk Hava Yolları Spor Kulübü",
+      "short_name": "Türk Hava Yolları",
+      "code": "THY",
+      "color": "#E30613",
+      "logo": "assets/logos/thy.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
+  },
+  {
+    "match_id": 2625185,
+    "competition": "VODAFONE SULTANLAR LİGİ",
+    "phase": "1",
+    "round": "19",
+    "date": "31 Ocak 2027, Pazar",
+    "time": "13:00",
+    "tv_channel": "TVF Voleybol TV",
+    "city": "İstanbul",
+    "hall": "TVF Burhan Felek Vestel Voleybol Salonu",
+    "home_team": {
+      "name": "FENERBAHÇE MEDICANA",
+      "full_name": "Fenerbahçe Medicana Voleybol",
+      "short_name": "Fenerbahçe",
+      "code": "FB",
+      "color": "#002B66",
+      "logo": "assets/logos/fb.png"
+    },
+    "away_team": {
+      "name": "GALATASARAY DAIKIN",
+      "full_name": "Galatasaray Daikin Voleybol",
+      "short_name": "Galatasaray",
+      "code": "GS",
+      "color": "#A90429",
+      "logo": "assets/logos/gs.png"
+    },
+    "result": {
+      "winner": null,
+      "sets_home": 0,
+      "sets_away": 0,
+      "is_played": false
+    },
+    "sets": [],
+    "stats_file": "",
+    "processed": false
   }
 ]
