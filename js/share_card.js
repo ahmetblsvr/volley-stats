@@ -333,22 +333,155 @@
       const tx = x + col * (colW + gap);
       const ty = y + row * (tileH + gap);
 
-      fillRoundRect(ctx, tx, ty, colW, tileH, 20, pal.cardBg, pal.cardBorder, 1.5);
+      const tileBg = t.isAward
+        ? hexToRgba(t.color || pal.gold, pal.isDark ? 0.14 : 0.09)
+        : pal.cardBg;
+      const tileBorder = t.isAward
+        ? hexToRgba(t.color || pal.gold, pal.isDark ? 0.45 : 0.35)
+        : pal.cardBorder;
 
+      fillRoundRect(ctx, tx, ty, colW, tileH, 20, tileBg, tileBorder, t.isAward ? 2 : 1.5);
+      if (t.isAward) {
+        fillRoundRect(ctx, tx, ty + 18, 6, tileH - 36, 3, t.color || pal.gold, null);
+      }
+
+      const leftPad = t.isAward ? 28 : 24;
       ctx.textAlign = 'left';
       ctx.textBaseline = 'middle';
-      ctx.font = `800 17px ${FONT_BODY}`;
-      ctx.fillStyle = pal.textMuted;
-      ctx.fillText(t.label, tx + 24, ty + 34);
+      ctx.font = `800 16px ${FONT_BODY}`;
+      ctx.fillStyle = t.isAward ? (t.color || pal.gold) : pal.textMuted;
+      ctx.fillText(t.label, tx + leftPad, ty + 32);
 
-      drawFitText(ctx, String(t.value), tx + 24, ty + tileH * 0.54, colW - 48, 42, 900, t.color || pal.textPrimary, 'left', FONT_HEAD);
+      const valSize = t.isAward ? 31 : 42;
+      drawFitText(ctx, String(t.value), tx + leftPad, ty + tileH * 0.54, colW - leftPad - 20, valSize, 900, t.isAward ? pal.textPrimary : (t.color || pal.textPrimary), 'left', FONT_HEAD);
 
       if (t.sub) {
-        drawFitText(ctx, String(t.sub), tx + 24, ty + tileH - 26, colW - 48, 17, 600, pal.textSecondary, 'left', FONT_BODY);
+        drawFitText(ctx, String(t.sub), tx + leftPad, ty + tileH - 25, colW - leftPad - 20, 17, 600, pal.textSecondary, 'left', FONT_BODY);
       }
     });
     const rows = Math.ceil(tiles.length / cols);
     return rows * tileH + Math.max(0, rows - 1) * gap;
+  }
+
+  function computeMatchPlayerHighlights(p, fullMatch, isHome, posFlags, pal) {
+    const awards = [];
+    if (!fullMatch || !fullMatch.player_stats) return awards;
+    const teamList = (isHome ? fullMatch.player_stats.home : fullMatch.player_stats.away) || [];
+    const allList = [...(fullMatch.player_stats.home || []), ...(fullMatch.player_stats.away || [])];
+    const teamTotalPts = teamList.reduce((s, x) => s + (x.points || 0), 0);
+
+    const isTopIn = (list, getter, minVal) => {
+      const val = getter(p);
+      if (val < minVal) return false;
+      const maxV = Math.max(...list.map(getter));
+      return val === maxV && maxV >= minVal;
+    };
+
+    const pts = p.points || 0;
+    const aces = (p.serve && p.serve.aces) || 0;
+    const blks = (p.block && p.block.points) || 0;
+    const digs = p.digs || 0;
+    const wl = p.wl || 0;
+    const att = p.attack || {};
+    const rec = p.reception || {};
+    const setSt = p.setting || {};
+    const sharePct = teamTotalPts > 0 ? Math.round((pts / teamTotalPts) * 100) : 0;
+
+    if (!posFlags.isLibero && isTopIn(allList, x => x.points || 0, 8)) {
+      awards.push({ isAward: true, label: '🏆 MAÇTA ÖNE ÇIKAN', value: 'Maçın En Skoreri', sub: `${pts} Sayı${sharePct > 0 ? ` • Takımın %${sharePct}'i` : ''}`, color: pal.gold });
+    } else if (!posFlags.isLibero && isTopIn(teamList, x => x.points || 0, 6)) {
+      awards.push({ isAward: true, label: '🏆 TAKIMDA ÖNE ÇIKAN', value: 'Takımın En Skoreri', sub: `${pts} Sayı${sharePct > 0 ? ` • Takımın %${sharePct}'i` : ''}`, color: pal.gold });
+    }
+
+    if (!posFlags.isLibero && isTopIn(allList, x => (x.serve && x.serve.aces) || 0, 2)) {
+      awards.push({ isAward: true, label: '⚡ MAÇTA ÖNE ÇIKAN', value: 'Maçın En Çok Ace Atanı', sub: `${aces} Direkt Servis Sayısı`, color: pal.green });
+    } else if (!posFlags.isLibero && isTopIn(teamList, x => (x.serve && x.serve.aces) || 0, 2)) {
+      awards.push({ isAward: true, label: '⚡ TAKIMDA ÖNE ÇIKAN', value: 'Takımın En Çok Ace Atanı', sub: `${aces} Direkt Servis Sayısı`, color: pal.green });
+    }
+
+    if (!posFlags.isLibero && isTopIn(allList, x => (x.block && x.block.points) || 0, 2)) {
+      awards.push({ isAward: true, label: '🧱 MAÇTA ÖNE ÇIKAN', value: 'Maçın En Çok Blok Yapanı', sub: `${blks} Blok • ${(p.block && p.block.touches) || 0} Temas`, color: pal.rose });
+    } else if (!posFlags.isLibero && isTopIn(teamList, x => (x.block && x.block.points) || 0, 2)) {
+      awards.push({ isAward: true, label: '🧱 TAKIMDA ÖNE ÇIKAN', value: 'Takımın En Çok Blok Yapanı', sub: `${blks} Blok • ${(p.block && p.block.touches) || 0} Temas`, color: pal.rose });
+    }
+
+    if (isTopIn(allList, x => x.digs || 0, 5)) {
+      awards.push({ isAward: true, label: '🛡️ MAÇTA ÖNE ÇIKAN', value: 'Maçın En Çok Dig Yapanı', sub: `${digs} Kurtarma • %${p.dig_pct || 0} Başarı`, color: pal.brandBlue });
+    } else if (isTopIn(teamList, x => x.digs || 0, 5)) {
+      awards.push({ isAward: true, label: '🛡️ TAKIMDA ÖNE ÇIKAN', value: 'Takımın En Çok Dig Yapanı', sub: `${digs} Kurtarma • %${p.dig_pct || 0} Başarı`, color: pal.brandBlue });
+    }
+
+    if (!posFlags.isLibero && (att.total || 0) >= 10) {
+      const qualAll = allList.filter(x => (x.attack && x.attack.total >= 10));
+      const qualTeam = teamList.filter(x => (x.attack && x.attack.total >= 10));
+      if (qualAll.length && isTopIn(qualAll, x => (x.attack && x.attack.kill_pct) || 0, 40)) {
+        awards.push({ isAward: true, label: '⚔️ MAÇTA ÖNE ÇIKAN', value: 'Maçın En Yüksek Hücum %', sub: `%${att.kill_pct} (${att.kills}/${att.total} Kill)`, color: pal.brandBlue });
+      } else if (qualTeam.length && isTopIn(qualTeam, x => (x.attack && x.attack.kill_pct) || 0, 40)) {
+        awards.push({ isAward: true, label: '⚔️ TAKIMDA ÖNE ÇIKAN', value: 'Takımın Hücum % Lideri', sub: `%${att.kill_pct} (${att.kills}/${att.total} Kill)`, color: pal.brandBlue });
+      }
+    }
+
+    if ((posFlags.isLibero || posFlags.isOH) && (rec.total || 0) >= 8) {
+      const qualAllR = allList.filter(x => (x.reception && x.reception.total >= 8));
+      const qualTeamR = teamList.filter(x => (x.reception && x.reception.total >= 8));
+      if (qualAllR.length && isTopIn(qualAllR, x => (x.reception && x.reception.pos_pct) || 0, 35)) {
+        awards.push({ isAward: true, label: '🎯 MAÇTA ÖNE ÇIKAN', value: 'Maçın Manşet Lideri', sub: `%${rec.pos_pct} (+) • ${rec.total} Manşet`, color: pal.green });
+      } else if (qualTeamR.length && isTopIn(qualTeamR, x => (x.reception && x.reception.pos_pct) || 0, 35)) {
+        awards.push({ isAward: true, label: '🎯 TAKIMDA ÖNE ÇIKAN', value: 'Takımın Manşet Lideri', sub: `%${rec.pos_pct} (+) • ${rec.total} Manşet`, color: pal.green });
+      }
+    }
+
+    if (posFlags.isSetter && isTopIn(allList, x => (x.setting && x.setting.assists) || 0, 10)) {
+      awards.push({ isAward: true, label: '👐 MAÇTA ÖNE ÇIKAN', value: 'Maçın Asist Lideri', sub: `${setSt.assists} Pasör Asisti • %${setSt.assist_pct || 0}`, color: pal.isDark ? '#C084FC' : '#7C3AED' });
+    }
+
+    if (!posFlags.isLibero && isTopIn(allList, x => x.wl || 0, 6)) {
+      awards.push({ isAward: true, label: '📈 MAÇTA ÖNE ÇIKAN', value: 'Maçın En Yüksek W/L\'si', sub: `+${wl} Net Katkı`, color: pal.green });
+    } else if (!posFlags.isLibero && isTopIn(teamList, x => x.wl || 0, 5)) {
+      awards.push({ isAward: true, label: '📈 TAKIMDA ÖNE ÇIKAN', value: 'Takımın W/L Lideri', sub: `+${wl} Net Katkı`, color: pal.green });
+    }
+
+    return awards;
+  }
+
+  function computeSeasonPlayerHighlights(p, ranks, posFlags, pal) {
+    const awards = [];
+    const allLeague = typeof getAllLeaguePlayersStats === 'function' ? getAllLeaguePlayersStats() : [];
+    const teamList = allLeague.filter(x => x.teamCode === p.teamCode);
+    const isTopTeam = (getter, minVal) => {
+      const val = getter(p);
+      if (val < minVal || !teamList.length) return false;
+      return val === Math.max(...teamList.map(getter));
+    };
+
+    const crown = (typeof activeLeague !== 'undefined' && activeLeague === 'efeler') ? 'Kralı' : 'Kraliçesi';
+    if (!posFlags.isLibero && ranks && ranks.points_rank === 1) {
+      awards.push({ isAward: true, label: '👑 LİG ZİRVESİ', value: `Ligin Sayı ${crown}`, sub: `${p.points} Sayı ile #1 sırada`, color: pal.gold });
+    } else if (!posFlags.isLibero && isTopTeam(x => x.points || 0, 20)) {
+      awards.push({ isAward: true, label: '🏆 TAKIM LİDERİ', value: 'Takımın En Skoreri', sub: `${p.points} Sayı • Ligde #${ranks ? ranks.points_rank : '-'}`, color: pal.gold });
+    }
+
+    if (!posFlags.isLibero && ranks && ranks.aces_rank === 1) {
+      awards.push({ isAward: true, label: '⚡ LİG ZİRVESİ', value: `Ligin Ace ${crown}`, sub: `${p.aces} Ace ile #1 sırada`, color: pal.green });
+    } else if (!posFlags.isLibero && isTopTeam(x => x.aces || 0, 5)) {
+      awards.push({ isAward: true, label: '⚡ TAKIM LİDERİ', value: 'Takımın En Çok Ace Atanı', sub: `${p.aces} Ace • Ligde #${ranks ? ranks.aces_rank : '-'}`, color: pal.green });
+    }
+
+    if (!posFlags.isLibero && ranks && ranks.blocks_rank === 1) {
+      awards.push({ isAward: true, label: '🧱 LİG ZİRVESİ', value: `Ligin Blok ${crown}`, sub: `${p.blocks} Blok ile #1 sırada`, color: pal.rose });
+    } else if (!posFlags.isLibero && isTopTeam(x => x.blocks || 0, 8)) {
+      awards.push({ isAward: true, label: '🧱 TAKIM LİDERİ', value: 'Takımın En Çok Blok Yapanı', sub: `${p.blocks} Blok • Ligde #${ranks ? ranks.blocks_rank : '-'}`, color: pal.rose });
+    }
+
+    if (isTopTeam(x => x.digs || 0, 15)) {
+      awards.push({ isAward: true, label: '🛡️ TAKIM LİDERİ', value: 'Takımın En Çok Dig Yapanı', sub: `${p.digs} Dig • Ligde #${ranks ? ranks.digs_rank : '-'}`, color: pal.brandBlue });
+    }
+
+    if (posFlags.isSetter && isTopTeam(x => x.assists || 0, 30)) {
+      awards.push({ isAward: true, label: '👐 TAKIM LİDERİ', value: 'Takımın Asist Lideri', sub: `${p.assists} Asist • Ligde #${ranks ? ranks.assists_rank : '-'}`, color: pal.isDark ? '#C084FC' : '#7C3AED' });
+    }
+
+    return awards;
   }
 
   function drawComparisonBars(ctx, x, y, w, rows, homeColor, awayColor, pal) {
@@ -467,12 +600,16 @@
     ctx.font = `700 23px ${FONT_BODY}`;
     ctx.fillStyle = pal.textSecondary;
     const setCount = p.sets_played_count || (p.sets_played && p.sets_played.length) || sets.length || 3;
-    ctx.fillText(`${teamMeta.full_name || teamMeta.short_name || ''}  •  ${setCount} Set Oynadı`, 216, heroY + 136);
+    ctx.fillText(`${teamMeta.full_name || teamMeta.short_name || ''}  •  ${setCount} Set`, 216, heroY + 136);
 
-    // Position-aware Hero KPIs
+    // Position flags (accurate position-aware stat selection)
     const posLow = (p.position || '').toLowerCase();
     const isLibero = posLow.includes('libero');
-    const isSetter = posLow.includes('pasör') && !posLow.includes('çapraz');
+    const isOpposite = posLow.includes('çapraz');
+    const isMiddle = posLow.includes('orta');
+    const isSetter = posLow.includes('pasör') && !isOpposite;
+    const isOH = !isLibero && !isOpposite && !isMiddle && !isSetter;
+    const posFlags = { isLibero, isOpposite, isMiddle, isSetter, isOH };
 
     const att = p.attack || {};
     const srv = p.serve || {};
@@ -506,46 +643,81 @@
     const kpiY = heroY + (isStory ? 210 : 184);
     drawHeroKpiRow(ctx, 64, kpiY, W - 128, isStory ? 205 : 178, heroKpis, pal);
 
-    // 6 Detailed Stat Tiles (2 cols x 3 rows)
+    // Position-aware 6 Tiles (NO irrelevant reception/assist for Opposites & Middles; filled with Match/Team Highlights!)
     const tilesY = kpiY + (isStory ? 245 : 206);
-    const tiles = [
-      {
-        label: 'HÜCUM (KILLS)',
-        value: `${att.kills || 0} / ${att.total || 0}`,
-        sub: `%${att.kill_pct || 0} Başarı • ${att.errors || 0} Hata • ${att.blocked || 0} Bloklandı`,
-        color: pal.brandBlue
-      },
-      {
-        label: 'BLOK PERFORMANSI',
-        value: `${blk.points || 0} Blok`,
-        sub: `${blk.touches || 0} Blok Teması • ${blk.errors || 0} Hata`,
-        color: pal.rose
-      },
-      {
-        label: 'SERVİS & ACE',
-        value: `${srv.aces || 0} Ace`,
-        sub: `${srv.total || 0} Servis • ${srv.errors || 0} Servis Hatası`,
-        color: pal.green
-      },
-      {
-        label: 'MANŞET KARŞILAMA',
-        value: (rec.total || 0) > 0 ? `%${rec.pos_pct || 0} (+)` : '—',
-        sub: (rec.total || 0) > 0 ? `%${rec.perf_pct || 0} (++) • ${rec.total} Manşet • ${rec.errors || 0} Hata` : 'Manşet verisi yok',
-        color: pal.gold
-      },
-      {
-        label: 'DEFANS (DİG)',
-        value: `${p.digs || 0} Dig`,
-        sub: (p.dig_total || 0) > 0 ? `%${p.dig_pct || 0} Başarı (${p.digs}/${p.dig_total})` : 'Defans denemesi yok',
-        color: pal.brandBlue
-      },
-      {
-        label: 'PASÖR ASİSTİ',
-        value: `${setSt.assists || 0} Asist`,
-        sub: (setSt.total || 0) > 0 ? `%${setSt.assist_pct || 0} Başarı (${setSt.total} Pas)` : 'Pas dağıtımı yok',
-        color: pal.isDark ? '#C084FC' : '#7C3AED'
-      }
-    ];
+    const tileAttack = {
+      label: 'HÜCUM (KILLS)',
+      value: `${att.kills || 0} / ${att.total || 0}`,
+      sub: `%${att.kill_pct || 0} Başarı • ${att.errors || 0} Hata • ${att.blocked || 0} Bloklandı`,
+      color: pal.brandBlue
+    };
+    const tileBlock = {
+      label: 'BLOK PERFORMANSI',
+      value: `${blk.points || 0} Blok`,
+      sub: `${blk.touches || 0} Blok Teması • ${blk.errors || 0} Hata`,
+      color: pal.rose
+    };
+    const tileServe = {
+      label: 'SERVİS & ACE',
+      value: `${srv.aces || 0} Ace`,
+      sub: `${srv.total || 0} Servis • ${srv.errors || 0} Servis Hatası`,
+      color: pal.green
+    };
+    const tileDig = {
+      label: 'DEFANS (DİG)',
+      value: `${p.digs || 0} Dig`,
+      sub: (p.dig_total || 0) > 0 ? `%${p.dig_pct || 0} Başarı (${p.digs}/${p.dig_total})` : 'Defans denemesi yok',
+      color: pal.brandBlue
+    };
+    const tileRec = {
+      label: 'MANŞET KARŞILAMA',
+      value: (rec.total || 0) > 0 ? `%${rec.pos_pct || 0} (+)` : '—',
+      sub: (rec.total || 0) > 0 ? `%${rec.perf_pct || 0} (++) • ${rec.total} Manşet • ${rec.errors || 0} Hata` : 'Manşet denemesi yok',
+      color: pal.gold
+    };
+    const tileSet = {
+      label: 'PASÖR ASİSTİ',
+      value: `${setSt.assists || 0} Asist`,
+      sub: (setSt.total || 0) > 0 ? `%${setSt.assist_pct || 0} Başarı (${setSt.total} Pas)` : 'Pas dağıtımı yok',
+      color: pal.isDark ? '#C084FC' : '#7C3AED'
+    };
+
+    let tiles;
+    if (isLibero) {
+      tiles = [
+        tileRec,
+        tileDig,
+        { label: 'MÜKEMMEL MANŞET (++)', value: `${rec.perf || 0} / ${rec.total || 0}`, sub: `%${rec.perf_pct || 0} Mükemmel Oranı`, color: pal.green },
+        { label: 'HATA KONTROLÜ', value: `${(rec.errors || 0) + (p.dig_errors || 0)} Hata`, sub: `${rec.errors || 0} Manşet • ${p.dig_errors || 0} Defans Hatası`, color: pal.rose }
+      ];
+    } else if (isOpposite || isMiddle) {
+      tiles = [tileAttack, tileBlock, tileServe, tileDig];
+    } else if (isSetter) {
+      tiles = [tileSet, tileAttack, tileBlock, tileServe, tileDig];
+    } else {
+      tiles = [tileAttack, tileRec, tileServe, tileBlock, tileDig];
+    }
+
+    const awards = computeMatchPlayerHighlights(p, data.fullMatch, isHome, posFlags, pal);
+    const teamList = (data.fullMatch && data.fullMatch.player_stats && (isHome ? data.fullMatch.player_stats.home : data.fullMatch.player_stats.away)) || [];
+    const teamPts = teamList.reduce((s, x) => s + (x.points || 0), 0);
+    const sharePct = teamPts > 0 ? Math.round(((p.points || 0) / teamPts) * 100) : 0;
+    const fallbacks = isLibero
+      ? [
+          { label: 'TOPLAM TEMAS', value: `${(rec.total || 0) + (p.dig_total || 0)}`, sub: `${rec.total || 0} Manşet + ${p.dig_total || 0} Defans`, color: pal.brandBlue },
+          { label: 'SET BAŞINA DİG', value: `${((p.digs || 0) / Math.max(setCount, 1)).toFixed(1)}`, sub: `${setCount} Sette ${p.digs || 0} Dig`, color: pal.gold }
+        ]
+      : [
+          { label: 'TAKIM SAYI PAYI', value: `%${sharePct}`, sub: `${p.points || 0} / ${teamPts} Takım Sayısı`, color: pal.gold },
+          { label: 'BLOK + ACE KATKISI', value: `${(blk.points || 0) + (srv.aces || 0)} Sayı`, sub: `${blk.points || 0} Blok • ${srv.aces || 0} Ace`, color: pal.green },
+          { label: 'HÜCUM ETKİNLİĞİ', value: `%${att.eff_pct || 0}`, sub: `${att.kills || 0} Kill • ${(att.errors || 0) + (att.blocked || 0)} Kayıp`, color: pal.brandBlue }
+        ];
+
+    const extras = [...awards, ...fallbacks];
+    let ei = 0;
+    while (tiles.length < 6 && ei < extras.length) {
+      tiles.push(extras[ei++]);
+    }
     const gridH = drawStatTileGrid(ctx, 64, tilesY, W - 128, isStory ? 156 : 126, 2, tiles, pal);
 
     // Set Scores Strip at bottom
@@ -639,7 +811,11 @@
 
     const posLow = (p.position || '').toLowerCase();
     const isLibero = posLow.includes('libero');
-    const isSetter = posLow.includes('pasör') && !posLow.includes('çapraz');
+    const isOpposite = posLow.includes('çapraz');
+    const isMiddle = posLow.includes('orta');
+    const isSetter = posLow.includes('pasör') && !isOpposite;
+    const isOH = !isLibero && !isOpposite && !isMiddle && !isSetter;
+    const posFlags = { isLibero, isOpposite, isMiddle, isSetter, isOH };
     const setsN = Math.max(p.sets_played || 1, 1);
     const killPct = p.attacks > 0 ? ((p.kills / p.attacks) * 100).toFixed(1) : '0.0';
     const effPct = p.attacks > 0 ? (((p.kills - (p.attack_errors || 0) - (p.attack_blocked || 0)) / p.attacks) * 100).toFixed(1) : '0.0';
@@ -674,14 +850,40 @@
     drawHeroKpiRow(ctx, 64, kpiY, W - 128, isStory ? 210 : 184, heroKpis, pal);
 
     const tilesY = kpiY + (isStory ? 250 : 216);
-    const tiles = [
-      { label: 'HÜCUM (KILLS)', value: `${p.kills || 0}`, sub: `${p.attacks || 0} Deneme • %${killPct} Kill • %${effPct} Etk.`, color: pal.brandBlue },
-      { label: 'KAZANILAN BLOK', value: `${p.blocks || 0}`, sub: `${((p.blocks || 0) / setsN).toFixed(2)} Blok / Set`, color: pal.rose },
-      { label: 'SERVİS ACE', value: `${p.aces || 0}`, sub: `${((p.aces || 0) / setsN).toFixed(2)} Ace / Set${(p.serve_total || 0) > 0 ? ` • ${p.serve_total} Servis` : ''}`, color: pal.green },
-      { label: 'MANŞET', value: (p.rec_total || 0) > 0 ? `%${recPosPct}` : '—', sub: (p.rec_total || 0) > 0 ? `%${recPerfPct} Mükemmel • ${p.rec_total} Toplam` : 'Manşet verisi yok', color: pal.gold },
-      { label: 'SAVUNMA (DİG)', value: `${p.digs || 0}`, sub: `%${digPct} Başarı • ${((p.digs || 0) / setsN).toFixed(2)} Dig / Set`, color: pal.brandBlue },
-      { label: 'PASÖR ASİSTİ', value: `${p.assists || 0}`, sub: (p.set_total || 0) > 0 ? `%${assistPct} Başarı (${p.set_total} Pas)` : 'Pas dağıtımı yok', color: pal.isDark ? '#C084FC' : '#7C3AED' }
+    const sTileAtt = { label: 'HÜCUM (KILLS)', value: `${p.kills || 0}`, sub: `${p.attacks || 0} Deneme • %${killPct} Kill • %${effPct} Etk.`, color: pal.brandBlue };
+    const sTileBlk = { label: 'KAZANILAN BLOK', value: `${p.blocks || 0}`, sub: `${((p.blocks || 0) / setsN).toFixed(2)} Blok / Set`, color: pal.rose };
+    const sTileAce = { label: 'SERVİS ACE', value: `${p.aces || 0}`, sub: `${((p.aces || 0) / setsN).toFixed(2)} Ace / Set${(p.serve_total || 0) > 0 ? ` • ${p.serve_total} Servis` : ''}`, color: pal.green };
+    const sTileRec = { label: 'MANŞET', value: (p.rec_total || 0) > 0 ? `%${recPosPct}` : '—', sub: (p.rec_total || 0) > 0 ? `%${recPerfPct} Mükemmel • ${p.rec_total} Toplam` : 'Manşet verisi yok', color: pal.gold };
+    const sTileDig = { label: 'SAVUNMA (DİG)', value: `${p.digs || 0}`, sub: `%${digPct} Başarı • ${((p.digs || 0) / setsN).toFixed(2)} Dig / Set`, color: pal.brandBlue };
+    const sTileSet = { label: 'PASÖR ASİSTİ', value: `${p.assists || 0}`, sub: (p.set_total || 0) > 0 ? `%${assistPct} Başarı (${p.set_total} Pas)` : 'Pas dağıtımı yok', color: pal.isDark ? '#C084FC' : '#7C3AED' };
+
+    let tiles;
+    if (isLibero) {
+      tiles = [
+        sTileRec,
+        sTileDig,
+        { label: 'MÜKEMMEL MANŞET (++)', value: `%${recPerfPct}`, sub: `${p.rec_perf || 0} / ${p.rec_total || 0} Manşet`, color: pal.green },
+        { label: 'SET BAŞINA DİG', value: `${((p.digs || 0) / setsN).toFixed(2)}`, sub: `${p.sets_played || 0} Sette ${p.digs || 0} Dig`, color: pal.gold }
+      ];
+    } else if (isOpposite || isMiddle) {
+      tiles = [sTileAtt, sTileBlk, sTileAce, sTileDig];
+    } else if (isSetter) {
+      tiles = [sTileSet, sTileAtt, sTileBlk, sTileAce, sTileDig];
+    } else {
+      tiles = [sTileAtt, sTileRec, sTileAce, sTileBlk, sTileDig];
+    }
+
+    const sAwards = computeSeasonPlayerHighlights(p, ranks, posFlags, pal);
+    const sFallbacks = [
+      { label: 'MAÇ BAŞINA SAYI', value: `${((p.points || 0) / Math.max(p.matches_played || 1, 1)).toFixed(1)}`, sub: `${p.matches_played || 0} Maçta ${p.points || 0} Sayı`, color: pal.gold },
+      { label: 'BLOK + ACE KATKISI', value: `${(p.blocks || 0) + (p.aces || 0)} Sayı`, sub: `${p.blocks || 0} Blok • ${p.aces || 0} Ace`, color: pal.green },
+      { label: 'HÜCUM ETKİNLİĞİ', value: `%${effPct}`, sub: `${p.kills || 0} Kill • ${p.attacks || 0} Deneme`, color: pal.brandBlue }
     ];
+    const sExtras = [...sAwards, ...sFallbacks];
+    let si = 0;
+    while (tiles.length < 6 && si < sExtras.length) {
+      tiles.push(sExtras[si++]);
+    }
     drawStatTileGrid(ctx, 64, tilesY, W - 128, isStory ? 165 : 138, 2, tiles, pal);
 
     drawBrandFooter(ctx, W, H, pal, `${leagueCfg.shortName} • 2026-27`);
@@ -954,6 +1156,7 @@
       teamMeta,
       oppMeta,
       isHome,
+      fullMatch: matchData,
       sets: matchData.sets || [],
       matchMeta: {
         leagueUpper: cfg.upperName,
