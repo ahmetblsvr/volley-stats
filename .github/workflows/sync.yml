@@ -2,8 +2,10 @@ name: SetLine Auto Sync (Sultanlar & Efeler)
 
 on:
   schedule:
-    # Her 15 dakikada bir oynanan maçları kontrol edip yeni biten maçları otomatik yayınlar
-    - cron: "*/15 * * * *"
+    # Günlük sabah fikstür kontrolü (06:00 TRT = 03:00 UTC)
+    - cron: "0 3 * * *"
+    # Maç saatlerinde kontrol (12:00-00:45 TRT = 09:00-21:45 UTC) — sadece maç başlangıcından 1+ saat sonra çalışır
+    - cron: "*/15 9-21 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,16 +30,23 @@ jobs:
           python-version: "3.12"
           cache: "pip"
 
+      - name: Check if any match needs sync (1h+ after start)
+        id: check
+        run: python scripts/check_sync_needed.py
+
       - name: Install dependencies
+        if: steps.check.outputs.needs_sync == 'true'
         run: |
           pip install -r requirements.txt
           playwright install chromium
           playwright install-deps chromium
 
       - name: Run match-end sync
-        run: python scripts/auto_sync.py --league all
+        if: steps.check.outputs.needs_sync == 'true'
+        run: python scripts/auto_sync.py --league ${{ steps.check.outputs.league }}
 
       - name: Commit and push updated data
+        if: steps.check.outputs.needs_sync == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

@@ -36,7 +36,7 @@ import scrape_schedule
 import fetch_match
 import build_embedded_stats
 
-WATCH_START_AFTER = timedelta(minutes=80)
+WATCH_START_AFTER = timedelta(minutes=60)
 WATCH_GIVE_UP_AFTER = timedelta(hours=6)
 IDLE_MAX_SLEEP = timedelta(hours=6)
 MIN_SLEEP = timedelta(minutes=1)

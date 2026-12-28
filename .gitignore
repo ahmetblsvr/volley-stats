@@ -22,6 +22,7 @@ test_*.py
 debug_*.py
 inspect_*.py
 check_*.py
+!scripts/check_sync_needed.py
 capture_*.py
 log_requests.py
 quick_test.py
