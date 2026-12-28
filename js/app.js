@@ -1079,16 +1079,26 @@ function initFilterControls() {
     });
   }
 
+  const shareModalClose = document.getElementById('shareCardModalClose');
+  const shareModalOverlay = document.getElementById('shareCardModal');
+  if (shareModalClose && shareModalOverlay) {
+    shareModalClose.addEventListener('click', () => closeModal(shareModalOverlay));
+    shareModalOverlay.addEventListener('click', (e) => {
+      if (e.target === shareModalOverlay) closeModal(shareModalOverlay);
+    });
+  }
+
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeModal(document.getElementById('playerModal'));
       closeModal(document.getElementById('lineupModal'));
       closeModal(document.getElementById('leaderboardModal'));
       closeModal(document.getElementById('compareModal'));
+      closeModal(document.getElementById('shareCardModal'));
     }
   });
 
-  ['playerModal', 'lineupModal', 'leaderboardModal', 'compareModal'].forEach(id => {
+  ['playerModal', 'lineupModal', 'leaderboardModal', 'compareModal', 'shareCardModal'].forEach(id => {
     const overlay = document.getElementById(id);
     if (overlay) {
       overlay.addEventListener('wheel', (e) => {
@@ -3822,6 +3832,7 @@ window.openPlayerModalByShirt = function(teamKey, shirt) {
 };
 
 function openPlayerModal(p) {
+  window._lastModalPlayer = p;
   const modal = document.getElementById('playerModal');
   const header = document.getElementById('modalHeader');
   const body = document.getElementById('modalBody');
@@ -3874,6 +3885,7 @@ function openPlayerModal(p) {
           <span>•</span>
           <span class="badge badge-league" style="background:rgba(255,255,255,0.06); color:var(--text-primary); text-transform:uppercase;">${p.position || 'Oyuncu'}</span>
           <button class="btn btn-sm mb-0" onclick="closeModal(document.getElementById('playerModal')); openPlayerCompareModal('${cleanPlayerName}', '${playerTeamCode}')" style="background:rgba(0,240,255,0.12); color:var(--accent-cyan); border:1px solid rgba(0,240,255,0.3); font-weight:800; font-size:0.75rem; padding:0.2rem 0.6rem; border-radius:8px; cursor:pointer;" title="Başka Bir Oyuncuyla Karşılaştır">⚔️ Karşılaştır</button>
+          <button class="btn btn-sm mb-0 btn-share-inline" onclick="openMatchPlayerShareCard()" title="Sosyal Medya İstatistik Görseli Oluştur">📸 Paylaş</button>
         </div>
       </div>
     </div>
@@ -5137,6 +5149,7 @@ function renderPlayerProfileView(playerName, teamCode) {
 
   const teamMeta = getTeamMeta(p.teamCode);
   const ranks = getLeagueRanksForPlayer(p.name, p.teamCode);
+  window._lastProfilePlayer = { player: p, ranks };
   const cleanPlayerName = (p.name || '').replace(/'/g, "\\'");
 
   heroEl.innerHTML = `
@@ -5158,6 +5171,7 @@ function renderPlayerProfileView(playerName, teamCode) {
             <div class="pp-hero-name-row" style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
               <h1 class="pp-hero-name" style="font-family:var(--font-heading); font-size:2.1rem; font-weight:900; color:var(--text-primary); margin:0; line-height:1.15;">${getPlayerShortName(p.name)}</h1>
               <button class="btn btn-sm pp-compare-btn" onclick="openPlayerCompareModal('${cleanPlayerName}', '${p.teamCode}')" style="background:rgba(0,240,255,0.15); color:var(--accent-cyan); border:1px solid rgba(0,240,255,0.4); font-weight:800; font-size:0.82rem; padding:0.3rem 0.75rem; border-radius:10px; cursor:pointer;" title="Başka Bir Oyuncuyla Karşılaştır">⚔️ Karşılaştır</button>
+              <button class="btn btn-sm btn-share-inline" onclick="openSeasonPlayerShareCard()" title="Sezon İstatistik Görseli Oluştur">📸 Görsel Paylaş</button>
             </div>
             <div class="pp-hero-team" style="margin-top:0.35rem; display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap; cursor:pointer;" onclick="selectAndLoadTeam('${p.teamCode}')">
               ${getTeamLogoHTML(teamMeta, 'sm')}

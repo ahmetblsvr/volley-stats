@@ -17,7 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- Chart.js -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <link rel="stylesheet" href="css/styles.css?v=20261228">
+  <link rel="stylesheet" href="css/styles.css?v=20261228b">
 </head>
 <body data-theme="light">
   <!-- App Header -->
@@ -157,6 +157,7 @@
             <div class="match-meta-group">
               <span class="badge badge-tv" id="metaTVChannel"></span>
               <span class="meta-item meta-hall-pill" id="metaHall"></span>
+              <button type="button" id="btnShareMatchCard" class="btn-share-pill" onclick="openCurrentMatchShareCard()" title="Sosyal Medyada Paylaşılacak Maç Görseli Oluştur">📸 Görsel</button>
             </div>
           </div>
 
@@ -953,6 +954,39 @@
     </div>
   </div>
 
+  <!-- Social Media Share Card Studio Modal -->
+  <div class="modal-overlay" id="shareCardModal" aria-hidden="true">
+    <div class="modal-card share-card-modal-box">
+      <button class="modal-close" id="shareCardModalClose">&times;</button>
+      <div class="modal-header share-card-modal-header">
+        <h3 id="shareCardModalTitle" style="font-family:var(--font-heading); font-size:1.2rem; font-weight:900; margin:0; color:var(--text-primary);">📸 Paylaşım Görseli</h3>
+        <span style="font-size:0.78rem; color:var(--text-muted); font-weight:600;">Yüksek çözünürlüklü PNG • Instagram / X / WhatsApp uyumlu</span>
+      </div>
+      <div class="modal-body share-card-modal-body">
+        <div class="share-card-controls">
+          <div class="share-opt-group" id="shareCardFormatGroup">
+            <button type="button" class="share-opt-btn active" data-share-format="post" onclick="setShareCardFormat('post')">📱 4:5 Gönderi</button>
+            <button type="button" class="share-opt-btn" data-share-format="story" onclick="setShareCardFormat('story')">📲 9:16 Hikaye</button>
+          </div>
+          <div class="share-opt-group" id="shareCardThemeGroup">
+            <button type="button" class="share-opt-btn active" data-share-theme="dark" onclick="setShareCardTheme('dark')">🌙 Gece</button>
+            <button type="button" class="share-opt-btn" data-share-theme="light" onclick="setShareCardTheme('light')">☀️ Gündüz</button>
+          </div>
+        </div>
+
+        <div class="share-preview-stage">
+          <img id="shareCardPreviewImg" alt="SetLine İstatistik Görseli Önizleme" class="share-preview-img" />
+          <canvas id="shareCardCanvas" style="display:none;"></canvas>
+        </div>
+
+        <div class="share-actions-bar">
+          <button type="button" class="btn-share-primary" onclick="downloadShareCardPng()">⬇️ PNG İndir</button>
+          <button type="button" id="btnShareCardNative" class="btn-share-secondary" onclick="nativeShareCardPng()">📤 Paylaş / Kopyala</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Footer -->
   <footer class="app-footer">
     <div class="footer-container">
@@ -962,6 +996,7 @@
   </footer>
 
   <script src="data/sultanlar/embedded_stats.js?v=20261228"></script>
-  <script src="js/app.js?v=20261228c"></script></script>
+  <script src="js/app.js?v=20261228d"></script>
+  <script src="js/share_card.js?v=20261228"></script>
 </body>
 </html>
