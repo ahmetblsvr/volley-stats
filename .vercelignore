@@ -1,0 +1,12 @@
+.venv
+venv
+__pycache__
+*.pyc
+raw_data
+scripts
+.github
+requirements.txt
+*.py
+*.bat
+*.log
+scratch

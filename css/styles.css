@@ -203,14 +203,19 @@ body {
 /* ==========================================================================
    APP HEADER
    ========================================================================== */
-.app-header {
-  background: var(--bg-surface);
-  border-bottom: 1px solid var(--border-subtle);
+.site-sticky-chrome {
   position: sticky;
   top: 0;
   z-index: 1000;
-  padding: 0.85rem 1.5rem;
+  width: 100%;
+  background: var(--bg-surface);
   box-shadow: var(--shadow-sm);
+}
+
+.app-header {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.78rem 1.5rem;
 }
 
 /* ==========================================================================
@@ -219,10 +224,6 @@ body {
 .main-top-nav {
   background: var(--bg-surface);
   border-bottom: 1px solid var(--border-subtle);
-  position: sticky;
-  top: 64px;
-  z-index: 990;
-  box-shadow: var(--shadow-sm);
 }
 
 .main-top-nav-container {
@@ -2460,10 +2461,10 @@ body {
    COMPREHENSIVE MOBILE RESPONSIVENESS & TOUCH OPTIMIZATION SYSTEM
    ========================================================================== */
 
-/* Prevent horizontal scroll leakage globally */
+/* Prevent horizontal scroll leakage globally without breaking position:sticky */
 html, body {
-  overflow-x: hidden;
-  max-width: 100vw;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 /* --------------------------------------------------------------------------
@@ -3179,15 +3180,10 @@ html, body {
 
 @media (max-width: 768px) {
   /* Mobilde üst header sabit kalıp ekranın %20'sini kaplamasın; sadece menü çubuğu sabit kalsın */
-  .app-header {
-    position: relative;
-    top: auto;
-  }
-
-  .main-top-nav {
+  .site-sticky-chrome {
     position: sticky;
     top: 0;
-    z-index: 990;
+    z-index: 1000;
   }
 
   .team-overview-grid,
