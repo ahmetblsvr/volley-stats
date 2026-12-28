@@ -1373,7 +1373,7 @@
         }
       },
       {
-        "name": "Omer Furkan Dur",
+        "name": "Ömer Furkan Dur",
         "firstName": "Omer Furkan",
         "lastName": "Dur",
         "shirt": 14,
@@ -2288,7 +2288,7 @@
         }
       },
       {
-        "name": "Georgi Slavchov Seganov",
+        "name": "Georgi Seganov",
         "firstName": "Georgi Slavchov",
         "lastName": "Seganov",
         "shirt": 8,
@@ -3204,7 +3204,7 @@
         }
       },
       {
-        "name": "Luka Antton Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka Antton",
         "lastName": "Marttilla",
         "shirt": 70,
@@ -3662,7 +3662,7 @@
         }
       },
       {
-        "name": "Eemi Arjo Tapani Tervaportti",
+        "name": "Eemi Tervaportti",
         "firstName": "Eemi Arjo Tapani",
         "lastName": "Tervaportti",
         "shirt": 14,
@@ -8236,7 +8236,7 @@
         }
       },
       {
-        "name": "Luka Antton Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka Antton",
         "lastName": "Marttilla",
         "shirt": 70,
@@ -8467,7 +8467,7 @@
     ],
     "setters": [
       {
-        "name": "Eemi Arjo Tapani Tervaportti",
+        "name": "Eemi Tervaportti",
         "firstName": "Eemi Arjo Tapani",
         "lastName": "Tervaportti",
         "shirt": 14,
@@ -8924,7 +8924,7 @@
         }
       },
       {
-        "name": "Georgi Slavchov Seganov",
+        "name": "Georgi Seganov",
         "firstName": "Georgi Slavchov",
         "lastName": "Seganov",
         "shirt": 8,
@@ -10985,7 +10985,7 @@
         }
       },
       {
-        "name": "Eemi Arjo Tapani Tervaportti",
+        "name": "Eemi Tervaportti",
         "firstName": "Eemi Arjo Tapani",
         "lastName": "Tervaportti",
         "shirt": 14,
@@ -11444,7 +11444,7 @@
     ],
     "servers": [
       {
-        "name": "Luka Antton Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka Antton",
         "lastName": "Marttilla",
         "shirt": 70,
@@ -11673,7 +11673,7 @@
         }
       },
       {
-        "name": "Eemi Arjo Tapani Tervaportti",
+        "name": "Eemi Tervaportti",
         "firstName": "Eemi Arjo Tapani",
         "lastName": "Tervaportti",
         "shirt": 14,
@@ -13049,7 +13049,7 @@
         }
       },
       {
-        "name": "Luka Antton Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka Antton",
         "lastName": "Marttilla",
         "shirt": 70,

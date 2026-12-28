@@ -1,1 +1,1462 @@
-{}
+{
+  "Abdullah Cam": {
+    "full_name": "Abdullah Cam",
+    "short_name": "Abdullah Cam",
+    "shirt_name": "Cam"
+  },
+  "Abdulsamet Sineren": {
+    "full_name": "Abdulsamet Sineren",
+    "short_name": "Abdulsamet Sineren",
+    "shirt_name": "Sineren"
+  },
+  "Abdulsamet Yalcin": {
+    "full_name": "Abdulsamet Yalcin",
+    "short_name": "Abdulsamet Yalcin",
+    "shirt_name": "Yalcin"
+  },
+  "Abdulvahap Han": {
+    "full_name": "Abdulvahap Han",
+    "short_name": "Abdulvahap Han",
+    "shirt_name": "Han"
+  },
+  "Adi Osmanovic": {
+    "full_name": "Adi Osmanovic",
+    "short_name": "Adi Osmanovic",
+    "shirt_name": "Osmanovic"
+  },
+  "Adis LAGUMDZİJA": {
+    "full_name": "Adis Lagumdzija",
+    "short_name": "Adis Lagumdzija",
+    "shirt_name": "Lagumdzija"
+  },
+  "Adis Lagumdzija": {
+    "full_name": "Adis Lagumdzija",
+    "short_name": "Adis Lagumdzija",
+    "shirt_name": "Lagumdzija"
+  },
+  "Ahmet Kaan Karacil": {
+    "full_name": "Ahmet Kaan Karacil",
+    "short_name": "Ahmet Kaan Karaçil",
+    "shirt_name": "Karaçil"
+  },
+  "Ahmet Karatas": {
+    "full_name": "Ahmet Karatas",
+    "short_name": "Ahmet Karatas",
+    "shirt_name": "Karatas"
+  },
+  "Ahmet Samet Baltaci": {
+    "full_name": "Ahmet Samet Baltaci",
+    "short_name": "Ahmet Samet Baltacı",
+    "shirt_name": "Baltacı"
+  },
+  "Ahmet Tumer": {
+    "full_name": "Ahmet Tumer",
+    "short_name": "Ahmet Tumer",
+    "shirt_name": "Tumer"
+  },
+  "Ahmetcan Buyukgoz": {
+    "full_name": "Ahmetcan Buyukgoz",
+    "short_name": "Ahmetcan Buyukgoz",
+    "shirt_name": "Buyukgoz"
+  },
+  "Alejandro Rodriguez Fuentes": {
+    "full_name": "Alejandro Rodriguez Fuentes",
+    "short_name": "Alejandro Fuentes",
+    "shirt_name": "Fuentes"
+  },
+  "Ali Fazli": {
+    "full_name": "Ali Fazli",
+    "short_name": "Ali Fazli",
+    "shirt_name": "Fazli"
+  },
+  "Ali Ihsan HEPER": {
+    "full_name": "Ali İhsan Heper",
+    "short_name": "Ali Heper",
+    "shirt_name": "Heper"
+  },
+  "Ali Ihsan Heper": {
+    "full_name": "Ali İhsan Heper",
+    "short_name": "Ali Heper",
+    "shirt_name": "Heper"
+  },
+  "Ali İhsan Heper": {
+    "full_name": "Ali İhsan Heper",
+    "short_name": "Ali Heper",
+    "shirt_name": "Heper"
+  },
+  "Alireza Abdolhamidi": {
+    "full_name": "Alireza Abdolhamidi",
+    "short_name": "Alireza Abdolhamidi",
+    "shirt_name": "Abdolhamidi"
+  },
+  "Arda BOSTAN": {
+    "full_name": "Arda Bostan",
+    "short_name": "Arda Bostan",
+    "shirt_name": "Bostan"
+  },
+  "Arda Bostan": {
+    "full_name": "Arda Bostan",
+    "short_name": "Arda Bostan",
+    "shirt_name": "Bostan"
+  },
+  "Arda Kara": {
+    "full_name": "Arda Kara",
+    "short_name": "Arda Kara",
+    "shirt_name": "Kara"
+  },
+  "Arslan Eksi": {
+    "full_name": "Arslan Eksi",
+    "short_name": "Arslan Eksi",
+    "shirt_name": "Eksi"
+  },
+  "Atakan TOPAL": {
+    "full_name": "Atakan Topal",
+    "short_name": "Atakan Topal",
+    "shirt_name": "Topal"
+  },
+  "Atakan Topal": {
+    "full_name": "Atakan Topal",
+    "short_name": "Atakan Topal",
+    "shirt_name": "Topal"
+  },
+  "Aykut Acar": {
+    "full_name": "Aykut Acar",
+    "short_name": "Aykut Acar",
+    "shirt_name": "Acar"
+  },
+  "Aykut Gedik": {
+    "full_name": "Aykut Gedik",
+    "short_name": "Aykut Gedik",
+    "shirt_name": "Gedik"
+  },
+  "Baha Akcagoz": {
+    "full_name": "Baha Akcagoz",
+    "short_name": "Baha Akcagoz",
+    "shirt_name": "Akcagoz"
+  },
+  "Bahadir Kuyucu": {
+    "full_name": "Bahadir Kuyucu",
+    "short_name": "Bahadir Kuyucu",
+    "shirt_name": "Kuyucu"
+  },
+  "Balean Rares": {
+    "full_name": "Rares Balean",
+    "short_name": "Rares Balean",
+    "shirt_name": "Balean"
+  },
+  "Barthelemy CHINENYEZE": {
+    "full_name": "Barthélémy Chinenyeze",
+    "short_name": "Barthélémy Chinenyeze",
+    "shirt_name": "Chinenyeze"
+  },
+  "Barthélémy Chinenyeze": {
+    "full_name": "Barthélémy Chinenyeze",
+    "short_name": "Barthélémy Chinenyeze",
+    "shirt_name": "Chinenyeze"
+  },
+  "Batu Ercan Akbaba": {
+    "full_name": "Batu Ercan Akbaba",
+    "short_name": "Batu Akbaba",
+    "shirt_name": "Akbaba"
+  },
+  "Batuhan Avci": {
+    "full_name": "Batuhan Avci",
+    "short_name": "Batuhan Avci",
+    "shirt_name": "Avci"
+  },
+  "Baturalp Burak Gungor": {
+    "full_name": "Baturalp Burak Gungor",
+    "short_name": "Burak Güngör",
+    "shirt_name": "Güngör"
+  },
+  "Bedirhan Bulbul": {
+    "full_name": "Bedirhan Bülbül",
+    "short_name": "Bedirhan Bülbül",
+    "shirt_name": "Bülbül"
+  },
+  "Bedirhan BÜLBÜL": {
+    "full_name": "Bedirhan Bülbül",
+    "short_name": "Bedirhan Bülbül",
+    "shirt_name": "Bülbül"
+  },
+  "Bedirhan Bülbül": {
+    "full_name": "Bedirhan Bülbül",
+    "short_name": "Bedirhan Bülbül",
+    "shirt_name": "Bülbül"
+  },
+  "Benjamin Toniutti": {
+    "full_name": "Benjamin Toniutti",
+    "short_name": "Benjamin Toniutti",
+    "shirt_name": "Toniutti"
+  },
+  "Benjamin Tonıuttı": {
+    "full_name": "Benjamin Toniutti",
+    "short_name": "Benjamin Toniutti",
+    "shirt_name": "Toniutti"
+  },
+  "Berat Batin Mergen": {
+    "full_name": "Berat Batin Mergen",
+    "short_name": "Berat Batın Mergen",
+    "shirt_name": "Mergen"
+  },
+  "Berk Dilmenler": {
+    "full_name": "Berk Dilmenler",
+    "short_name": "Berk Dilmenler",
+    "shirt_name": "Dilmenler"
+  },
+  "Berk Senturk": {
+    "full_name": "Berk Senturk",
+    "short_name": "Berk Senturk",
+    "shirt_name": "Senturk"
+  },
+  "Berkay Bayraktar": {
+    "full_name": "Berkay Bayraktar",
+    "short_name": "Berkay Bayraktar",
+    "shirt_name": "Bayraktar"
+  },
+  "Bertug Ondes": {
+    "full_name": "Bertug Ondes",
+    "short_name": "Bertug Ondes",
+    "shirt_name": "Ondes"
+  },
+  "Beytullah Hatipoglu": {
+    "full_name": "Beytullah Hatipoglu",
+    "short_name": "Beytullah Hatipoglu",
+    "shirt_name": "Hatipoglu"
+  },
+  "Branimir Grozdanov": {
+    "full_name": "Branimir Grozdanov",
+    "short_name": "Branimir Grozdanov",
+    "shirt_name": "Grozdanov"
+  },
+  "Branimir Krasimirov Grozdanov": {
+    "full_name": "Branimir Grozdanov",
+    "short_name": "Branimir Grozdanov",
+    "shirt_name": "Grozdanov"
+  },
+  "Bunyamin Aslan": {
+    "full_name": "Bünyamin Aslan",
+    "short_name": "Bünyamin Aslan",
+    "shirt_name": "Aslan"
+  },
+  "Bunyemin Aslan": {
+    "full_name": "Bünyamin Aslan",
+    "short_name": "Bünyamin Aslan",
+    "shirt_name": "Aslan"
+  },
+  "Burak Cevik": {
+    "full_name": "Burak Çevik",
+    "short_name": "Burak Çevik",
+    "shirt_name": "Çevik"
+  },
+  "Burak Mert": {
+    "full_name": "Burak Mert",
+    "short_name": "Burak Mert",
+    "shirt_name": "Mert"
+  },
+  "Burak ÇEVİK": {
+    "full_name": "Burak Çevik",
+    "short_name": "Burak Çevik",
+    "shirt_name": "Çevik"
+  },
+  "Burak Çevik": {
+    "full_name": "Burak Çevik",
+    "short_name": "Burak Çevik",
+    "shirt_name": "Çevik"
+  },
+  "Burakhan Tosun": {
+    "full_name": "Burakhan Tosun",
+    "short_name": "Burakhan Tosun",
+    "shirt_name": "Tosun"
+  },
+  "Burhan Zorluer": {
+    "full_name": "Burhan Zorluer",
+    "short_name": "Burhan Zorluer",
+    "shirt_name": "Zorluer"
+  },
+  "Burutay SUBAŞI": {
+    "full_name": "Burutay Subaşı",
+    "short_name": "Burutay Subaşı",
+    "shirt_name": "Subaşı"
+  },
+  "Burutay Subasi": {
+    "full_name": "Burutay Subaşı",
+    "short_name": "Burutay Subaşı",
+    "shirt_name": "Subaşı"
+  },
+  "Burutay Subaşı": {
+    "full_name": "Burutay Subaşı",
+    "short_name": "Burutay Subaşı",
+    "shirt_name": "Subaşı"
+  },
+  "Bünyamin Aslan": {
+    "full_name": "Bünyamin Aslan",
+    "short_name": "Bünyamin Aslan",
+    "shirt_name": "Aslan"
+  },
+  "Cafer Kirkit": {
+    "full_name": "Cafer Kirkit",
+    "short_name": "Cafer Kirkit",
+    "shirt_name": "Kirkit"
+  },
+  "Cagatay Durmaz": {
+    "full_name": "Çağatay Durmaz",
+    "short_name": "Çağatay Durmaz",
+    "shirt_name": "Durmaz"
+  },
+  "Cagatay Durmus": {
+    "full_name": "Cagatay Durmus",
+    "short_name": "Cagatay Durmus",
+    "shirt_name": "Durmus"
+  },
+  "Can Koc": {
+    "full_name": "Can Koc",
+    "short_name": "Can Koc",
+    "shirt_name": "Koc"
+  },
+  "Caner Cicekoglu": {
+    "full_name": "Caner Çiçekoğlu",
+    "short_name": "Caner Çiçekoğlu",
+    "shirt_name": "Çiçekoğlu"
+  },
+  "Caner DENGİN": {
+    "full_name": "Caner Dengin",
+    "short_name": "Caner Dengin",
+    "shirt_name": "Dengin"
+  },
+  "Caner Dengin": {
+    "full_name": "Caner Dengin",
+    "short_name": "Caner Dengin",
+    "shirt_name": "Dengin"
+  },
+  "Caner Ergul": {
+    "full_name": "Caner Ergul",
+    "short_name": "Caner Ergul",
+    "shirt_name": "Ergul"
+  },
+  "Caner Çiçekoğlu": {
+    "full_name": "Caner Çiçekoğlu",
+    "short_name": "Caner Çiçekoğlu",
+    "shirt_name": "Çiçekoğlu"
+  },
+  "Cemal Ozgur": {
+    "full_name": "Cemal Ozgur",
+    "short_name": "Cemal Ozgur",
+    "shirt_name": "Ozgur"
+  },
+  "Chinenyeze Barthelemy": {
+    "full_name": "Barthélémy Chinenyeze",
+    "short_name": "Barthélémy Chinenyeze",
+    "shirt_name": "Chinenyeze"
+  },
+  "Christian Manuel Thondike Meijias": {
+    "full_name": "Christian Manuel Thondike Mejias",
+    "short_name": "Christian Thondike",
+    "shirt_name": "Thondike"
+  },
+  "Christian Manuel Thondike Mejias": {
+    "full_name": "Christian Manuel Thondike Mejias",
+    "short_name": "Christian Thondike",
+    "shirt_name": "Thondike"
+  },
+  "Darlan Ferreira": {
+    "full_name": "Darlan Ferreira Souza",
+    "short_name": "Darlan Souza",
+    "shirt_name": "Darlan"
+  },
+  "Darlan Ferreira Souza": {
+    "full_name": "Darlan Ferreira Souza",
+    "short_name": "Darlan Souza",
+    "shirt_name": "Darlan"
+  },
+  "Denislav Slavchev Bardarov": {
+    "full_name": "Denislav Slavchev Bardarov",
+    "short_name": "Denislav Bardarov",
+    "shirt_name": "Bardarov"
+  },
+  "Deniz Ivgen": {
+    "full_name": "Deniz Ivgen",
+    "short_name": "Deniz Ivgen",
+    "shirt_name": "Ivgen"
+  },
+  "Dick Kooy": {
+    "full_name": "Dick Kooy",
+    "short_name": "Dick Kooy",
+    "shirt_name": "Kooy"
+  },
+  "Djalma Moreira": {
+    "full_name": "Djalma Moreira",
+    "short_name": "Djalma Moreira",
+    "shirt_name": "Moreira"
+  },
+  "Djalma Moreira JUNIOR": {
+    "full_name": "Djalma Moreira",
+    "short_name": "Djalma Moreira",
+    "shirt_name": "Moreira"
+  },
+  "Djalma Moreira Junior": {
+    "full_name": "Djalma Moreira",
+    "short_name": "Djalma Moreira",
+    "shirt_name": "Moreira"
+  },
+  "Dmitrii Bahov": {
+    "full_name": "Dmitrii Bahov",
+    "short_name": "Dmitrii Bahov",
+    "shirt_name": "Bahov"
+  },
+  "Dogan Karakoc": {
+    "full_name": "Dogan Karakoc",
+    "short_name": "Dogan Karakoc",
+    "shirt_name": "Karakoc"
+  },
+  "Dogukan Ulu": {
+    "full_name": "Dogukan Ulu",
+    "short_name": "Dogukan Ulu",
+    "shirt_name": "Ulu"
+  },
+  "Dogukan Yaltirakli": {
+    "full_name": "Doğukan Yaltıraklı",
+    "short_name": "Doğukan Yaltıraklı",
+    "shirt_name": "Yaltıraklı"
+  },
+  "Dogukan Yaltıraklı": {
+    "full_name": "Doğukan Yaltıraklı",
+    "short_name": "Doğukan Yaltıraklı",
+    "shirt_name": "Yaltıraklı"
+  },
+  "Doruk Aras Menemen": {
+    "full_name": "Doruk Menemen",
+    "short_name": "Doruk Menemen",
+    "shirt_name": "Menemen"
+  },
+  "Doruk Menemen": {
+    "full_name": "Doruk Menemen",
+    "short_name": "Doruk Menemen",
+    "shirt_name": "Menemen"
+  },
+  "Doğukan Yaltıraklı": {
+    "full_name": "Doğukan Yaltıraklı",
+    "short_name": "Doğukan Yaltıraklı",
+    "shirt_name": "Yaltıraklı"
+  },
+  "Eemi Arjo Tapani Tervaportti": {
+    "full_name": "Eemi Tervaportti",
+    "short_name": "Eemi Tervaportti",
+    "shirt_name": "Tervaportti"
+  },
+  "Eemi Tervaportti": {
+    "full_name": "Eemi Tervaportti",
+    "short_name": "Eemi Tervaportti",
+    "shirt_name": "Tervaportti"
+  },
+  "Efe Bayram": {
+    "full_name": "Efe Bayram",
+    "short_name": "Efe Bayram",
+    "shirt_name": "Bayram"
+  },
+  "Efe Ramazan Mandiraci": {
+    "full_name": "Efe Ramazan Mandiraci",
+    "short_name": "Efe Mandıracı",
+    "shirt_name": "Mandıracı"
+  },
+  "Ekrem Caner Cicekoglu": {
+    "full_name": "Caner Çiçekoğlu",
+    "short_name": "Caner Çiçekoğlu",
+    "shirt_name": "Çiçekoğlu"
+  },
+  "Emin Gok": {
+    "full_name": "Emin Gok",
+    "short_name": "Emin Gok",
+    "shirt_name": "Gok"
+  },
+  "Emir Kaan Ozturk": {
+    "full_name": "Emir Kaan Ozturk",
+    "short_name": "Emir Ozturk",
+    "shirt_name": "Ozturk"
+  },
+  "Emre Berat Firat": {
+    "full_name": "Emre Berat Firat",
+    "short_name": "Emre Berat Fırat",
+    "shirt_name": "Fırat"
+  },
+  "Enes Atli": {
+    "full_name": "Enes Atli",
+    "short_name": "Enes Atli",
+    "shirt_name": "Atli"
+  },
+  "Eneshan Can": {
+    "full_name": "Eneshan Can",
+    "short_name": "Eneshan Can",
+    "shirt_name": "Can"
+  },
+  "Eray Kursav": {
+    "full_name": "Eray Kursav",
+    "short_name": "Eray Kursav",
+    "shirt_name": "Kursav"
+  },
+  "Eren Kanli": {
+    "full_name": "Eren Kanli",
+    "short_name": "Eren Kanli",
+    "shirt_name": "Kanli"
+  },
+  "Erhan Hamarat": {
+    "full_name": "Erhan Hamarat",
+    "short_name": "Erhan Hamarat",
+    "shirt_name": "Hamarat"
+  },
+  "Ertugrul Gazi Metin": {
+    "full_name": "Ertugrul Gazi Metin",
+    "short_name": "Ertuğrul Gazi Metin",
+    "shirt_name": "Metin"
+  },
+  "Eyup Ensar Demirbiler": {
+    "full_name": "Eyup Ensar Demirbiler",
+    "short_name": "Eyüp Demirbiler",
+    "shirt_name": "Demirbiler"
+  },
+  "Faik Samet Gunes": {
+    "full_name": "Faik Samet Gunes",
+    "short_name": "Faik Samet Güneş",
+    "shirt_name": "Güneş"
+  },
+  "Fatih Eren Ugur": {
+    "full_name": "Fatih Eren Ugur",
+    "short_name": "Fatih Eren Uğur",
+    "shirt_name": "Uğur"
+  },
+  "Fatih Yorumez": {
+    "full_name": "Fatih Yorumez",
+    "short_name": "Fatih Yorumez",
+    "shirt_name": "Yorumez"
+  },
+  "Fedor Ivanov": {
+    "full_name": "Fedor Ivanov",
+    "short_name": "Fedor Ivanov",
+    "shirt_name": "Ivanov"
+  },
+  "Fernando Gil Kreling CACHOPA": {
+    "full_name": "Fernando Gil Kreling Cachopa",
+    "short_name": "Fernando Cachopa",
+    "shirt_name": "Cachopa"
+  },
+  "Fernando Gil Kreling Cachopa": {
+    "full_name": "Fernando Gil Kreling Cachopa",
+    "short_name": "Fernando Cachopa",
+    "shirt_name": "Cachopa"
+  },
+  "Furkan Aydin": {
+    "full_name": "Furkan Aydin",
+    "short_name": "Furkan Aydin",
+    "shirt_name": "Aydin"
+  },
+  "Furkan Dur": {
+    "full_name": "Ömer Furkan Dur",
+    "short_name": "Furkan Dur",
+    "shirt_name": "Dur"
+  },
+  "Gabriel Jose Da Silva Candido": {
+    "full_name": "Gabriel Jose Da Silva Candido",
+    "short_name": "Gabriel Candido",
+    "shirt_name": "Candido"
+  },
+  "Georgi Seganov": {
+    "full_name": "Georgi Seganov",
+    "short_name": "Georgi Seganov",
+    "shirt_name": "Seganov"
+  },
+  "Georgi Slavchov Seganov": {
+    "full_name": "Georgi Seganov",
+    "short_name": "Georgi Seganov",
+    "shirt_name": "Seganov"
+  },
+  "Gokcen Yuksel": {
+    "full_name": "Gokcen Yuksel",
+    "short_name": "Gokcen Yuksel",
+    "shirt_name": "Yuksel"
+  },
+  "Gokhan Catal": {
+    "full_name": "Gokhan Catal",
+    "short_name": "Gokhan Catal",
+    "shirt_name": "Catal"
+  },
+  "Gokhan Gokgoz": {
+    "full_name": "Gokhan Gokgoz",
+    "short_name": "Gokhan Gokgoz",
+    "shirt_name": "Gokgoz"
+  },
+  "Gulhan Emir Pinar": {
+    "full_name": "Gulhan Emir Pinar",
+    "short_name": "Gülhan Emir Pınar",
+    "shirt_name": "Pınar"
+  },
+  "Gustavo Cardoso": {
+    "full_name": "Gustavo Cardoso",
+    "short_name": "Gustavo Cardoso",
+    "shirt_name": "Cardoso"
+  },
+  "Haci Sahin": {
+    "full_name": "Hacı Şahin",
+    "short_name": "Hacı Şahin",
+    "shirt_name": "Şahin"
+  },
+  "Haci ŞAHİN": {
+    "full_name": "Hacı Şahin",
+    "short_name": "Hacı Şahin",
+    "shirt_name": "Şahin"
+  },
+  "Hacı Şahin": {
+    "full_name": "Hacı Şahin",
+    "short_name": "Hacı Şahin",
+    "shirt_name": "Şahin"
+  },
+  "Hakan Kocal": {
+    "full_name": "Hakan Kocal",
+    "short_name": "Hakan Kocal",
+    "shirt_name": "Kocal"
+  },
+  "Hakan POLAT": {
+    "full_name": "Hakan Polat",
+    "short_name": "Hakan Polat",
+    "shirt_name": "Polat"
+  },
+  "Hakan Polat": {
+    "full_name": "Hakan Polat",
+    "short_name": "Hakan Polat",
+    "shirt_name": "Polat"
+  },
+  "Hakki Capkinoglu": {
+    "full_name": "Hakki Capkinoglu",
+    "short_name": "Hakki Capkinoglu",
+    "shirt_name": "Capkinoglu"
+  },
+  "Halil Ibrahim Akman": {
+    "full_name": "Halil Ibrahim Akman",
+    "short_name": "Halil İbrahim Akman",
+    "shirt_name": "Akman"
+  },
+  "Halil Ibrahim Kurt": {
+    "full_name": "Halil Ibrahim Kurt",
+    "short_name": "Halil İbrahim Kurt",
+    "shirt_name": "Kurt"
+  },
+  "Halil Ibrahim Yucel": {
+    "full_name": "Halil Ibrahim Yucel",
+    "short_name": "Halil İbrahim Yücel",
+    "shirt_name": "Yücel"
+  },
+  "Halit Kurtulus": {
+    "full_name": "Halit Kurtulus",
+    "short_name": "Halit Kurtulus",
+    "shirt_name": "Kurtulus"
+  },
+  "Hamdi Erkan": {
+    "full_name": "Hamdi Erkan",
+    "short_name": "Hamdi Erkan",
+    "shirt_name": "Erkan"
+  },
+  "Hamza Ismail Yilmazcelik": {
+    "full_name": "Hamza Ismail Yilmazcelik",
+    "short_name": "Hamza Yılmazçelik",
+    "shirt_name": "Yılmazçelik"
+  },
+  "Hasan Sikar": {
+    "full_name": "Hasan Sikar",
+    "short_name": "Hasan Sikar",
+    "shirt_name": "Sikar"
+  },
+  "Hasan Yesilbudak": {
+    "full_name": "Hasan Yesilbudak",
+    "short_name": "Hasan Yesilbudak",
+    "shirt_name": "Yesilbudak"
+  },
+  "Hilmi Sahin": {
+    "full_name": "Hilmi Sahin",
+    "short_name": "Hilmi Sahin",
+    "shirt_name": "Sahin"
+  },
+  "Hristov Ognyan": {
+    "full_name": "Ognyan Hristov",
+    "short_name": "Ognyan Hristov",
+    "shirt_name": "Hristov"
+  },
+  "Hugo Hamacher": {
+    "full_name": "Hugo Hamacher",
+    "short_name": "Hugo Hamacher",
+    "shirt_name": "Hamacher"
+  },
+  "Hugo Silva HAMACHER": {
+    "full_name": "Hugo Hamacher",
+    "short_name": "Hugo Hamacher",
+    "shirt_name": "Hamacher"
+  },
+  "Hugo Silva Hamacher": {
+    "full_name": "Hugo Hamacher",
+    "short_name": "Hugo Hamacher",
+    "shirt_name": "Hamacher"
+  },
+  "Huseyin Sahin": {
+    "full_name": "Huseyin Sahin",
+    "short_name": "Huseyin Sahin",
+    "shirt_name": "Sahin"
+  },
+  "Iurii Gladyr": {
+    "full_name": "Iurii Gladyr",
+    "short_name": "Iurii Gladyr",
+    "shirt_name": "Gladyr"
+  },
+  "Izzet Unver": {
+    "full_name": "Izzet Unver",
+    "short_name": "Izzet Unver",
+    "shirt_name": "Unver"
+  },
+  "Jackson George Young": {
+    "full_name": "Jackson George Young",
+    "short_name": "Jackson Young",
+    "shirt_name": "Young"
+  },
+  "Jean Patry": {
+    "full_name": "Jean Patry",
+    "short_name": "Jean Patry",
+    "shirt_name": "Patry"
+  },
+  "Jeffrey Paul Jendryk": {
+    "full_name": "Jeffrey Paul Jendryk II",
+    "short_name": "Jeffrey Jendryk",
+    "shirt_name": "Jendryk"
+  },
+  "Jeffrey Paul Jendryk II": {
+    "full_name": "Jeffrey Paul Jendryk II",
+    "short_name": "Jeffrey Jendryk",
+    "shirt_name": "Jendryk"
+  },
+  "Jesus Herrera Jaime": {
+    "full_name": "Jesus Herrera Jaime",
+    "short_name": "Jesus Herrera",
+    "shirt_name": "Herrera"
+  },
+  "Jordan Matthew Ewert": {
+    "full_name": "Jordan Matthew Ewert",
+    "short_name": "Jordan Ewert",
+    "shirt_name": "Ewert"
+  },
+  "Julia Alberto GOMEZ GALVEZ": {
+    "full_name": "Julio Alberto Gomez",
+    "short_name": "Julio Gomez",
+    "shirt_name": "Gomez"
+  },
+  "Julia Alberto Gomez Galvez": {
+    "full_name": "Julio Alberto Gomez",
+    "short_name": "Julio Gomez",
+    "shirt_name": "Gomez"
+  },
+  "Julio Alberto Gomez": {
+    "full_name": "Julio Alberto Gomez",
+    "short_name": "Julio Gomez",
+    "shirt_name": "Gomez"
+  },
+  "Kaan Atmaca": {
+    "full_name": "Kaan Atmaca",
+    "short_name": "Kaan Atmaca",
+    "shirt_name": "Atmaca"
+  },
+  "Kaan Bulbul": {
+    "full_name": "Kaan Bulbul",
+    "short_name": "Kaan Bulbul",
+    "shirt_name": "Bulbul"
+  },
+  "Kaan Gurbuz": {
+    "full_name": "Kaan Gürbüz",
+    "short_name": "Kaan Gürbüz",
+    "shirt_name": "Gürbüz"
+  },
+  "Kaan GÜRBÜZ": {
+    "full_name": "Kaan Gürbüz",
+    "short_name": "Kaan Gürbüz",
+    "shirt_name": "Gürbüz"
+  },
+  "Kaan Gürbüz": {
+    "full_name": "Kaan Gürbüz",
+    "short_name": "Kaan Gürbüz",
+    "shirt_name": "Gürbüz"
+  },
+  "Kadir Gurkan Uz": {
+    "full_name": "Kadir Gurkan Uz",
+    "short_name": "Kadir Gürkan Uz",
+    "shirt_name": "Uz"
+  },
+  "Kaloyan Balabanov": {
+    "full_name": "Kaloyan Balabanov",
+    "short_name": "Kaloyan Balabanov",
+    "shirt_name": "Balabanov"
+  },
+  "Kemal Kayhan": {
+    "full_name": "Kemal Kayhan",
+    "short_name": "Kemal Kayhan",
+    "shirt_name": "Kayhan"
+  },
+  "Kristiyan Aleksov": {
+    "full_name": "Kristiyan Aleksov",
+    "short_name": "Kristiyan Aleksov",
+    "shirt_name": "Aleksov"
+  },
+  "Kristiyan Borislavov Aleksov": {
+    "full_name": "Kristiyan Aleksov",
+    "short_name": "Kristiyan Aleksov",
+    "shirt_name": "Aleksov"
+  },
+  "Krisztian Padar": {
+    "full_name": "Krisztian Padar",
+    "short_name": "Krisztian Padar",
+    "shirt_name": "Padar"
+  },
+  "Kyle Wayne Ensing": {
+    "full_name": "Kyle Wayne Ensing",
+    "short_name": "Kyle Ensing",
+    "shirt_name": "Ensing"
+  },
+  "Luka ANTTON Marttilla": {
+    "full_name": "Luka Marttila",
+    "short_name": "Luka Marttila",
+    "shirt_name": "Marttila"
+  },
+  "Luka Antton Marttilla": {
+    "full_name": "Luka Marttila",
+    "short_name": "Luka Marttila",
+    "shirt_name": "Marttila"
+  },
+  "Luka Marttila": {
+    "full_name": "Luka Marttila",
+    "short_name": "Luka Marttila",
+    "shirt_name": "Marttila"
+  },
+  "Luka Marttilla": {
+    "full_name": "Luka Marttila",
+    "short_name": "Luka Marttila",
+    "shirt_name": "Marttila"
+  },
+  "Lukas Vasina": {
+    "full_name": "Lukas Vasina",
+    "short_name": "Lukas Vasina",
+    "shirt_name": "Vasina"
+  },
+  "Maksim Buculjevic": {
+    "full_name": "Maksim Buculjevic",
+    "short_name": "Maksim Buculjevic",
+    "shirt_name": "Buculjevic"
+  },
+  "Marco Mert Matic": {
+    "full_name": "Mert Matic",
+    "short_name": "Mert Matic",
+    "shirt_name": "Matic"
+  },
+  "Marek Sotola": {
+    "full_name": "Marek Sotola",
+    "short_name": "Marek Sotola",
+    "shirt_name": "Sotola"
+  },
+  "Marko MATİC": {
+    "full_name": "Mert Matic",
+    "short_name": "Mert Matic",
+    "shirt_name": "Matic"
+  },
+  "Marko Matic": {
+    "full_name": "Mert Matic",
+    "short_name": "Mert Matic",
+    "shirt_name": "Matic"
+  },
+  "Matey Kaziyski": {
+    "full_name": "Matey Kaziyski",
+    "short_name": "Matey Kaziyski",
+    "shirt_name": "Kaziyski"
+  },
+  "Matey İliyanov Kaziyski": {
+    "full_name": "Matey Kaziyski",
+    "short_name": "Matey Kaziyski",
+    "shirt_name": "Kaziyski"
+  },
+  "Matthew Anderson": {
+    "full_name": "Matthew Anderson",
+    "short_name": "Matthew Anderson",
+    "shirt_name": "Anderson"
+  },
+  "Matthew John ANDERSON": {
+    "full_name": "Matthew Anderson",
+    "short_name": "Matthew Anderson",
+    "shirt_name": "Anderson"
+  },
+  "Matthew Jordan Ewert": {
+    "full_name": "Jordan Matthew Ewert",
+    "short_name": "Jordan Ewert",
+    "shirt_name": "Ewert"
+  },
+  "Mehmet Bogachan Zambak": {
+    "full_name": "Mehmet Bogachan Zambak",
+    "short_name": "Boğaçhan Zambak",
+    "shirt_name": "Zambak"
+  },
+  "Mehmet Ege Biber": {
+    "full_name": "Mehmet Ege Biber",
+    "short_name": "Mehmet Ege Biber",
+    "shirt_name": "Biber"
+  },
+  "Mehmet HACIOĞLU": {
+    "full_name": "Mehmet Hacıoğlu",
+    "short_name": "Mehmet Hacıoğlu",
+    "shirt_name": "Hacıoğlu"
+  },
+  "Mehmet Hacioglu": {
+    "full_name": "Mehmet Hacıoğlu",
+    "short_name": "Mehmet Hacıoğlu",
+    "shirt_name": "Hacıoğlu"
+  },
+  "Mehmet Hacıoğlu": {
+    "full_name": "Mehmet Hacıoğlu",
+    "short_name": "Mehmet Hacıoğlu",
+    "shirt_name": "Hacıoğlu"
+  },
+  "Mehmet Rifat Kantarcioglu": {
+    "full_name": "Mehmet Rifat Kantarcioglu",
+    "short_name": "Rıfat Kantarcıoğlu",
+    "shirt_name": "Kantarcıoğlu"
+  },
+  "Melih Siratca": {
+    "full_name": "Melih Siratca",
+    "short_name": "Melih Siratca",
+    "shirt_name": "Siratca"
+  },
+  "Mert CUCİ": {
+    "full_name": "Mert Cuci",
+    "short_name": "Mert Cuci",
+    "shirt_name": "Cuci"
+  },
+  "Mert Cuci": {
+    "full_name": "Mert Cuci",
+    "short_name": "Mert Cuci",
+    "shirt_name": "Cuci"
+  },
+  "Mert Matic": {
+    "full_name": "Mert Matic",
+    "short_name": "Mert Matic",
+    "shirt_name": "Matic"
+  },
+  "Metin Durmus": {
+    "full_name": "Metin Durmus",
+    "short_name": "Metin Durmus",
+    "shirt_name": "Durmus"
+  },
+  "Micah Kupono Maa": {
+    "full_name": "Micah Kupono Maa",
+    "short_name": "Micah Maa",
+    "shirt_name": "Maa"
+  },
+  "Miguel David Gutierrez Suarez": {
+    "full_name": "Miguel Gutierrez Suarez",
+    "short_name": "Miguel Gutierrez",
+    "shirt_name": "Gutierrez"
+  },
+  "Miguel Gutierrez Suarez": {
+    "full_name": "Miguel Gutierrez Suarez",
+    "short_name": "Miguel Gutierrez",
+    "shirt_name": "Gutierrez"
+  },
+  "Mirza LAGUMDZJİZA": {
+    "full_name": "Mirza Lagumdzija",
+    "short_name": "Mirza Lagumdzija",
+    "shirt_name": "Lagumdzija"
+  },
+  "Mirza Lagumdzija": {
+    "full_name": "Mirza Lagumdzija",
+    "short_name": "Mirza Lagumdzija",
+    "shirt_name": "Lagumdzija"
+  },
+  "Muhammed KAYA": {
+    "full_name": "Muhammed Kaya",
+    "short_name": "Muhammed Kaya",
+    "shirt_name": "Kaya"
+  },
+  "Muhammed Kaya": {
+    "full_name": "Muhammed Kaya",
+    "short_name": "Muhammed Kaya",
+    "shirt_name": "Kaya"
+  },
+  "Muhammet Aray": {
+    "full_name": "Muhammet Aray",
+    "short_name": "Muhammet Aray",
+    "shirt_name": "Aray"
+  },
+  "Murat Yenipazar": {
+    "full_name": "Murat Yenipazar",
+    "short_name": "Murat Yenipazar",
+    "shirt_name": "Yenipazar"
+  },
+  "Mustafa Cengiz": {
+    "full_name": "Mustafa Cengiz",
+    "short_name": "Mustafa Cengiz",
+    "shirt_name": "Cengiz"
+  },
+  "Mustafa Cervatoglu": {
+    "full_name": "Mustafa Cervatoglu",
+    "short_name": "Mustafa Cervatoglu",
+    "shirt_name": "Cervatoglu"
+  },
+  "Mustafa Koc": {
+    "full_name": "Mustafa Koc",
+    "short_name": "Mustafa Koc",
+    "shirt_name": "Koc"
+  },
+  "Mustafa Selcuk Uyar": {
+    "full_name": "Mustafa Selcuk Uyar",
+    "short_name": "Selçuk Uyar",
+    "shirt_name": "Uyar"
+  },
+  "Muzaffer Yonet": {
+    "full_name": "Muzaffer Yonet",
+    "short_name": "Muzaffer Yonet",
+    "shirt_name": "Yonet"
+  },
+  "Nazar Hetman": {
+    "full_name": "Nazar Hetman",
+    "short_name": "Nazar Hetman",
+    "shirt_name": "Hetman"
+  },
+  "Necmi TOKATLIOĞLU": {
+    "full_name": "Necmi Tokatlıoğlu",
+    "short_name": "Necmi Tokatlıoğlu",
+    "shirt_name": "Tokatlıoğlu"
+  },
+  "Necmi Tokatlioglu": {
+    "full_name": "Necmi Tokatlıoğlu",
+    "short_name": "Necmi Tokatlıoğlu",
+    "shirt_name": "Tokatlıoğlu"
+  },
+  "Necmi Tokatlıoğlu": {
+    "full_name": "Necmi Tokatlıoğlu",
+    "short_name": "Necmi Tokatlıoğlu",
+    "shirt_name": "Tokatlıoğlu"
+  },
+  "Niko Miika Kristian Suihkonen": {
+    "full_name": "Niko Suihkonen",
+    "short_name": "Niko Suihkonen",
+    "shirt_name": "Suihkonen"
+  },
+  "Niko Suihkonen": {
+    "full_name": "Niko Suihkonen",
+    "short_name": "Niko Suihkonen",
+    "shirt_name": "Suihkonen"
+  },
+  "Nimir Abdelaziz": {
+    "full_name": "Nimir Abdelaziz",
+    "short_name": "Nimir Abdelaziz",
+    "shirt_name": "Abdelaziz"
+  },
+  "Nimir Hassan Abdel Aziz": {
+    "full_name": "Nimir Abdelaziz",
+    "short_name": "Nimir Abdelaziz",
+    "shirt_name": "Abdelaziz"
+  },
+  "Niyazi Ulas Dokumaci": {
+    "full_name": "Niyazi Ulas Dokumaci",
+    "short_name": "Ulaş Dokumacı",
+    "shirt_name": "Dokumacı"
+  },
+  "Ognyan Hristov": {
+    "full_name": "Ognyan Hristov",
+    "short_name": "Ognyan Hristov",
+    "shirt_name": "Hristov"
+  },
+  "Ognyan Milenov Hrıstov": {
+    "full_name": "Ognyan Hristov",
+    "short_name": "Ognyan Hristov",
+    "shirt_name": "Hristov"
+  },
+  "Ogulcan Yatgin": {
+    "full_name": "Ogulcan Yatgin",
+    "short_name": "Ogulcan Yatgin",
+    "shirt_name": "Yatgin"
+  },
+  "Oguzhan Dogruluk": {
+    "full_name": "Oguzhan Dogruluk",
+    "short_name": "Oguzhan Dogruluk",
+    "shirt_name": "Dogruluk"
+  },
+  "Oguzhan Emir Oguz": {
+    "full_name": "Oğuzhan Emir Oğuz",
+    "short_name": "Oğuzhan Oğuz",
+    "shirt_name": "Oğuz"
+  },
+  "Oguzhan Emir OĞUZ": {
+    "full_name": "Oğuzhan Emir Oğuz",
+    "short_name": "Oğuzhan Oğuz",
+    "shirt_name": "Oğuz"
+  },
+  "Oguzhan Karasu": {
+    "full_name": "Oguzhan Karasu",
+    "short_name": "Oguzhan Karasu",
+    "shirt_name": "Karasu"
+  },
+  "Oguzhan Tarakci": {
+    "full_name": "Oguzhan Tarakci",
+    "short_name": "Oguzhan Tarakci",
+    "shirt_name": "Tarakci"
+  },
+  "Omer Furkan Dur": {
+    "full_name": "Ömer Furkan Dur",
+    "short_name": "Furkan Dur",
+    "shirt_name": "Dur"
+  },
+  "Omercan Burak Karahan": {
+    "full_name": "Ömercan Burak Karahan",
+    "short_name": "Ömercan Karahan",
+    "shirt_name": "Karahan"
+  },
+  "Onur Gunaydi": {
+    "full_name": "Onur Gunaydi",
+    "short_name": "Onur Gunaydi",
+    "shirt_name": "Gunaydi"
+  },
+  "Orcun Ergun": {
+    "full_name": "Orcun Ergun",
+    "short_name": "Orcun Ergun",
+    "shirt_name": "Ergun"
+  },
+  "Oreol Camejo": {
+    "full_name": "Oreol Camejo",
+    "short_name": "Oreol Camejo",
+    "shirt_name": "Camejo"
+  },
+  "Oreol Camejo Durruthy": {
+    "full_name": "Oreol Camejo",
+    "short_name": "Oreol Camejo",
+    "shirt_name": "Camejo"
+  },
+  "Oskar Alve Espeland": {
+    "full_name": "Oskar Alve Espeland",
+    "short_name": "Oskar Espeland",
+    "shirt_name": "Espeland"
+  },
+  "Osman Cagatay Durmaz": {
+    "full_name": "Çağatay Durmaz",
+    "short_name": "Çağatay Durmaz",
+    "shirt_name": "Durmaz"
+  },
+  "Osmany Santiago Uriarte Mestre": {
+    "full_name": "Osmany Santiago Uriarte Mestre",
+    "short_name": "Osmany Uriarte",
+    "shirt_name": "Uriarte"
+  },
+  "Ozgur Benzer": {
+    "full_name": "Ozgur Benzer",
+    "short_name": "Ozgur Benzer",
+    "shirt_name": "Benzer"
+  },
+  "Ozgur Karababa": {
+    "full_name": "Ozgur Karababa",
+    "short_name": "Ozgur Karababa",
+    "shirt_name": "Karababa"
+  },
+  "Oğuzhan Emir Oğuz": {
+    "full_name": "Oğuzhan Emir Oğuz",
+    "short_name": "Oğuzhan Oğuz",
+    "shirt_name": "Oğuz"
+  },
+  "Paolo Zonca": {
+    "full_name": "Paolo Zonca",
+    "short_name": "Paolo Zonca",
+    "shirt_name": "Zonca"
+  },
+  "Petar Dirlic": {
+    "full_name": "Petar Dirlic",
+    "short_name": "Petar Dirlic",
+    "shirt_name": "Dirlic"
+  },
+  "Raphael Vivien Corre": {
+    "full_name": "Raphael Vivien Corre",
+    "short_name": "Raphael Corre",
+    "shirt_name": "Corre"
+  },
+  "Rares Balean": {
+    "full_name": "Rares Balean",
+    "short_name": "Rares Balean",
+    "shirt_name": "Balean"
+  },
+  "Rares Ionut Balean": {
+    "full_name": "Rares Balean",
+    "short_name": "Rares Balean",
+    "shirt_name": "Balean"
+  },
+  "Rares İonut Balean": {
+    "full_name": "Rares Balean",
+    "short_name": "Rares Balean",
+    "shirt_name": "Balean"
+  },
+  "Recep Cinar Yagli": {
+    "full_name": "Recep Cinar Yagli",
+    "short_name": "Recep Çınar Yağlı",
+    "shirt_name": "Yağlı"
+  },
+  "Renee Teppan": {
+    "full_name": "Renee Teppan",
+    "short_name": "Renee Teppan",
+    "shirt_name": "Teppan"
+  },
+  "Roamy Alonso": {
+    "full_name": "Roamy Alonso",
+    "short_name": "Roamy Alonso",
+    "shirt_name": "Alonso"
+  },
+  "Sam Deroo": {
+    "full_name": "Sam Deroo",
+    "short_name": "Sam Deroo",
+    "shirt_name": "Deroo"
+  },
+  "Sam Jeanlys": {
+    "full_name": "Sam Jeanlys",
+    "short_name": "Sam Jeanlys",
+    "shirt_name": "Jeanlys"
+  },
+  "Samuel Nathan Jeanlys": {
+    "full_name": "Sam Jeanlys",
+    "short_name": "Sam Jeanlys",
+    "shirt_name": "Jeanlys"
+  },
+  "Selim Yildiz": {
+    "full_name": "Selim Yildiz",
+    "short_name": "Selim Yildiz",
+    "shirt_name": "Yildiz"
+  },
+  "Selman Ates": {
+    "full_name": "Selman Ates",
+    "short_name": "Selman Ates",
+    "shirt_name": "Ates"
+  },
+  "Semih Celik": {
+    "full_name": "Semih Celik",
+    "short_name": "Semih Celik",
+    "shirt_name": "Celik"
+  },
+  "Sercan Yuksel Bidak": {
+    "full_name": "Sercan Yuksel Bidak",
+    "short_name": "Sercan Bidak",
+    "shirt_name": "Bidak"
+  },
+  "Serkan Kocak": {
+    "full_name": "Serkan Kocak",
+    "short_name": "Serkan Kocak",
+    "shirt_name": "Kocak"
+  },
+  "Stephen Maar": {
+    "full_name": "Stephen Maar",
+    "short_name": "Stephen Maar",
+    "shirt_name": "Maar"
+  },
+  "Taha Berat Massa": {
+    "full_name": "Taha Berat Massa",
+    "short_name": "Taha Berat Massa",
+    "shirt_name": "Massa"
+  },
+  "Tarik Erginay": {
+    "full_name": "Tarik Erginay",
+    "short_name": "Tarik Erginay",
+    "shirt_name": "Erginay"
+  },
+  "Trevor Clevenot": {
+    "full_name": "Trevor Clevenot",
+    "short_name": "Trevor Clevenot",
+    "shirt_name": "Clevenot"
+  },
+  "Trevor Gerard Jean Claude Clevenot": {
+    "full_name": "Trevor Clevenot",
+    "short_name": "Trevor Clevenot",
+    "shirt_name": "Clevenot"
+  },
+  "Tugrul Mansur Duzce": {
+    "full_name": "Tugrul Mansur Duzce",
+    "short_name": "Tuğrul Düzce",
+    "shirt_name": "Düzce"
+  },
+  "Tuna Uzunkol": {
+    "full_name": "Tuna Uzunkol",
+    "short_name": "Tuna Uzunkol",
+    "shirt_name": "Uzunkol"
+  },
+  "Turgay Dogan": {
+    "full_name": "Turgay Dogan",
+    "short_name": "Turgay Dogan",
+    "shirt_name": "Dogan"
+  },
+  "Ugur Kilinc": {
+    "full_name": "Uğur Kılınç",
+    "short_name": "Uğur Kılınç",
+    "shirt_name": "Kılınç"
+  },
+  "Ugur Kılınc": {
+    "full_name": "Uğur Kılınç",
+    "short_name": "Uğur Kılınç",
+    "shirt_name": "Kılınç"
+  },
+  "Ugur Okay": {
+    "full_name": "Ugur Okay",
+    "short_name": "Ugur Okay",
+    "shirt_name": "Okay"
+  },
+  "Ulas Kiyak": {
+    "full_name": "Ulas Kiyak",
+    "short_name": "Ulas Kiyak",
+    "shirt_name": "Kiyak"
+  },
+  "Ulas Onur Topbasli": {
+    "full_name": "Ulas Onur Topbasli",
+    "short_name": "Ulaş Topbaşlı",
+    "shirt_name": "Topbaşlı"
+  },
+  "Umit Demir": {
+    "full_name": "Umit Demir",
+    "short_name": "Umit Demir",
+    "shirt_name": "Demir"
+  },
+  "Umut Ozdemir": {
+    "full_name": "Umut Ozdemir",
+    "short_name": "Umut Ozdemir",
+    "shirt_name": "Ozdemir"
+  },
+  "Uros Kovacevic": {
+    "full_name": "Uros Kovacevic",
+    "short_name": "Uros Kovacevic",
+    "shirt_name": "Kovacevic"
+  },
+  "Uğur Kılınç": {
+    "full_name": "Uğur Kılınç",
+    "short_name": "Uğur Kılınç",
+    "shirt_name": "Kılınç"
+  },
+  "Vahit Emre Savas": {
+    "full_name": "Vahit Emre Savas",
+    "short_name": "Vahit Emre Savaş",
+    "shirt_name": "Savaş"
+  },
+  "Vitalii Shchytkov": {
+    "full_name": "Vitaliy Shchytkov",
+    "short_name": "Vitaliy Shchytkov",
+    "shirt_name": "Shchytkov"
+  },
+  "Vitaliy Shchytkov": {
+    "full_name": "Vitaliy Shchytkov",
+    "short_name": "Vitaliy Shchytkov",
+    "shirt_name": "Shchytkov"
+  },
+  "Volkan Done": {
+    "full_name": "Volkan Done",
+    "short_name": "Volkan Done",
+    "shirt_name": "Done"
+  },
+  "Wen Zıhua": {
+    "full_name": "Zihua Wen",
+    "short_name": "Zihua Wen",
+    "shirt_name": "Wen"
+  },
+  "Yacine Louati": {
+    "full_name": "Yacine Louati",
+    "short_name": "Yacine Louati",
+    "shirt_name": "Louati"
+  },
+  "Yasin Aydin": {
+    "full_name": "Yasin Aydin",
+    "short_name": "Yasin Aydin",
+    "shirt_name": "Aydin"
+  },
+  "Yigit Gulmezoglu": {
+    "full_name": "Yigit Gulmezoglu",
+    "short_name": "Yigit Gulmezoglu",
+    "shirt_name": "Gulmezoglu"
+  },
+  "Yigit Hamza Aslan": {
+    "full_name": "Yigit Hamza Aslan",
+    "short_name": "Yiğit Hamza Aslan",
+    "shirt_name": "Aslan"
+  },
+  "Yigit Savas Kaplan": {
+    "full_name": "Yigit Savas Kaplan",
+    "short_name": "Yiğit Savaş Kaplan",
+    "shirt_name": "Kaplan"
+  },
+  "Yigit Yildiz": {
+    "full_name": "Yigit Yildiz",
+    "short_name": "Yigit Yildiz",
+    "shirt_name": "Yildiz"
+  },
+  "Yilmaz Uner": {
+    "full_name": "Yilmaz Uner",
+    "short_name": "Yilmaz Uner",
+    "shirt_name": "Uner"
+  },
+  "Yuki Ishikawa": {
+    "full_name": "Yuki Ishikawa",
+    "short_name": "Yuki Ishikawa",
+    "shirt_name": "Ishikawa"
+  },
+  "Yunus Emre Ersahin": {
+    "full_name": "Yunus Emre Ersahin",
+    "short_name": "Yunus Emre Erşahin",
+    "shirt_name": "Erşahin"
+  },
+  "Yunus Emre Tayaz": {
+    "full_name": "Yunus Emre Tayaz",
+    "short_name": "Yunus Emre Tayaz",
+    "shirt_name": "Tayaz"
+  },
+  "Yunus Emre Zabun": {
+    "full_name": "Yunus Emre Zabun",
+    "short_name": "Yunus Emre Zabun",
+    "shirt_name": "Zabun"
+  },
+  "Yusuf Ali ANGUN": {
+    "full_name": "Yusuf Ali Angün",
+    "short_name": "Yusuf Angün",
+    "shirt_name": "Angün"
+  },
+  "Yusuf Ali Angun": {
+    "full_name": "Yusuf Ali Angün",
+    "short_name": "Yusuf Angün",
+    "shirt_name": "Angün"
+  },
+  "Yusuf Ali Angün": {
+    "full_name": "Yusuf Ali Angün",
+    "short_name": "Yusuf Angün",
+    "shirt_name": "Angün"
+  },
+  "Yusuf Bakir": {
+    "full_name": "Yusuf Bakir",
+    "short_name": "Yusuf Bakir",
+    "shirt_name": "Bakir"
+  },
+  "Yusuf Emre Guler": {
+    "full_name": "Yusuf Emre Guler",
+    "short_name": "Yusuf Guler",
+    "shirt_name": "Guler"
+  },
+  "Zeka Cagatay Kir": {
+    "full_name": "Zeka Cagatay Kir",
+    "short_name": "Çağatay Kır",
+    "shirt_name": "Kır"
+  },
+  "Zihua Wen": {
+    "full_name": "Zihua Wen",
+    "short_name": "Zihua Wen",
+    "shirt_name": "Wen"
+  },
+  "Çağatay Durmaz": {
+    "full_name": "Çağatay Durmaz",
+    "short_name": "Çağatay Durmaz",
+    "shirt_name": "Durmaz"
+  },
+  "Ömer Furkan Dur": {
+    "full_name": "Ömer Furkan Dur",
+    "short_name": "Furkan Dur",
+    "shirt_name": "Dur"
+  },
+  "Ömercan Burak Karahan": {
+    "full_name": "Ömercan Burak Karahan",
+    "short_name": "Ömercan Karahan",
+    "shirt_name": "Karahan"
+  }
+}

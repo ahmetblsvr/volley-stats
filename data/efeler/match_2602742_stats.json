@@ -575,7 +575,7 @@
         }
       },
       {
-        "name": "Darlan Ferreira  Souza",
+        "name": "Darlan Ferreira Souza",
         "firstName": "Darlan Ferreira",
         "lastName": " Souza",
         "shirt": 18,
@@ -1688,7 +1688,7 @@
         }
       },
       {
-        "name": "Jeffrey Paul Jendryk",
+        "name": "Jeffrey Paul Jendryk II",
         "firstName": "Jeffrey Paul",
         "lastName": "Jendryk ",
         "shirt": 21,
@@ -2243,7 +2243,7 @@
         }
       },
       {
-        "name": "Omercan Burak Karahan",
+        "name": "Ömercan Burak Karahan",
         "firstName": "Omercan Burak",
         "lastName": "Karahan",
         "shirt": 2,
@@ -2426,193 +2426,11 @@
             "dig_pct": 0.0
           }
         }
-      },
-      {
-        "name": "Oyuncu #7",
-        "firstName": "",
-        "lastName": "#7",
-        "shirt": 7,
-        "team": "HALKBANK",
-        "team_key": "home",
-        "position": "Oyuncu",
-        "position_id": 1,
-        "code": "7",
-        "isForeign": false,
-        "points": 0,
-        "wl": 0,
-        "attack": {
-          "kills": 0,
-          "errors": 0,
-          "blocked": 0,
-          "total": 0,
-          "kill_pct": 0.0,
-          "eff_pct": 0.0
-        },
-        "serve": {
-          "aces": 0,
-          "errors": 0,
-          "total": 0,
-          "ace_pct": 0.0
-        },
-        "reception": {
-          "total": 0,
-          "pos": 0,
-          "perf": 0,
-          "errors": 0,
-          "pos_pct": 0.0,
-          "perf_pct": 0.0
-        },
-        "block": {
-          "points": 0,
-          "touches": 1,
-          "errors": 0
-        },
-        "setting": {
-          "total": 0,
-          "assists": 0,
-          "errors": 0,
-          "assist_pct": 0.0,
-          "eff_pct": 0.0
-        },
-        "digs": 0,
-        "dig_errors": 0,
-        "dig_total": 0,
-        "dig_pct": 0.0,
-        "sets_played_count": 0,
-        "sets_played": [],
-        "by_set": {
-          "1": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 1,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "2": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "3": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          }
-        }
       }
     ],
     "away": [
       {
-        "name": "Wen Zıhua",
+        "name": "Zihua Wen",
         "firstName": "Wen",
         "lastName": "Zıhua",
         "shirt": 20,
@@ -3355,7 +3173,7 @@
         }
       },
       {
-        "name": "Ugur Kılınc",
+        "name": "Uğur Kılınç",
         "firstName": "Ugur",
         "lastName": "Kılınc",
         "shirt": 7,
@@ -3541,7 +3359,7 @@
         }
       },
       {
-        "name": "Samuel Nathan Jeanlys",
+        "name": "Sam Jeanlys",
         "firstName": "Samuel Nathan",
         "lastName": "Jeanlys",
         "shirt": 5,
@@ -4096,7 +3914,7 @@
         }
       },
       {
-        "name": "Dogukan Yaltıraklı",
+        "name": "Doğukan Yaltıraklı",
         "firstName": "Dogukan",
         "lastName": "Yaltıraklı",
         "shirt": 18,
@@ -7274,7 +7092,7 @@
         }
       },
       {
-        "name": "Darlan Ferreira  Souza",
+        "name": "Darlan Ferreira Souza",
         "firstName": "Darlan Ferreira",
         "lastName": " Souza",
         "shirt": 18,
@@ -7460,7 +7278,7 @@
         }
       },
       {
-        "name": "Wen Zıhua",
+        "name": "Zihua Wen",
         "firstName": "Wen",
         "lastName": "Zıhua",
         "shirt": 20,
@@ -8580,7 +8398,7 @@
         }
       },
       {
-        "name": "Darlan Ferreira  Souza",
+        "name": "Darlan Ferreira Souza",
         "firstName": "Darlan Ferreira",
         "lastName": " Souza",
         "shirt": 18,
@@ -8766,7 +8584,7 @@
         }
       },
       {
-        "name": "Wen Zıhua",
+        "name": "Zihua Wen",
         "firstName": "Wen",
         "lastName": "Zıhua",
         "shirt": 20,
@@ -9511,7 +9329,7 @@
         }
       },
       {
-        "name": "Ugur Kılınc",
+        "name": "Uğur Kılınç",
         "firstName": "Ugur",
         "lastName": "Kılınc",
         "shirt": 7,
@@ -10441,7 +10259,7 @@
         }
       },
       {
-        "name": "Darlan Ferreira  Souza",
+        "name": "Darlan Ferreira Souza",
         "firstName": "Darlan Ferreira",
         "lastName": " Souza",
         "shirt": 18,
@@ -10813,7 +10631,7 @@
         }
       },
       {
-        "name": "Wen Zıhua",
+        "name": "Zihua Wen",
         "firstName": "Wen",
         "lastName": "Zıhua",
         "shirt": 20,

@@ -575,7 +575,7 @@
         }
       },
       {
-        "name": "Chinenyeze Barthelemy",
+        "name": "Barthélémy Chinenyeze",
         "firstName": "Chinenyeze",
         "lastName": "Barthelemy",
         "shirt": 9,
@@ -947,7 +947,7 @@
         }
       },
       {
-        "name": "Bedirhan Bulbul",
+        "name": "Bedirhan Bülbül",
         "firstName": "Bedirhan",
         "lastName": "Bulbul",
         "shirt": 10,
@@ -1133,7 +1133,7 @@
         }
       },
       {
-        "name": "Kaan Gurbuz",
+        "name": "Kaan Gürbüz",
         "firstName": "Kaan",
         "lastName": "Gurbuz",
         "shirt": 1,
@@ -2237,7 +2237,7 @@
         }
       },
       {
-        "name": "Burutay Subasi",
+        "name": "Burutay Subaşı",
         "firstName": "Burutay",
         "lastName": "Subasi",
         "shirt": 8,
@@ -2375,188 +2375,6 @@
             "dig_errors": 0,
             "dig_total": 0,
             "dig_pct": 0.0
-          },
-          "3": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          }
-        }
-      },
-      {
-        "name": "Oyuncu #74",
-        "firstName": "",
-        "lastName": "#74",
-        "shirt": 74,
-        "team": "FENERBAHÇE MEDICANA",
-        "team_key": "home",
-        "position": "Oyuncu",
-        "position_id": 1,
-        "code": "74",
-        "isForeign": false,
-        "points": 0,
-        "wl": 0,
-        "attack": {
-          "kills": 0,
-          "errors": 0,
-          "blocked": 0,
-          "total": 0,
-          "kill_pct": 0.0,
-          "eff_pct": 0.0
-        },
-        "serve": {
-          "aces": 0,
-          "errors": 0,
-          "total": 0,
-          "ace_pct": 0.0
-        },
-        "reception": {
-          "total": 0,
-          "pos": 0,
-          "perf": 0,
-          "errors": 0,
-          "pos_pct": 0.0,
-          "perf_pct": 0.0
-        },
-        "block": {
-          "points": 0,
-          "touches": 0,
-          "errors": 0
-        },
-        "setting": {
-          "total": 0,
-          "assists": 0,
-          "errors": 0,
-          "assist_pct": 0.0,
-          "eff_pct": 0.0
-        },
-        "digs": 1,
-        "dig_errors": 0,
-        "dig_total": 1,
-        "dig_pct": 100.0,
-        "sets_played_count": 0,
-        "sets_played": [],
-        "by_set": {
-          "1": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "2": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 1,
-            "dig_errors": 0,
-            "dig_total": 1,
-            "dig_pct": 100.0
           },
           "3": {
             "points": 0,
@@ -2977,7 +2795,7 @@
         }
       },
       {
-        "name": "Balean Rares",
+        "name": "Rares Balean",
         "firstName": "Balean",
         "lastName": "Rares",
         "shirt": 77,
@@ -6548,7 +6366,7 @@
         }
       },
       {
-        "name": "Chinenyeze Barthelemy",
+        "name": "Barthélémy Chinenyeze",
         "firstName": "Chinenyeze",
         "lastName": "Barthelemy",
         "shirt": 9,
@@ -8413,7 +8231,7 @@
     ],
     "blockers": [
       {
-        "name": "Chinenyeze Barthelemy",
+        "name": "Barthélémy Chinenyeze",
         "firstName": "Chinenyeze",
         "lastName": "Barthelemy",
         "shirt": 9,
@@ -8785,7 +8603,7 @@
         }
       },
       {
-        "name": "Bedirhan Bulbul",
+        "name": "Bedirhan Bülbül",
         "firstName": "Bedirhan",
         "lastName": "Bulbul",
         "shirt": 10,
@@ -9899,7 +9717,7 @@
         }
       },
       {
-        "name": "Chinenyeze Barthelemy",
+        "name": "Barthélémy Chinenyeze",
         "firstName": "Chinenyeze",
         "lastName": "Barthelemy",
         "shirt": 9,
@@ -10085,7 +9903,7 @@
         }
       },
       {
-        "name": "Bedirhan Bulbul",
+        "name": "Bedirhan Bülbül",
         "firstName": "Bedirhan",
         "lastName": "Bulbul",
         "shirt": 10,

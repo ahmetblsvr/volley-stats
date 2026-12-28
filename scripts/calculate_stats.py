@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 from collections import defaultdict
 
@@ -31,10 +32,12 @@ def build_player_map(parsed):
             if num in t_data.get("libero", []):
                 pos_name = "Libero"
                 
+            first_clean = re.sub(r"\s+", " ", str(p.get("firstName") or "")).strip()
+            last_clean = re.sub(r"\s+", " ", str(p.get("lastName") or "")).strip()
             p_map[(t_key.replace("_team", ""), num)] = {
-                "name": f"{p['firstName']} {p['lastName']}".strip(),
-                "firstName": p.get("firstName", ""),
-                "lastName": p.get("lastName", ""),
+                "name": f"{first_clean} {last_clean}".strip(),
+                "firstName": first_clean,
+                "lastName": last_clean,
                 "shirt": num,
                 "team": t_name,
                 "team_key": t_key.replace("_team", ""),
@@ -415,18 +418,10 @@ def compute_stats(parsed, p_map):
 
     players_result = {"home": [], "away": []}
     for (tk, num), st in all_player_stats.items():
-        meta = p_map.get((tk, num), {
-            "name": f"Oyuncu #{num}",
-            "firstName": "",
-            "lastName": f"#{num}",
-            "shirt": num,
-            "team": parsed[f"{tk}_team"]["name"],
-            "team_key": tk,
-            "position": "Oyuncu",
-            "position_id": 1,
-            "code": str(num),
-            "isForeign": False
-        })
+        # Skip unrostered scout typo jersey numbers (e.g. phantom #23, #50, #74)
+        if (tk, num) not in p_map:
+            continue
+        meta = p_map[(tk, num)]
         
         att = st["attack"]
         if att["total"] > 0:

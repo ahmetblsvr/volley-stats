@@ -468,6 +468,11 @@ function getTeamCoach(teamNameOrObj) {
   return meta.coach || 'Başantrenör Bilinmiyor';
 }
 
+function isPlaceholderPlayer(p) {
+  if (!p || !p.name) return true;
+  return /^(oyuncu|player)\s*#?\d+$/i.test(String(p.name).trim());
+}
+
 function getPlayerNameMeta(rawName) {
   if (!rawName) return { full_name: '', short_name: '', shirt_name: '' };
   const cleanKey = String(rawName).trim();
@@ -4645,6 +4650,7 @@ function getTeamAggregatedPlayerStats(teamInput) {
       }
 
       teamPlayersList.forEach(p => {
+        if (isPlaceholderPlayer(p)) return;
         const shirtKey = p.shirt !== undefined && p.shirt !== null && p.shirt !== '' ? String(p.shirt) : p.name;
         if (!playersMap.has(shirtKey)) {
           playersMap.set(shirtKey, {
@@ -5985,6 +5991,7 @@ function getAllLeaguePlayersStats() {
         const list = m.player_stats[side] || [];
 
         list.forEach(p => {
+          if (isPlaceholderPlayer(p)) return;
           const key = p.shirt !== undefined && p.shirt !== null && p.shirt !== '' ? `${teamCode}_${p.shirt}` : `${p.name}_${teamCode}`;
           if (!playersMap.has(key)) {
             playersMap.set(key, {
@@ -7202,6 +7209,7 @@ function renderPlayersDirectoryView() {
         const list = m.player_stats[side] || [];
 
         list.forEach(p => {
+          if (isPlaceholderPlayer(p)) return;
           const key = p.shirt !== undefined && p.shirt !== null && p.shirt !== '' ? `${teamCode}_${p.shirt}` : `${p.name}_${teamCode}`;
           if (!playersMap.has(key)) {
             playersMap.set(key, {

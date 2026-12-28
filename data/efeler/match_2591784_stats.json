@@ -1607,7 +1607,7 @@
         "name": "Arslan Eksi",
         "firstName": "Arslan",
         "lastName": "Eksi",
-        "shirt": 35,
+        "shirt": 7,
         "team": "İSTANBUL GENÇLİK",
         "team_key": "home",
         "position": "Pasör",
@@ -2518,7 +2518,7 @@
         }
       },
       {
-        "name": "Caner Cicekoglu",
+        "name": "Caner Çiçekoğlu",
         "firstName": "Caner",
         "lastName": "Cicekoglu",
         "shirt": 10,
@@ -3205,7 +3205,7 @@
         }
       },
       {
-        "name": "Darlan Ferreira",
+        "name": "Darlan Ferreira Souza",
         "firstName": "Darlan",
         "lastName": "Ferreira",
         "shirt": 18,
@@ -4805,7 +4805,7 @@
         }
       },
       {
-        "name": "Omercan Burak Karahan",
+        "name": "Ömercan Burak Karahan",
         "firstName": "Omercan Burak",
         "lastName": "Karahan",
         "shirt": 2,
@@ -4960,230 +4960,6 @@
               "aces": 0,
               "errors": 1,
               "total": 2,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "4": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          }
-        }
-      },
-      {
-        "name": "Oyuncu #5",
-        "firstName": "",
-        "lastName": "#5",
-        "shirt": 5,
-        "team": "HALKBANK",
-        "team_key": "away",
-        "position": "Oyuncu",
-        "position_id": 1,
-        "code": "5",
-        "isForeign": false,
-        "points": 0,
-        "wl": 0,
-        "attack": {
-          "kills": 0,
-          "errors": 0,
-          "blocked": 0,
-          "total": 0,
-          "kill_pct": 0.0,
-          "eff_pct": 0.0
-        },
-        "serve": {
-          "aces": 0,
-          "errors": 0,
-          "total": 0,
-          "ace_pct": 0.0
-        },
-        "reception": {
-          "total": 0,
-          "pos": 0,
-          "perf": 0,
-          "errors": 0,
-          "pos_pct": 0.0,
-          "perf_pct": 0.0
-        },
-        "block": {
-          "points": 0,
-          "touches": 0,
-          "errors": 0
-        },
-        "setting": {
-          "total": 0,
-          "assists": 0,
-          "errors": 0,
-          "assist_pct": 0.0,
-          "eff_pct": 0.0
-        },
-        "digs": 0,
-        "dig_errors": 0,
-        "dig_total": 0,
-        "dig_pct": 0.0,
-        "sets_played_count": 0,
-        "sets_played": [],
-        "by_set": {
-          "1": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "2": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "3": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
               "ace_pct": 0.0
             },
             "reception": {
@@ -7334,7 +7110,7 @@
         }
       },
       {
-        "name": "Darlan Ferreira",
+        "name": "Darlan Ferreira Souza",
         "firstName": "Darlan",
         "lastName": "Ferreira",
         "shirt": 18,
@@ -11235,7 +11011,7 @@
         }
       },
       {
-        "name": "Darlan Ferreira",
+        "name": "Darlan Ferreira Souza",
         "firstName": "Darlan",
         "lastName": "Ferreira",
         "shirt": 18,

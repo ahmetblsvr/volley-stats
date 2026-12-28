@@ -461,7 +461,7 @@
         }
       },
       {
-        "name": "Balean Rares",
+        "name": "Rares Balean",
         "firstName": "Balean",
         "lastName": "Rares",
         "shirt": 77,
@@ -3656,7 +3656,7 @@
         }
       },
       {
-        "name": "Luka Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka",
         "lastName": "Marttilla",
         "shirt": 70,
@@ -5570,230 +5570,6 @@
               "points": 0,
               "touches": 0,
               "errors": 1
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "2": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "3": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          },
-          "4": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
-            },
-            "setting": {
-              "total": 0,
-              "assists": 0,
-              "errors": 0,
-              "assist_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "digs": 0,
-            "dig_errors": 0,
-            "dig_total": 0,
-            "dig_pct": 0.0
-          }
-        }
-      },
-      {
-        "name": "Oyuncu #20",
-        "firstName": "",
-        "lastName": "#20",
-        "shirt": 20,
-        "team": "GEBZE BELEDİYESİ SPOR",
-        "team_key": "away",
-        "position": "Oyuncu",
-        "position_id": 1,
-        "code": "20",
-        "isForeign": false,
-        "points": 0,
-        "wl": 0,
-        "attack": {
-          "kills": 0,
-          "errors": 0,
-          "blocked": 0,
-          "total": 0,
-          "kill_pct": 0.0,
-          "eff_pct": 0.0
-        },
-        "serve": {
-          "aces": 0,
-          "errors": 0,
-          "total": 0,
-          "ace_pct": 0.0
-        },
-        "reception": {
-          "total": 0,
-          "pos": 0,
-          "perf": 0,
-          "errors": 0,
-          "pos_pct": 0.0,
-          "perf_pct": 0.0
-        },
-        "block": {
-          "points": 0,
-          "touches": 0,
-          "errors": 0
-        },
-        "setting": {
-          "total": 0,
-          "assists": 0,
-          "errors": 0,
-          "assist_pct": 0.0,
-          "eff_pct": 0.0
-        },
-        "digs": 0,
-        "dig_errors": 0,
-        "dig_total": 0,
-        "dig_pct": 0.0,
-        "sets_played_count": 0,
-        "sets_played": [],
-        "by_set": {
-          "1": {
-            "points": 0,
-            "wl": 0,
-            "attack": {
-              "kills": 0,
-              "errors": 0,
-              "blocked": 0,
-              "total": 0,
-              "kill_pct": 0.0,
-              "eff_pct": 0.0
-            },
-            "serve": {
-              "aces": 0,
-              "errors": 0,
-              "total": 0,
-              "ace_pct": 0.0
-            },
-            "reception": {
-              "total": 0,
-              "pos": 0,
-              "perf": 0,
-              "errors": 0,
-              "pos_pct": 0.0,
-              "perf_pct": 0.0
-            },
-            "block": {
-              "points": 0,
-              "touches": 0,
-              "errors": 0
             },
             "setting": {
               "total": 0,
@@ -8132,7 +7908,7 @@
         }
       },
       {
-        "name": "Balean Rares",
+        "name": "Rares Balean",
         "firstName": "Balean",
         "lastName": "Rares",
         "shirt": 77,
@@ -8361,7 +8137,7 @@
         }
       },
       {
-        "name": "Luka Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka",
         "lastName": "Marttilla",
         "shirt": 70,
@@ -9510,7 +9286,7 @@
         }
       },
       {
-        "name": "Luka Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka",
         "lastName": "Marttilla",
         "shirt": 70,
@@ -9739,7 +9515,7 @@
         }
       },
       {
-        "name": "Balean Rares",
+        "name": "Rares Balean",
         "firstName": "Balean",
         "lastName": "Rares",
         "shirt": 77,
@@ -10656,7 +10432,7 @@
         }
       },
       {
-        "name": "Balean Rares",
+        "name": "Rares Balean",
         "firstName": "Balean",
         "lastName": "Rares",
         "shirt": 77,
@@ -12031,7 +11807,7 @@
         }
       },
       {
-        "name": "Luka Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka",
         "lastName": "Marttilla",
         "shirt": 70,
@@ -12489,7 +12265,7 @@
         }
       },
       {
-        "name": "Balean Rares",
+        "name": "Rares Balean",
         "firstName": "Balean",
         "lastName": "Rares",
         "shirt": 77,
@@ -13178,7 +12954,7 @@
         }
       },
       {
-        "name": "Balean Rares",
+        "name": "Rares Balean",
         "firstName": "Balean",
         "lastName": "Rares",
         "shirt": 77,
@@ -13636,7 +13412,7 @@
         }
       },
       {
-        "name": "Luka Marttilla",
+        "name": "Luka Marttila",
         "firstName": "Luka",
         "lastName": "Marttilla",
         "shirt": 70,

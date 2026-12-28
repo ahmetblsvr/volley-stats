@@ -232,7 +232,7 @@
   "player_stats": {
     "home": [
       {
-        "name": "Malwina Cecylia Smarzek",
+        "name": "Malwina Smarzek",
         "firstName": "Malwina Cecylia",
         "lastName": "Smarzek",
         "shirt": 17,
@@ -1377,7 +1377,7 @@
         }
       },
       {
-        "name": "Breana Corine Edwards",
+        "name": "Breana Edwards",
         "firstName": "Breana Corine",
         "lastName": "Edwards",
         "shirt": 14,
@@ -2976,7 +2976,7 @@
         }
       },
       {
-        "name": "Katielle Altagracia Alonzo Vargas",
+        "name": "Katielle Alonzo",
         "firstName": "Katielle Altagracia Alonzo",
         "lastName": "Vargas",
         "shirt": 23,
@@ -3205,7 +3205,7 @@
         }
       },
       {
-        "name": "Aleksandra Ivanova Milanova",
+        "name": "Aleksandra Milanova",
         "firstName": "Aleksandra Ivanova",
         "lastName": "Milanova",
         "shirt": 16,
@@ -3889,7 +3889,7 @@
         }
       },
       {
-        "name": "Victoria Maria Mayer",
+        "name": "Victoria Mayer",
         "firstName": "Victoria Maria",
         "lastName": "Mayer",
         "shirt": 2,
@@ -4345,7 +4345,7 @@
         }
       },
       {
-        "name": "Sabriye Dikmen",
+        "name": "Sabriye Gonulkirmaz Dikmen",
         "firstName": "Sabriye",
         "lastName": "Dikmen",
         "shirt": 19,
@@ -7689,7 +7689,7 @@
   "leaders": {
     "scorers": [
       {
-        "name": "Malwina Cecylia Smarzek",
+        "name": "Malwina Smarzek",
         "firstName": "Malwina Cecylia",
         "lastName": "Smarzek",
         "shirt": 17,
@@ -8147,7 +8147,7 @@
         }
       },
       {
-        "name": "Katielle Altagracia Alonzo Vargas",
+        "name": "Katielle Alonzo",
         "firstName": "Katielle Altagracia Alonzo",
         "lastName": "Vargas",
         "shirt": 23,
@@ -8376,7 +8376,7 @@
         }
       },
       {
-        "name": "Aleksandra Ivanova Milanova",
+        "name": "Aleksandra Milanova",
         "firstName": "Aleksandra Ivanova",
         "lastName": "Milanova",
         "shirt": 16,
@@ -8836,7 +8836,7 @@
     ],
     "setters": [
       {
-        "name": "Victoria Maria Mayer",
+        "name": "Victoria Mayer",
         "firstName": "Victoria Maria",
         "lastName": "Mayer",
         "shirt": 2,
@@ -10669,7 +10669,7 @@
         }
       },
       {
-        "name": "Breana Corine Edwards",
+        "name": "Breana Edwards",
         "firstName": "Breana Corine",
         "lastName": "Edwards",
         "shirt": 14,
@@ -11357,7 +11357,7 @@
         }
       },
       {
-        "name": "Sabriye Dikmen",
+        "name": "Sabriye Gonulkirmaz Dikmen",
         "firstName": "Sabriye",
         "lastName": "Dikmen",
         "shirt": 19,
@@ -11813,7 +11813,7 @@
         }
       },
       {
-        "name": "Katielle Altagracia Alonzo Vargas",
+        "name": "Katielle Alonzo",
         "firstName": "Katielle Altagracia Alonzo",
         "lastName": "Vargas",
         "shirt": 23,
@@ -12044,7 +12044,7 @@
     ],
     "servers": [
       {
-        "name": "Malwina Cecylia Smarzek",
+        "name": "Malwina Smarzek",
         "firstName": "Malwina Cecylia",
         "lastName": "Smarzek",
         "shirt": 17,
@@ -14107,7 +14107,7 @@
         }
       },
       {
-        "name": "Aleksandra Ivanova Milanova",
+        "name": "Aleksandra Milanova",
         "firstName": "Aleksandra Ivanova",
         "lastName": "Milanova",
         "shirt": 16,
