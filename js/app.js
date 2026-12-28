@@ -64,6 +64,7 @@ async function ensureLeagueBundleLoaded(leagueKey) {
       if (vRes.ok) {
         const vData = await vRes.json();
         if (vData && vData.hash) liveHash = vData.hash;
+        if (vData && vData.updated_at) updateFooterLastSync(vData.updated_at);
       }
     } catch (_) {}
   }
@@ -90,6 +91,24 @@ async function ensureLeagueBundleLoaded(leagueKey) {
     };
     document.head.appendChild(script);
   });
+}
+
+function updateFooterLastSync(isoStr) {
+  const el = document.getElementById('footerLastSync');
+  if (!el || !isoStr) return;
+  try {
+    const d = new Date(isoStr);
+    if (isNaN(d.getTime())) return;
+    const formatted = d.toLocaleString('tr-TR', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit'
+    });
+    el.textContent = `Son güncelleme: ${formatted}`;
+    el.style.display = 'inline-flex';
+  } catch (_) {}
 }
 
 function applyLeagueBranding() {
@@ -749,6 +768,7 @@ function initAutoDataRefresh() {
       if (!res.ok) return;
       const data = await res.json();
       if (!data || !data.hash) return;
+      if (data.updated_at) updateFooterLastSync(data.updated_at);
 
       if (!(lg in knownHashes)) {
         knownHashes[lg] = data.hash;
@@ -1214,6 +1234,18 @@ async function loadMatchesRegistry(overrideView = null) {
     const tCode = parts[1] || '';
     selectAndLoadPlayer(pName, tCode);
     return;
+  } else if (hash === '#standings') {
+    showView('standings');
+    return;
+  } else if (hash === '#league-stats') {
+    showView('league-stats');
+    return;
+  } else if (hash === '#teams') {
+    showView('teams-dir');
+    return;
+  } else if (hash === '#players') {
+    showView('players-dir');
+    return;
   }
 
   showView('schedule');
@@ -1382,30 +1414,102 @@ function renderTopMatchesTicker() {
   });
 }
 
-// Select and Open Specific Match View
+let activeMatchLoadToken = 0;
+
+function resetMatchTabToOverview() {
+  currentTab = 'overview';
+  activeTeamFilter = 'all';
+  activeSetFilter = 'all';
+  document.querySelectorAll('.nav-tabs .tab-btn').forEach(b => {
+    const isOv = b.getAttribute('data-tab') === 'overview';
+    b.classList.toggle('active', isOv);
+    b.setAttribute('aria-selected', isOv ? 'true' : 'false');
+  });
+}
+
+function prefillScoreboardFromMatchEntry(matchEntry) {
+  if (!matchEntry) return;
+  const hShort = getTeamShortName(matchEntry.home_team);
+  const hCode = getTeamCode(matchEntry.home_team);
+  const aShort = getTeamShortName(matchEntry.away_team);
+  const aCode = getTeamCode(matchEntry.away_team);
+  const venue = resolveMatchVenue(matchEntry, null);
+
+  const setT = (id, html, isHtml = false) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (isHtml) el.innerHTML = html;
+    else el.textContent = html;
+  };
+  setT('metaCompetition', matchEntry.competition || getLeagueCfg().upperName);
+  setT('metaRound', `🏆 ${matchEntry.round || '1'}. Hafta`, true);
+  setT('metaDate', `📅 ${matchEntry.date || ''}${matchEntry.time && matchEntry.time !== 'Oynandı' ? ' • ' + matchEntry.time : ''}`, true);
+  setT('metaTVChannel', `📺 ${matchEntry.tv_channel || 'TVF Voleybol TV'}`, true);
+  setT('metaHall', `📍 ${venue.hall}, ${venue.city}`, true);
+
+  const hl = document.getElementById('homeTeamLogoContainer');
+  if (hl) hl.innerHTML = getTeamLogoHTML(matchEntry.home_team || hShort, 'lg');
+  const al = document.getElementById('awayTeamLogoContainer');
+  if (al) al.innerHTML = getTeamLogoHTML(matchEntry.away_team || aShort, 'lg');
+
+  setT('homeName', `${hShort} <span style="font-size:0.85rem; font-weight:800; color:var(--text-muted); background:var(--bg-main); border:1px solid var(--border-subtle); padding:0.15rem 0.45rem; border-radius:4px; vertical-align:middle; margin-left:0.35rem;">${hCode}</span>`, true);
+  setT('homeCoach', `Koç: ${getTeamCoach(matchEntry.home_team)}`);
+  setT('awayName', `<span style="font-size:0.85rem; font-weight:800; color:var(--text-muted); background:var(--bg-main); border:1px solid var(--border-subtle); padding:0.15rem 0.45rem; border-radius:4px; vertical-align:middle; margin-right:0.35rem;">${aCode}</span> ${aShort}`, true);
+  setT('awayCoach', `Koç: ${getTeamCoach(matchEntry.away_team)}`);
+
+  const isPlayed = !!(matchEntry.result && matchEntry.result.is_played);
+  setT('homeSetScore', isPlayed ? matchEntry.result.sets_home : '-');
+  setT('awaySetScore', isPlayed ? matchEntry.result.sets_away : '-');
+  const setsContainer = document.getElementById('setsBreakdown');
+  if (setsContainer) setsContainer.innerHTML = '';
+}
+
+// Select and Open Specific Match View (Zero-Flash: render before revealing #view-match)
 function selectAndLoadMatch(matchId) {
   currentMatchId = matchId;
   setAppHash(`#match=${matchId}`);
-
   renderTopMatchesTicker();
-
-  showView('match');
-  loadMatchData(matchId);
+  resetMatchTabToOverview();
+  loadMatchData(matchId, true);
 }
 
 // Load Statistics JSON for Specific Match
-async function loadMatchData(matchId) {
+async function loadMatchData(matchId, revealView = false) {
+  const reqToken = ++activeMatchLoadToken;
   const matchEntry = matchesIndex.find(m => m.match_id === matchId) || { match_id: matchId };
   const fileUrl = `${getLeagueDataDir()}/match_${matchId}_stats.json`;
 
+  // 1. Instant synchronous path: if stats are already in EMBEDDED_STATS, render BEFORE revealing view (0ms flash!)
+  if (window.EMBEDDED_STATS && window.EMBEDDED_STATS[matchId] && window.EMBEDDED_STATS[matchId].player_stats) {
+    matchData = window.EMBEDDED_STATS[matchId];
+    renderAllComponents();
+    if (revealView) showView('match');
+    return;
+  }
+
+  // 2. Instant synchronous path for unplayed matches (0ms flash!)
+  const hasPlayedScore = matchEntry.result && (matchEntry.result.is_played || Math.max(matchEntry.result.sets_home || 0, matchEntry.result.sets_away || 0) >= 3);
+  if (!hasPlayedScore) {
+    matchData = null;
+    renderUnplayedMatch(matchEntry);
+    if (revealView) showView('match');
+    return;
+  }
+
+  // 3. Played match not yet in embedded bundle: prefill exact clicked match hero BEFORE showing view so old match NEVER flashes
+  matchData = null;
+  prefillScoreboardFromMatchEntry(matchEntry);
   showLoadingState();
+  if (revealView) showView('match');
 
   try {
     const bust = window.location.protocol === 'file:' ? '' : `?t=${Date.now()}`;
     const fetchOpts = window.location.protocol === 'file:' ? undefined : { cache: 'no-store' };
     const response = await fetch(`${fileUrl}${bust}`, fetchOpts);
+    if (reqToken !== activeMatchLoadToken) return;
     if (response.ok) {
       const data = await response.json();
+      if (reqToken !== activeMatchLoadToken) return;
       if (data && data.is_played !== false && data.player_stats) {
         matchData = data;
         renderAllComponents();
@@ -1416,14 +1520,8 @@ async function loadMatchData(matchId) {
     console.warn(`Fetch error for match ${matchId}:`, err);
   }
 
-  // Embedded stats fallback (for file:// protocol or offline mode)
-  if (window.EMBEDDED_STATS && window.EMBEDDED_STATS[matchId]) {
-    matchData = window.EMBEDDED_STATS[matchId];
-    renderAllComponents();
-    return;
-  }
+  if (reqToken !== activeMatchLoadToken) return;
 
-  // Fallback depending on whether match is played according to matchesIndex
   if (matchEntry.result && matchEntry.result.is_played) {
     renderMatchLoadError(matchEntry);
   } else {
@@ -1543,10 +1641,20 @@ function renderUnplayedMatch(matchEntry) {
   const hl = document.getElementById('metaHall'); if (hl) hl.innerHTML = `📍 ${venue.hall}, ${venue.city}`;
 
   const homeLogoContainer = document.getElementById('homeTeamLogoContainer');
-  if (homeLogoContainer) homeLogoContainer.innerHTML = getTeamLogoHTML(matchEntry.home_team || homeShort, 'lg');
+  if (homeLogoContainer) {
+    homeLogoContainer.innerHTML = getTeamLogoHTML(matchEntry.home_team || homeShort, 'lg');
+    homeLogoContainer.style.cursor = 'pointer';
+    homeLogoContainer.title = `${homeFull} - Takım Profiline Git`;
+    homeLogoContainer.onclick = (e) => { e.stopPropagation(); selectAndLoadTeam(homeCode); };
+  }
 
   const awayLogoContainer = document.getElementById('awayTeamLogoContainer');
-  if (awayLogoContainer) awayLogoContainer.innerHTML = getTeamLogoHTML(matchEntry.away_team || awayShort, 'lg');
+  if (awayLogoContainer) {
+    awayLogoContainer.innerHTML = getTeamLogoHTML(matchEntry.away_team || awayShort, 'lg');
+    awayLogoContainer.style.cursor = 'pointer';
+    awayLogoContainer.title = `${awayFull} - Takım Profiline Git`;
+    awayLogoContainer.onclick = (e) => { e.stopPropagation(); selectAndLoadTeam(awayCode); };
+  }
 
   const hn = document.getElementById('homeName');
   if (hn) {
@@ -1570,18 +1678,16 @@ function renderUnplayedMatch(matchEntry) {
 
   const statusBadge = document.querySelector('.score-separator .match-status');
   if (statusBadge) {
-    statusBadge.className = 'match-status badge badge-league';
-    statusBadge.style.background = 'rgba(0, 240, 255, 0.15)';
-    statusBadge.style.color = 'var(--accent-cyan)';
-    statusBadge.style.border = '1px solid rgba(0, 240, 255, 0.3)';
-    statusBadge.textContent = 'MAÇ BAŞLAMADI';
+    statusBadge.className = 'match-status badge badge-upcoming';
+    statusBadge.style.cssText = '';
+    statusBadge.textContent = 'YAKLAŞAN MAÇ';
   }
 
   const setsContainer = document.getElementById('setsBreakdown');
   if (setsContainer) {
     setsContainer.innerHTML = `
-      <div style="color:var(--text-muted); font-size:0.85rem; text-align:center; padding:0.5rem; width:100%;">
-        📅 Maç Başlama Saati: <strong>${matchEntry.time || '14:00'}</strong> | Salon: <strong>${matchEntry.hall || 'Spor Salonu'}</strong>
+      <div style="color:var(--text-secondary); font-size:0.84rem; text-align:center; padding:0.45rem 0.75rem; width:100%;">
+        📅 <strong>${matchEntry.date || 'Yakında'}</strong> • Saat: <strong>${matchEntry.time || '14:00'}</strong> • 📍 <strong>${venue.hall}, ${venue.city}</strong>
       </div>
     `;
   }
@@ -1589,35 +1695,178 @@ function renderUnplayedMatch(matchEntry) {
   const navTabs = document.querySelector('.nav-tabs-wrapper');
   if (navTabs) navTabs.style.display = 'none';
 
+  // Compute live pre-match context: standings rank, record, last-5 form, season stat averages, and season H2H
+  const standingsMap = computeQuickStandingsMap();
+  const hStand = standingsMap.get(homeCode) || { rank: '-', played: 0, wins: 0, losses: 0, points: 0, form: [] };
+  const aStand = standingsMap.get(awayCode) || { rank: '-', played: 0, wins: 0, losses: 0, points: 0, form: [] };
+  const metricsMap = getAggregatedTeamsMetricsMap();
+  const hMet = metricsMap.get(homeCode);
+  const aMet = metricsMap.get(awayCode);
+
+  const prevMeetings = matchesIndex.filter(m => {
+    if (!m || !m.result || !m.result.is_played) return false;
+    const mc1 = getTeamCode(m.home_team);
+    const mc2 = getTeamCode(m.away_team);
+    return (mc1 === homeCode && mc2 === awayCode) || (mc1 === awayCode && mc2 === homeCode);
+  });
+
+  const renderFormDots = (arr) => {
+    if (!arr || arr.length === 0) return '<span style="color:var(--text-muted); font-size:0.75rem;">—</span>';
+    return arr.slice(-5).map(r => `<span class="pm-form-dot ${r === 'G' ? 'win' : 'loss'}">${r}</span>`).join('');
+  };
+
+  const statRows = (hMet && aMet) ? [
+    { label: 'Hücum Başarısı', hv: hMet.kill_pct, av: aMet.kill_pct, fmt: v => `%${v}` },
+    { label: 'Hücum Etkinliği', hv: hMet.eff_pct, av: aMet.eff_pct, fmt: v => `%${v}` },
+    { label: 'Blok / Set', hv: hMet.blocks_per_set, av: aMet.blocks_per_set, fmt: v => v.toFixed(2) },
+    { label: 'Ace / Set', hv: hMet.aces_per_set, av: aMet.aces_per_set, fmt: v => v.toFixed(2) },
+    { label: 'Pozitif Manşet', hv: hMet.rec_pos_pct, av: aMet.rec_pos_pct, fmt: v => `%${v}` },
+    { label: 'Defans (Dig)', hv: hMet.dig_pct, av: aMet.dig_pct, fmt: v => `%${v}` },
+    { label: 'Pasör Asist / Set', hv: hMet.assists_per_set, av: aMet.assists_per_set, fmt: v => v.toFixed(2) },
+  ] : [];
+
+  const comparisonHTML = statRows.length ? `
+    <div class="prematch-stats-box">
+      <div class="prematch-section-title">📊 Sezon Ortalamaları Karşılaştırması</div>
+      ${statRows.map(r => {
+        const maxV = Math.max(Math.abs(r.hv), Math.abs(r.av), 0.01);
+        const hPct = Math.max(8, Math.round((Math.max(r.hv, 0) / maxV) * 100));
+        const aPct = Math.max(8, Math.round((Math.max(r.av, 0) / maxV) * 100));
+        const hBetter = r.hv > r.av;
+        const aBetter = r.av > r.hv;
+        return `
+          <div class="prematch-stat-row">
+            <div class="pm-val pm-left ${hBetter ? 'leader' : ''}">${r.fmt(r.hv)}</div>
+            <div class="pm-bars-wrap">
+              <div class="pm-stat-label">${r.label}</div>
+              <div class="pm-dual-bar">
+                <div class="pm-bar-side left"><div class="pm-bar-fill home ${hBetter ? 'leader' : ''}" style="width:${hPct}%"></div></div>
+                <div class="pm-bar-side right"><div class="pm-bar-fill away ${aBetter ? 'leader' : ''}" style="width:${aPct}%"></div></div>
+              </div>
+            </div>
+            <div class="pm-val pm-right ${aBetter ? 'leader' : ''}">${r.fmt(r.av)}</div>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  ` : '';
+
+  const h2hHTML = prevMeetings.length ? `
+    <div class="prematch-h2h-box">
+      <div class="prematch-section-title">⚔️ Bu Sezonki Önceki Karşılaşma</div>
+      ${prevMeetings.map(pm => {
+        const pmH = getTeamShortName(pm.home_team);
+        const pmA = getTeamShortName(pm.away_team);
+        const setsStr = (pm.sets && pm.sets.length) ? pm.sets.join(', ') : '';
+        return `
+          <div class="prematch-h2h-item" onclick="selectAndLoadMatch(${pm.match_id})">
+            <span class="pm-h2h-round">${pm.round}. Hafta</span>
+            <span class="pm-h2h-score"><strong>${pmH}</strong> ${pm.result.sets_home} – ${pm.result.sets_away} <strong>${pmA}</strong></span>
+            ${setsStr ? `<span class="pm-h2h-sets">(${setsStr})</span>` : ''}
+            <span class="pm-h2h-link">Maça Git →</span>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  ` : '';
+
   const noticeContent = document.getElementById('noticeCardContent');
   if (noticeContent) {
     noticeContent.innerHTML = `
-      <div class="card glass-card" style="padding: 4rem 2rem; text-align: center; border-left: 4px solid var(--accent-cyan);">
-        <div style="font-size: 3.5rem; margin-bottom: 1rem; filter: drop-shadow(0 0 10px rgba(0,240,255,0.4));">🏐</div>
-        <h2 style="font-family: var(--font-heading); font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-primary);">Bu Karşılaşma Henüz Oynanmadı</h2>
-        <p style="color: var(--text-secondary); max-width: 650px; margin: 0 auto 1.5rem auto; font-size: 1rem; line-height: 1.6;">
-          <strong>${homeShort}</strong> ile <strong>${awayShort}</strong> arasındaki ${getLeagueCfg().shortName} ${matchEntry.round || '1'}. Hafta mücadelesi <strong>${matchEntry.date || 'yakın tarihte'}</strong> saat <strong>${matchEntry.time || '14:00'}</strong>'da <strong>${matchEntry.hall || 'Spor Salonu'}</strong>'nda oynanacaktır.
-        </p>
-        
-        <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(0, 240, 255, 0.1); color: var(--accent-cyan); border: 1px solid rgba(0, 240, 255, 0.3); padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; font-size: 0.9rem; margin-bottom: 2rem;">
-          <span>⚡</span> Maç tamamlanıp scout verileri VolleyStation sistemine işlendiğinde tüm istatistikler (Boxscore, 2D Saha Rotasyonu, Momentum) otomatik olarak burada açılacaktır.
+      <div class="card glass-card prematch-preview-card">
+        <div class="prematch-header-banner">
+          <span class="prematch-pill">⏳ Maç Önü Analiz</span>
+          <p class="prematch-sub">
+            <strong>${matchEntry.round || '1'}. Hafta</strong> • ${matchEntry.date || ''} ${matchEntry.time ? '• ' + matchEntry.time : ''} • Maç tamamlandıktan sonra tam boxscore, rotasyon ve momentum verileri otomatik açılır.
+          </p>
         </div>
 
-        <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 1rem;">
-          <div style="background: rgba(255,255,255,0.03); padding: 1.5rem; border-radius: 12px; min-width: 220px;">
-            <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Ev Sahibi Takım</span>
-            <h4 style="font-family: var(--font-heading); margin-top: 0.25rem; color: ${homeColor};">${homeShort}</h4>
+        <div class="prematch-teams-grid">
+          <div class="prematch-team-card" onclick="selectAndLoadTeam('${homeCode}')">
+            <div class="pm-team-head">
+              ${getTeamLogoHTML(matchEntry.home_team || homeShort, 'md')}
+              <div>
+                <div class="pm-team-role">EV SAHİBİ</div>
+                <div class="pm-team-name">${homeShort}</div>
+              </div>
+            </div>
+            <div class="pm-team-metrics">
+              <span><strong>#${hStand.rank}</strong> Sıra</span>
+              <span><strong>${hStand.wins}G – ${hStand.losses}M</strong></span>
+              <span><strong>${hStand.points}</strong> Puan</span>
+            </div>
+            <div class="pm-form-row"><span class="pm-form-lbl">Son 5:</span> ${renderFormDots(hStand.form)}</div>
           </div>
-          <div style="background: rgba(255,255,255,0.03); padding: 1.5rem; border-radius: 12px; min-width: 220px;">
-            <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Deplasman Takım</span>
-            <h4 style="font-family: var(--font-heading); margin-top: 0.25rem; color: ${awayColor};">${awayShort}</h4>
+
+          <div class="prematch-team-card" onclick="selectAndLoadTeam('${awayCode}')">
+            <div class="pm-team-head">
+              ${getTeamLogoHTML(matchEntry.away_team || awayShort, 'md')}
+              <div>
+                <div class="pm-team-role">DEPLASMAN</div>
+                <div class="pm-team-name">${awayShort}</div>
+              </div>
+            </div>
+            <div class="pm-team-metrics">
+              <span><strong>#${aStand.rank}</strong> Sıra</span>
+              <span><strong>${aStand.wins}G – ${aStand.losses}M</strong></span>
+              <span><strong>${aStand.points}</strong> Puan</span>
+            </div>
+            <div class="pm-form-row"><span class="pm-form-lbl">Son 5:</span> ${renderFormDots(aStand.form)}</div>
           </div>
         </div>
+
+        ${h2hHTML}
+        ${comparisonHTML}
       </div>
     `;
   }
 
   activateTabPane('tab-notice');
+}
+
+function computeQuickStandingsMap() {
+  const table = new Map();
+  const ensure = (code) => {
+    if (!table.has(code)) table.set(code, { code, played: 0, wins: 0, losses: 0, setsWon: 0, setsLost: 0, points: 0, form: [] });
+    return table.get(code);
+  };
+  const playedMatches = [...matchesIndex]
+    .filter(m => m && m.result && m.result.is_played && Math.max(m.result.sets_home || 0, m.result.sets_away || 0) >= 3)
+    .sort((a, b) => (parseInt(a.round) || 0) - (parseInt(b.round) || 0) || (a.match_id || 0) - (b.match_id || 0));
+
+  playedMatches.forEach(m => {
+    const hc = getTeamCode(m.home_team);
+    const ac = getTeamCode(m.away_team);
+    const sh = Number(m.result.sets_home || 0);
+    const sa = Number(m.result.sets_away || 0);
+    const h = ensure(hc);
+    const a = ensure(ac);
+    h.played++; a.played++;
+    h.setsWon += sh; h.setsLost += sa;
+    a.setsWon += sa; a.setsLost += sh;
+    if (sh > sa) {
+      h.wins++; a.losses++;
+      h.points += (sa <= 1 ? 3 : 2);
+      a.points += (sa === 2 ? 1 : 0);
+      h.form.push('G'); a.form.push('M');
+    } else {
+      a.wins++; h.losses++;
+      a.points += (sh <= 1 ? 3 : 2);
+      h.points += (sh === 2 ? 1 : 0);
+      a.form.push('G'); h.form.push('M');
+    }
+  });
+
+  const sorted = Array.from(table.values()).sort((x, y) => {
+    if (y.points !== x.points) return y.points - x.points;
+    if (y.wins !== x.wins) return y.wins - x.wins;
+    const rx = x.setsLost > 0 ? x.setsWon / x.setsLost : x.setsWon * 100;
+    const ry = y.setsLost > 0 ? y.setsWon / y.setsLost : y.setsWon * 100;
+    return ry - rx;
+  });
+  const out = new Map();
+  sorted.forEach((row, idx) => out.set(row.code, { ...row, rank: idx + 1 }));
+  return out;
 }
 
 // Render Dynamic Controls for Set Filters & Court Select
@@ -1955,10 +2204,27 @@ function renderScoreboardHero() {
   const aCode = getTeamCode(matchData.away_team);
 
   const homeLogoContainer = document.getElementById('homeTeamLogoContainer');
-  if (homeLogoContainer) homeLogoContainer.innerHTML = getTeamLogoHTML(matchData.home_team, 'lg');
+  if (homeLogoContainer) {
+    homeLogoContainer.innerHTML = getTeamLogoHTML(matchData.home_team, 'lg');
+    homeLogoContainer.style.cursor = 'pointer';
+    homeLogoContainer.title = `${hFull} - Takım Profiline Git`;
+    homeLogoContainer.onclick = (e) => { e.stopPropagation(); selectAndLoadTeam(hCode); };
+  }
 
   const awayLogoContainer = document.getElementById('awayTeamLogoContainer');
-  if (awayLogoContainer) awayLogoContainer.innerHTML = getTeamLogoHTML(matchData.away_team, 'lg');
+  if (awayLogoContainer) {
+    awayLogoContainer.innerHTML = getTeamLogoHTML(matchData.away_team, 'lg');
+    awayLogoContainer.style.cursor = 'pointer';
+    awayLogoContainer.title = `${aFull} - Takım Profiline Git`;
+    awayLogoContainer.onclick = (e) => { e.stopPropagation(); selectAndLoadTeam(aCode); };
+  }
+
+  const statusBadge = document.querySelector('.score-separator .match-status');
+  if (statusBadge) {
+    statusBadge.className = 'match-status badge badge-finished';
+    statusBadge.style.cssText = '';
+    statusBadge.textContent = 'MAÇ SONUCU';
+  }
 
   const homeEl = document.getElementById('homeName');
   if (homeEl) {

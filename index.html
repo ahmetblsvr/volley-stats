@@ -17,7 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- Chart.js -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
+  <link rel="stylesheet" href="css/styles.css?v=20261228">
 </head>
 <body data-theme="light">
   <!-- App Header -->
@@ -150,13 +150,13 @@
         <div class="hero-content">
           <div class="match-meta-bar">
             <div class="match-meta-group">
-              <span class="badge badge-league" id="metaCompetition">VODAFONE SULTANLAR LİGİ</span>
-              <span class="meta-item" id="metaRound">🏆 1. Hafta</span>
-              <span class="meta-item" id="metaDate">📅 03 Ekim 2026</span>
+              <span class="badge badge-league" id="metaCompetition"></span>
+              <span class="meta-item" id="metaRound"></span>
+              <span class="meta-item" id="metaDate"></span>
             </div>
             <div class="match-meta-group">
-              <span class="badge badge-tv" id="metaTVChannel">📺 TRT Spor Yıldız</span>
-              <span class="meta-item meta-hall-pill" id="metaHall">📍 VakıfBank Spor Sarayı, İstanbul</span>
+              <span class="badge badge-tv" id="metaTVChannel"></span>
+              <span class="meta-item meta-hall-pill" id="metaHall"></span>
             </div>
           </div>
 
@@ -165,10 +165,10 @@
             <div class="team-block home-team" id="homeBlock">
               <div id="homeTeamLogoContainer" class="team-logo-container"></div>
               <div class="team-info">
-                <h2 class="team-name" id="homeName">VAKIFBANK</h2>
-                <span class="team-coach" id="homeCoach">Teknik Direktör: Giovanni Guidetti</span>
+                <h2 class="team-name" id="homeName"></h2>
+                <span class="team-coach" id="homeCoach"></span>
               </div>
-              <div class="match-set-score" id="homeSetScore">3</div>
+              <div class="match-set-score" id="homeSetScore">-</div>
             </div>
 
             <div class="score-separator">
@@ -178,10 +178,10 @@
 
             <!-- Away Team -->
             <div class="team-block away-team" id="awayBlock">
-              <div class="match-set-score" id="awaySetScore">1</div>
+              <div class="match-set-score" id="awaySetScore">-</div>
               <div class="team-info align-right">
-                <h2 class="team-name" id="awayName">BEŞİKTAŞ</h2>
-                <span class="team-coach" id="awayCoach">Teknik Direktör: Lorenzo Micelli</span>
+                <h2 class="team-name" id="awayName"></h2>
+                <span class="team-coach" id="awayCoach"></span>
               </div>
               <div id="awayTeamLogoContainer" class="team-logo-container"></div>
             </div>
@@ -814,12 +814,12 @@
         <div class="hero-content">
           <div class="match-meta-bar" style="border-bottom:1px solid var(--border-subtle); padding-bottom:0.75rem; margin-bottom:1.25rem;">
             <div class="match-meta-group">
-              <span class="badge badge-league" id="teamHeroLeagueBadge">SULTANLAR LİGİ KULÜBÜ</span>
-              <span class="badge badge-finished" id="teamProfileCodeBadge">VAK</span>
+              <span class="badge badge-league" id="teamHeroLeagueBadge"></span>
+              <span class="badge badge-finished" id="teamProfileCodeBadge"></span>
             </div>
             <div class="match-meta-group">
-              <span class="meta-item" id="teamProfileCity">📍 İstanbul</span>
-              <span class="meta-item meta-hall-pill" id="teamProfileHall">🏟️ VakıfBank Spor Sarayı</span>
+              <span class="meta-item" id="teamProfileCity"></span>
+              <span class="meta-item meta-hall-pill" id="teamProfileHall"></span>
             </div>
           </div>
 
@@ -827,8 +827,8 @@
             <div class="team-hero-identity" style="display:flex; align-items:center; gap:1.25rem;">
               <div id="teamProfileLogoContainer" class="team-logo-container"></div>
               <div style="min-width:0;">
-                <h1 class="team-hero-title" style="font-family:var(--font-heading); font-size:2rem; font-weight:900; color:var(--text-primary); margin:0;" id="teamProfileFullName">VakıfBank Spor Kulübü</h1>
-                <p class="team-hero-coach" style="color:var(--text-secondary); font-size:0.9rem; margin-top:0.25rem; font-weight:600;" id="teamProfileCoach">Başantrenör: Giovanni Guidetti</p>
+                <h1 class="team-hero-title" style="font-family:var(--font-heading); font-size:2rem; font-weight:900; color:var(--text-primary); margin:0;" id="teamProfileFullName"></h1>
+                <p class="team-hero-coach" style="color:var(--text-secondary); font-size:0.9rem; margin-top:0.25rem; font-weight:600;" id="teamProfileCoach"></p>
               </div>
             </div>
 
@@ -957,10 +957,11 @@
   <footer class="app-footer">
     <div class="footer-container">
       <p id="footerBrandText">&copy; 2026 SetLine — Vodafone Sultanlar Ligi & SMS Grup Efeler Ligi İstatistik Portalı</p>
+      <span id="footerLastSync" class="footer-sync-badge" style="display:none;"></span>
     </div>
   </footer>
 
   <script src="data/sultanlar/embedded_stats.js?v=20261228"></script>
-  <script src="js/app.js?v=20261228b"></script></script>
+  <script src="js/app.js?v=20261228c"></script></script>
 </body>
 </html>
