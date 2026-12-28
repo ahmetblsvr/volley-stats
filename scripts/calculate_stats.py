@@ -530,9 +530,15 @@ def compute_stats(parsed, p_map):
     players_result["home"].sort(key=lambda x: -x["points"])
     players_result["away"].sort(key=lambda x: -x["points"])
 
+    def _set_score(s):
+        off = s.get("final_score_official") or {}
+        if isinstance(off.get("home"), int) and isinstance(off.get("away"), int) and (off["home"] > 0 or off["away"] > 0):
+            return {"home": off["home"], "away": off["away"]}
+        return s["final_score_calculated"]
+
     for tk in ["home", "away"]:
         tst = team_stats[tk]
-        set_won_points = sum([s["final_score_calculated"][tk] for s in sets])
+        set_won_points = sum([_set_score(s)[tk] for s in sets])
         earned_points = tst["attack"]["kills"] + tst["serve"]["aces"] + tst["block"]["points"]
         tst["opp_errors"] = max(0, set_won_points - earned_points)
         tst["points"] = set_won_points
@@ -563,7 +569,7 @@ def compute_stats(parsed, p_map):
     for s in sets:
         set_summaries.append({
             "set_number": s["set_number"],
-            "score": s["final_score_calculated"],
+            "score": _set_score(s),
             "duration": s.get("duration", 0),
             "start_time": s.get("start_time"),
             "end_time": s.get("end_time"),
@@ -588,9 +594,9 @@ def compute_stats(parsed, p_map):
         "city": parsed.get("city"),
         "hall": parsed.get("hall"),
         "result": {
-            "winner": "home" if sum([1 for s in sets if s["final_score_calculated"]["home"] > s["final_score_calculated"]["away"]]) > sum([1 for s in sets if s["final_score_calculated"]["away"] > s["final_score_calculated"]["home"]]) else "away",
-            "sets_home": sum([1 for s in sets if s["final_score_calculated"]["home"] > s["final_score_calculated"]["away"]]),
-            "sets_away": sum([1 for s in sets if s["final_score_calculated"]["away"] > s["final_score_calculated"]["home"]])
+            "winner": "home" if sum([1 for s in sets if _set_score(s)["home"] > _set_score(s)["away"]]) > sum([1 for s in sets if _set_score(s)["away"] > _set_score(s)["home"]]) else "away",
+            "sets_home": sum([1 for s in sets if _set_score(s)["home"] > _set_score(s)["away"]]),
+            "sets_away": sum([1 for s in sets if _set_score(s)["away"] > _set_score(s)["home"]])
         },
         "home_team": {
             "name": parsed["home_team"]["name"],

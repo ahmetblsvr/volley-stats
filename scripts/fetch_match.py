@@ -54,9 +54,9 @@ def fetch_and_process_match(match_id, context=None, league="sultanlar"):
             cdp.on("Network.webSocketFrameReceived", websocket_frame_received)
 
             print(f"Navigating to {url} ...")
-            page.goto(url, wait_until="domcontentloaded", timeout=35000)
+            page.goto(url, wait_until="domcontentloaded", timeout=40000)
 
-            for _ in range(18):
+            for _ in range(30):
                 page.wait_for_timeout(500)
                 if scout_saved:
                     page.wait_for_timeout(700)
@@ -67,11 +67,23 @@ def fetch_and_process_match(match_id, context=None, league="sultanlar"):
                     play_btn = page.locator("text=Oynanış").or_(page.locator("text=Play-by-play")).or_(page.locator("text=İstatistikler")).first
                     if play_btn.is_visible():
                         play_btn.click()
-                        for _ in range(8):
+                        for _ in range(12):
                             page.wait_for_timeout(500)
                             if scout_saved:
                                 page.wait_for_timeout(500)
                                 break
+                except Exception:
+                    pass
+
+            if not scout_saved:
+                try:
+                    print(f"Retrying reload for match {match_id} ...")
+                    page.reload(wait_until="domcontentloaded", timeout=40000)
+                    for _ in range(24):
+                        page.wait_for_timeout(500)
+                        if scout_saved:
+                            page.wait_for_timeout(700)
+                            break
                 except Exception:
                     pass
         finally:
@@ -124,6 +136,47 @@ def fetch_and_process_match(match_id, context=None, league="sultanlar"):
 
     p_map = calculate_stats.build_player_map(parsed)
     stats = calculate_stats.compute_stats(parsed, p_map)
+
+    # Normalize hall & city using official league teams.json fallback (never VakifBank default)
+    HALL_NORM = {
+        "Sungurlu Mahmut Atalay": "Sungurlu Mahmut Atalay Spor Salonu",
+        "Gebze": "Gebze Spor Salonu",
+        "Şahinbey": "Şahinbey Spor Salonu",
+        "Şehit Mustafa Özel": "Şehit Mustafa Özel Spor Kompleksi",
+        "Alanya 100. Yıl Recep Hacıfazlıoğlu": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+        "Prof. Dr. Veysel Eroğlu": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+        "TVF Atatürk Voleybol Kompleksi": "TVF Atatürk Voleybol Spor Kompleksi",
+        "Vakıfbank Spor Sarayı": "VakıfBank Spor Sarayı",
+        "Eczacıbaşı Spor Salonu": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+        "Cengiz Göllü Voleybol Salonu": "TVF Cengiz Göllü Voleybol Salonu",
+    }
+    raw_hall = (stats.get("hall") or "").strip()
+    raw_city = (stats.get("city") or "").strip()
+    raw_hall = HALL_NORM.get(raw_hall, raw_hall)
+    teams_json_path = data_dir / "teams.json"
+    if teams_json_path.exists():
+        try:
+            tdata = json.loads(teams_json_path.read_text(encoding="utf-8"))
+            h_name_up = (stats.get("home_team", {}).get("name") or "").upper()
+            h_code_up = str(stats.get("home_team", {}).get("code") or "").upper()
+            h_short_up = (stats.get("home_team", {}).get("short_name") or "").upper()
+            matched_t = None
+            for t in tdata.values():
+                t_name = (t.get("name") or "").upper()
+                t_code = (t.get("code") or "").upper()
+                if t_name == h_name_up or t_code == h_code_up or (h_name_up and len(t_name) >= 5 and (t_name in h_name_up or h_name_up in t_name)):
+                    matched_t = t
+                    break
+            if matched_t:
+                if not raw_hall or raw_hall.lower() in ("voleybol salonu", "spor salonu"):
+                    raw_hall = matched_t.get("hall") or raw_hall
+                if not raw_city or raw_city == "Türkiye":
+                    raw_city = matched_t.get("city") or raw_city
+        except Exception:
+            pass
+    stats["hall"] = raw_hall or "Spor Salonu"
+    stats["city"] = raw_city or "Türkiye"
+
     with open(calculate_stats.OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=2)
 

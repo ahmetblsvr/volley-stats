@@ -1,9 +1,9 @@
-name: Auto Sync Sultanlar Ligi Matches
+name: SetLine Auto Sync (Sultanlar & Efeler)
 
 on:
   schedule:
-    # Maç günleri ve genel kontrol: her 30 dakikada bir çalışır (UTC)
-    - cron: "*/30 * * * *"
+    # Her 15 dakikada bir oynanan maçları kontrol edip yeni biten maçları otomatik yayınlar
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -46,5 +46,6 @@ jobs:
             echo "No data changes."
           else
             git commit -m "chore: update match results and stats"
+            git pull --rebase origin main
             git push
           fi

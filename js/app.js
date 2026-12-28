@@ -54,19 +54,40 @@ function bindEmbeddedLeagueGlobals(leagueKey) {
   return true;
 }
 
-function ensureLeagueBundleLoaded(leagueKey) {
-  if (bindEmbeddedLeagueGlobals(leagueKey)) {
-    return Promise.resolve(true);
+const _loadedBundleVersions = {};
+
+async function ensureLeagueBundleLoaded(leagueKey) {
+  let liveHash = null;
+  if (window.location.protocol !== 'file:') {
+    try {
+      const vRes = await fetch(`data/${leagueKey}/version.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (vRes.ok) {
+        const vData = await vRes.json();
+        if (vData && vData.hash) liveHash = vData.hash;
+      }
+    } catch (_) {}
   }
+
+  const alreadyHasBundle = !!(window.EMBEDDED_LEAGUES && window.EMBEDDED_LEAGUES[leagueKey]);
+  if (alreadyHasBundle && (!liveHash || _loadedBundleVersions[leagueKey] === liveHash)) {
+    bindEmbeddedLeagueGlobals(leagueKey);
+    return true;
+  }
+
   return new Promise((resolve) => {
-    const src = `data/${leagueKey}/embedded_stats.js?v=20261214`;
+    const bust = liveHash || Date.now();
+    const src = `data/${leagueKey}/embedded_stats.js?v=${encodeURIComponent(bust)}`;
     const script = document.createElement('script');
     script.src = src;
     script.onload = () => {
+      if (liveHash) _loadedBundleVersions[leagueKey] = liveHash;
       bindEmbeddedLeagueGlobals(leagueKey);
       resolve(true);
     };
-    script.onerror = () => resolve(false);
+    script.onerror = () => {
+      bindEmbeddedLeagueGlobals(leagueKey);
+      resolve(alreadyHasBundle);
+    };
     document.head.appendChild(script);
   });
 }
@@ -1129,8 +1150,11 @@ async function loadMatchesRegistry(overrideView = null) {
   teamsDictionary = {};
   matchesIndex = [];
 
+  const bust = window.location.protocol === 'file:' ? '' : `?t=${Date.now()}`;
+  const fetchOpts = window.location.protocol === 'file:' ? undefined : { cache: 'no-store' };
+
   try {
-    const tRes = await fetch(`${dataDir}/teams.json`);
+    const tRes = await fetch(`${dataDir}/teams.json${bust}`, fetchOpts);
     if (tRes.ok) teamsDictionary = await tRes.json();
   } catch (e) {
     console.warn('Teams dictionary fetch warning:', e);
@@ -1140,7 +1164,7 @@ async function loadMatchesRegistry(overrideView = null) {
   }
 
   try {
-    const res = await fetch(`${dataDir}/matches.json`);
+    const res = await fetch(`${dataDir}/matches.json${bust}`, fetchOpts);
     if (res.ok) {
       matchesIndex = await res.json();
     }
@@ -1372,7 +1396,9 @@ async function loadMatchData(matchId) {
   showLoadingState();
 
   try {
-    const response = await fetch(fileUrl);
+    const bust = window.location.protocol === 'file:' ? '' : `?t=${Date.now()}`;
+    const fetchOpts = window.location.protocol === 'file:' ? undefined : { cache: 'no-store' };
+    const response = await fetch(`${fileUrl}${bust}`, fetchOpts);
     if (response.ok) {
       const data = await response.json();
       if (data && data.is_played !== false && data.player_stats) {

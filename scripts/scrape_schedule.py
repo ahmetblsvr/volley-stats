@@ -14,8 +14,79 @@ if hasattr(sys.stdout, 'buffer') and not getattr(sys.stdout, '_is_utf8_wrapped',
         pass
 
 
+HALL_NORMALIZE = {
+    "Sungurlu Mahmut Atalay": "Sungurlu Mahmut Atalay Spor Salonu",
+    "Gebze": "Gebze Spor Salonu",
+    "Şahinbey": "Şahinbey Spor Salonu",
+    "Şehit Mustafa Özel": "Şehit Mustafa Özel Spor Kompleksi",
+    "Alanya 100. Yıl Recep Hacıfazlıoğlu": "Alanya 100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+    "Prof. Dr. Veysel Eroğlu": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+    "TVF Atatürk Voleybol Kompleksi": "TVF Atatürk Voleybol Spor Kompleksi",
+    "Vakıfbank Spor Sarayı": "VakıfBank Spor Sarayı",
+    "Eczacıbaşı Spor Salonu": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+    "Cengiz Göllü Voleybol Salonu": "TVF Cengiz Göllü Voleybol Salonu",
+}
+
+HALL_CITY_HINTS = {
+    "VakıfBank Spor Sarayı": "İstanbul",
+    "TVF Burhan Felek Vestel Voleybol Salonu": "İstanbul",
+    "Kamil Ocak Spor Salonu": "Gaziantep",
+    "Şahinbey Spor Salonu": "Gaziantep",
+    "TVF Atatürk Voleybol Spor Kompleksi": "İzmir",
+    "TVF Ziraat Bankkart Voleybol Salonu": "Ankara",
+    "TVF Cengiz Göllü Voleybol Salonu": "Bursa",
+}
+
+
 def _norm_tr(s):
-    return (s or "").upper().replace("İ", "I").replace("I", "I").strip()
+    return (
+        (s or "")
+        .replace("İ", "I")
+        .replace("ı", "I")
+        .replace("i", "I")
+        .replace("Ş", "S")
+        .replace("ş", "S")
+        .replace("Ğ", "G")
+        .replace("ğ", "G")
+        .replace("Ü", "U")
+        .replace("ü", "U")
+        .replace("Ö", "O")
+        .replace("ö", "O")
+        .replace("Ç", "C")
+        .replace("ç", "C")
+        .upper()
+        .strip()
+    )
+
+
+def _clean_hall(hall_str):
+    s = (hall_str or "").strip()
+    if not s:
+        return ""
+    s = re.sub(r"^[A-ZÇĞİÖŞÜ\s]+\((.+)\)$", r"\1", s).strip()
+    return HALL_NORMALIZE.get(s, s)
+
+
+def _match_team_key(raw_name, sorted_team_keys):
+    nu = _norm_tr(raw_name)
+    if not nu:
+        return None
+    # 1. Exact normalized match
+    for k in sorted_team_keys:
+        if _norm_tr(k) == nu:
+            return k
+    # 2. Substring match on real team names (longest-first)
+    for k in sorted_team_keys:
+        ku = _norm_tr(k)
+        if ku in nu or nu in ku:
+            return k
+    # 3. Token overlap fallback (e.g. "AKEDAŞ ONİKİŞUBAT BELEDİYESPOR" vs "... BELEDİYE SPOR")
+    nu_compact = nu.replace(" ", "")
+    for k in sorted_team_keys:
+        ku_compact = _norm_tr(k).replace(" ", "")
+        if ku_compact in nu_compact or nu_compact in ku_compact:
+            return k
+    return None
 
 
 def scrape_full_schedule(league="sultanlar"):
@@ -45,20 +116,25 @@ def scrape_full_schedule(league="sultanlar"):
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+            locale="tr-TR",
         )
         page = context.new_page()
 
         urls = [
-            f"{base_url}/tr/results/",
-            f"{base_url}/tr/schedule/",
+            ("results", f"{base_url}/tr/results/"),
+            ("schedule", f"{base_url}/tr/schedule/"),
         ]
-        for url in urls:
+        for source_kind, url in urls:
             print(f"Navigating to {url} ...")
-            page.goto(url, wait_until="domcontentloaded", timeout=40000)
-            page.wait_for_timeout(4000)
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            try:
+                page.wait_for_selector('a[href*="/matches/"]', timeout=20000)
+            except Exception:
+                pass
+            page.wait_for_timeout(2000)
 
-            page_items = page.evaluate("""() => {
+            page_items = page.evaluate("""(sourceKind) => {
                 const items = [];
                 const links = Array.from(document.querySelectorAll('a[href*="/matches/"]'));
 
@@ -68,34 +144,46 @@ def scrape_full_schedule(league="sultanlar"):
                     if (!matchIdMatch) return;
                     const matchId = parseInt(matchIdMatch[1]);
 
-                    let container = link;
-                    for (let i = 0; i < 4; i++) {
-                        if (container.parentElement && container.parentElement !== document.body) {
-                            if (container.parentElement.innerText.length > 250) break;
-                            container = container.parentElement;
-                        }
-                    }
+                    const dayGroup = link.closest('.day-group');
+                    const dayLabel = dayGroup ? (dayGroup.querySelector('.day-label')?.innerText || '').trim() : '';
 
-                    let contextElem = container;
-                    let fullText = container.innerText || '';
-                    for (let k = 0; k < 6; k++) {
-                        if (contextElem.parentElement && contextElem.parentElement !== document.body) {
-                            contextElem = contextElem.parentElement;
-                            fullText = contextElem.innerText + "\\n" + fullText;
-                            if (fullText.length > 1500) break;
+                    const roundText = (link.querySelector('.round-box')?.innerText || '').trim();
+                    const locationText = (link.querySelector('.location-box')?.innerText || '').trim();
+                    const startDateText = (link.querySelector('.start-date')?.innerText || '').trim();
+
+                    const teamNames = Array.from(link.querySelectorAll('.teams .team .name'))
+                        .map(el => (el.innerText || '').trim())
+                        .filter(Boolean);
+
+                    const matchScores = Array.from(link.querySelectorAll('.match-score .set-score'))
+                        .map(el => (el.innerText || '').trim())
+                        .filter(s => /^\\d+$/.test(s));
+
+                    const setResults = Array.from(link.querySelectorAll('.sets-score .result')).map(res => {
+                        const pts = Array.from(res.querySelectorAll('.set-score'))
+                            .map(el => (el.innerText || '').trim());
+                        if (pts.length >= 2 && /^\\d+$/.test(pts[0]) && /^\\d+$/.test(pts[1])) {
+                            return `${pts[0]}-${pts[1]}`;
                         }
-                    }
+                        return null;
+                    }).filter(Boolean);
 
                     items.push({
+                        source: sourceKind,
                         match_id: matchId,
-                        href: href,
-                        cardText: container.innerText || '',
-                        fullText: fullText
+                        dayLabel,
+                        roundText,
+                        locationText,
+                        startDateText,
+                        teamNames,
+                        matchScores,
+                        setResults,
+                        cardText: (link.innerText || '').trim()
                     });
                 });
 
                 return items;
-            }""")
+            }""", source_kind)
             print(f"  -> Extracted {len(page_items)} cards from {url}")
             extracted_matches.extend(page_items)
 
@@ -103,11 +191,11 @@ def scrape_full_schedule(league="sultanlar"):
 
     print(f"Extracted {len(extracted_matches)} raw match link cards.")
 
-    # Pre-sort keys longest-first for reliable substring matching
     sorted_team_keys = sorted(team_meta.keys(), key=len, reverse=True)
     default_t1 = sorted_team_keys[0]
     default_t2 = sorted_team_keys[1] if len(sorted_team_keys) > 1 else default_t1
 
+    # Results come first so finished scores win over schedule entries if a match appears on both
     parsed_list = []
     seen_ids = set()
 
@@ -117,89 +205,64 @@ def scrape_full_schedule(league="sultanlar"):
             continue
         seen_ids.add(m_id)
 
-        lines = [l.strip() for l in item["cardText"].split("\n") if l.strip()]
-        full_lines = [l.strip() for l in item["fullText"].split("\n") if l.strip()]
+        r_match = re.search(r"(?:Round|Hafta)\s*(\d+)", item.get("roundText") or "", re.IGNORECASE)
+        round_str = r_match.group(1) if r_match else "1"
+        date_str = item.get("dayLabel") or ""
+        hall_str = item.get("locationText") or ""
+        time_match = item.get("startDateText") or ""
+        if time_match and not re.match(r"^\d{2}:\d{2}$", time_match):
+            tm = re.search(r"(\d{2}:\d{2})", time_match)
+            time_match = tm.group(1) if tm else ""
 
-        round_str = ""
-        date_str = ""
-        hall_str = ""
+        team_names = item.get("teamNames") or []
+        home_team_key = _match_team_key(team_names[0], sorted_team_keys) if len(team_names) > 0 else None
+        away_team_key = _match_team_key(team_names[1], sorted_team_keys) if len(team_names) > 1 else None
 
-        for fl in lines:
-            if "Round" in fl or "Hafta" in fl:
-                r_match = re.search(r"(?:Round|Hafta)\s*(\d+)", fl, re.IGNORECASE)
-                if r_match:
-                    round_str = r_match.group(1)
-            elif any(m in fl for m in ["Ekim", "Kasım", "Aralık", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs"]):
-                date_str = fl
-            elif any(h in fl for h in ["Salon", "Saray", "Kompleks"]):
-                hall_str = fl
+        # Safe fallback ONLY if DOM didn't have .teams .team .name (skip venue/round lines!)
+        if not home_team_key or not away_team_key:
+            fallback_teams = []
+            for l in (item.get("cardText") or "").split("\n"):
+                l = l.strip()
+                if not l or any(w in l for w in ["Salon", "Saray", "Kompleks", "Round", "Hafta", "View details"]):
+                    continue
+                k = _match_team_key(l, sorted_team_keys)
+                if k and k not in fallback_teams:
+                    fallback_teams.append(k)
+            if not home_team_key and len(fallback_teams) > 0:
+                home_team_key = fallback_teams[0]
+            if not away_team_key and len(fallback_teams) > 1:
+                away_team_key = fallback_teams[1]
 
-        if not round_str or not date_str:
-            for fl in full_lines:
-                if not round_str and ("Round" in fl or "Hafta" in fl):
-                    r_match = re.search(r"(?:Round|Hafta)\s*(\d+)", fl, re.IGNORECASE)
-                    if r_match:
-                        round_str = r_match.group(1)
-                if not date_str and any(m in fl for m in ["Ekim", "Kasım", "Aralık", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs"]) and len(fl) < 35:
-                    date_str = fl
-
-        teams_found = []
-        for l in lines:
-            lu = _norm_tr(l)
-            if len(lu) < 3:
-                continue
-            for k in sorted_team_keys:
-                ku = _norm_tr(k)
-                if ku in lu or lu in ku:
-                    if k not in teams_found:
-                        teams_found.append(k)
-                        break
-
-        home_team_key = teams_found[0] if len(teams_found) > 0 else default_t1
-        away_team_key = teams_found[1] if len(teams_found) > 1 else default_t2
-
-        digits = [l for l in lines if l.isdigit()]
-        time_match = next((l for l in lines if re.match(r"^\d{2}:\d{2}$", l)), "")
+        home_team_key = home_team_key or default_t1
+        away_team_key = away_team_key or default_t2
 
         is_played = False
         sets_home = 0
         sets_away = 0
-        set_scores = []
-
-        if len(digits) >= 2:
-            d0, d1 = int(digits[0]), int(digits[1])
+        set_scores = list(item.get("setResults") or [])
+        mscores = item.get("matchScores") or []
+        if len(mscores) >= 2:
+            d0, d1 = int(mscores[0]), int(mscores[1])
             if (d0 == 3 or d1 == 3) and (d0 + d1 <= 5):
                 is_played = True
                 sets_home = d0
                 sets_away = d1
-                if len(digits) >= 4:
-                    score_digits = [int(d) for d in digits[2:]]
-                    for i in range(0, len(score_digits) - 1, 2):
-                        set_scores.append(f"{score_digits[i]}-{score_digits[i+1]}")
 
         winner = "home" if sets_home > sets_away else ("away" if sets_away > sets_home else None)
 
-        tv_channel = ""
-        for l in lines + full_lines:
-            up = l.upper()
-            if "TRT" in up:
-                tv_channel = "TRT Spor Yıldız"
-                break
-            elif "TVF" in up or "YOUTUBE" in up:
-                tv_channel = "TVF Voleybol TV"
-                break
-            elif "BEIN" in up:
-                tv_channel = "beIN Sports"
-                break
-            elif "S SPORT" in up:
-                tv_channel = "S Sport Plus"
-                break
-
-        if not tv_channel:
-            if home_team_key in cfg["top_tv_teams"] or away_team_key in cfg["top_tv_teams"]:
-                tv_channel = "TRT Spor Yıldız"
-            else:
-                tv_channel = "TVF Voleybol TV"
+        card_up = (item.get("cardText") or "").upper()
+        if "TRT" in card_up:
+            tv_channel = "TRT Spor Yıldız"
+        elif "BEIN" in card_up:
+            tv_channel = "beIN Sports"
+        elif "S SPORT" in card_up:
+            tv_channel = "S Sport Plus"
+        elif "TVF" in card_up or "YOUTUBE" in card_up:
+            tv_channel = "TVF Voleybol TV"
+        elif home_team_key in cfg["top_tv_teams"] or away_team_key in cfg["top_tv_teams"]:
+            tv_channel = "TRT Spor Yıldız"
+        else:
+            tv_channel = "TVF Voleybol TV"
 
         home_meta = team_meta.get(home_team_key, {"full_name": home_team_key, "short_name": home_team_key[:12], "code": home_team_key[:3], "color": "#FFD700"})
         away_meta = team_meta.get(away_team_key, {"full_name": away_team_key, "short_name": away_team_key[:12], "code": away_team_key[:3], "color": "#00E5FF"})
@@ -212,12 +275,15 @@ def scrape_full_schedule(league="sultanlar"):
             try:
                 with open(stats_path, "r", encoding="utf-8") as sf:
                     st_data = json.load(sf)
-                    st_hall = (st_data.get("hall") or "").strip()
+                    st_hall = _clean_hall(st_data.get("hall") or "")
                     st_city = (st_data.get("city") or "").strip()
-                    if st_data.get("result"):
-                        winner = st_data["result"].get("winner", winner)
-                        sets_home = st_data["result"].get("sets_home", sets_home)
-                        sets_away = st_data["result"].get("sets_away", sets_away)
+                    st_res = st_data.get("result") or {}
+                    sh = int(st_res.get("sets_home") or 0)
+                    sa = int(st_res.get("sets_away") or 0)
+                    if max(sh, sa) >= 3:
+                        winner = st_res.get("winner", winner)
+                        sets_home = sh
+                        sets_away = sa
                         is_played = True
                         if st_data.get("sets"):
                             set_scores = [f"{s['score']['home']}-{s['score']['away']}" for s in st_data["sets"]]
@@ -227,13 +293,13 @@ def scrape_full_schedule(league="sultanlar"):
         processed = is_played and has_stats
 
         home_city, home_hall = team_venues.get(home_meta["code"], ("Türkiye", "Spor Salonu"))
-        clean_scraped_hall = re.sub(r"^[A-ZÇĞİÖŞÜ\s]+\((.+)\)$", r"\1", (hall_str or "").strip()).strip()
-        if st_hall and st_hall.lower() not in ("voleybol salonu", "spor salonu"):
-            final_hall = st_hall
-            final_city = st_city if (st_city and st_city != "Türkiye") else home_city
-        elif clean_scraped_hall and clean_scraped_hall.lower() not in ("voleybol salonu", "spor salonu"):
+        clean_scraped_hall = _clean_hall(hall_str)
+        if clean_scraped_hall and clean_scraped_hall.lower() not in ("voleybol salonu", "spor salonu"):
             final_hall = clean_scraped_hall
-            final_city = home_city
+            final_city = HALL_CITY_HINTS.get(final_hall, home_city)
+        elif st_hall and st_hall.lower() not in ("voleybol salonu", "spor salonu"):
+            final_hall = st_hall
+            final_city = st_city if (st_city and st_city != "Türkiye") else HALL_CITY_HINTS.get(final_hall, home_city)
         else:
             final_hall = home_hall
             final_city = home_city
@@ -291,12 +357,17 @@ def scrape_full_schedule(league="sultanlar"):
         if m_id not in matches_dict:
             matches_dict[m_id] = pm
         else:
-            if matches_dict[m_id].get("result", {}).get("is_played"):
-                pm["result"] = matches_dict[m_id]["result"]
-                pm["sets"] = matches_dict[m_id].get("sets", pm["sets"])
-                pm["stats_file"] = matches_dict[m_id].get("stats_file", pm["stats_file"])
-                pm["processed"] = matches_dict[m_id].get("processed", pm["processed"])
-            matches_dict[m_id].update(pm)
+            old = matches_dict[m_id]
+            # Keep existing TV channel if explicitly synced from TVF, unless newly played
+            if not pm["result"]["is_played"] and old.get("result", {}).get("is_played"):
+                sh = int(old["result"].get("sets_home") or 0)
+                sa = int(old["result"].get("sets_away") or 0)
+                if max(sh, sa) >= 3:
+                    pm["result"] = old["result"]
+                    pm["sets"] = old.get("sets", pm["sets"])
+                    pm["stats_file"] = old.get("stats_file", pm["stats_file"])
+                    pm["processed"] = old.get("processed", pm["processed"])
+            matches_dict[m_id] = pm
 
     final_matches = list(matches_dict.values())
 

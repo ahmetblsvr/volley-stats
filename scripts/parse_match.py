@@ -241,9 +241,9 @@ def build_output(match_meta):
         "round": match_meta.get("round", "1"),
         "match_number": match_meta.get("matchNumber"),
         "date": match_meta.get("startDate"),
-        "city": match_meta.get("city", "İstanbul"),
+        "city": match_meta.get("city") or "",
         "country": match_meta.get("country", "TUR"),
-        "hall": match_meta.get("hall", "Vakıfbank Spor Sarayı"),
+        "hall": match_meta.get("hall") or "",
         "home_team": {
             "code": home_team_raw.get("code"),
             "name": home_team_raw.get("name", "VAKIFBANK"),
