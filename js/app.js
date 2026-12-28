@@ -3859,9 +3859,8 @@ function openPlayerModal(p) {
   }
 
   const playerTeamCode = getTeamCode(teamMeta);
-  const teamColor = teamMeta.color || '#00F0FF';
-  const teamBadgeBg = 'rgba(0,240,255,0.15)';
-  const teamBadgeBorder = 'rgba(0,240,255,0.35)';
+  const teamBadgeBg = 'rgba(56, 189, 248, 0.16)';
+  const teamBadgeBorder = 'rgba(56, 189, 248, 0.45)';
 
   const wlVal = p.wl !== undefined ? p.wl : 0;
   const wlClass = wlVal > 0 ? 'pos' : (wlVal < 0 ? 'neg' : 'zero');
@@ -3874,7 +3873,7 @@ function openPlayerModal(p) {
       ${getTeamLogoHTML(teamMeta, 'md')}
       <div>
         <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-          <span class="player-number-badge" style="background:${teamBadgeBg}; color:${teamColor}; border:1px solid ${teamBadgeBorder}; font-size:1rem; padding:0.2rem 0.65rem; cursor:pointer;" onclick="selectAndLoadPlayer('${cleanPlayerName}', '${playerTeamCode}')" title="Tam Oyuncu Profiline Git">#${p.shirt}</span>
+          <span class="player-number-badge" style="background:${teamBadgeBg}; color:var(--accent-cyan); border:1.5px solid ${teamBadgeBorder}; font-size:1rem; padding:0.2rem 0.65rem; cursor:pointer;" onclick="selectAndLoadPlayer('${cleanPlayerName}', '${playerTeamCode}')" title="Tam Oyuncu Profiline Git">#${p.shirt}</span>
           <h3 style="font-family:var(--font-heading); font-size:1.45rem; font-weight:800; color:var(--text-primary); margin:0; cursor:pointer;" onclick="selectAndLoadPlayer('${cleanPlayerName}', '${playerTeamCode}')" title="${p.name} - Tam Oyuncu Profiline Git">
             <span style="border-bottom:1px dashed var(--accent-cyan);">${getPlayerShortName(p.name)}</span>
             <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:700; margin-left:0.4rem; font-family:var(--font-body);">Profil Sayfası →</span>

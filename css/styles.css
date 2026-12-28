@@ -23,19 +23,19 @@
   --border-red: #FF1E56;
 
   --text-primary: #F8FAFC;
-  --text-secondary: #94A3B8;
-  --text-muted: #64748B;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
   --text-dark: #0B0F19;
 
   /* Broadcast Accent Colors */
   --accent-gold: #FFC700;
   --accent-gold-gradient: linear-gradient(135deg, #FFC700 0%, #FF8800 100%);
-  --accent-cyan: #00F0FF;
-  --accent-cyan-gradient: linear-gradient(135deg, #00F0FF 0%, #0077FF 100%);
-  --accent-magenta: #FF1E56;
-  --accent-green: #00E676;
-  --accent-purple: #A855F7;
-  --accent-blue: #3B82F6;
+  --accent-cyan: #38BDF8;
+  --accent-cyan-gradient: linear-gradient(135deg, #38BDF8 0%, #2563EB 100%);
+  --accent-magenta: #FB7185;
+  --accent-green: #34D399;
+  --accent-purple: #C084FC;
+  --accent-blue: #60A5FA;
 
   --home-color: #FFC700;
   --away-color: #00F0FF;
@@ -448,9 +448,9 @@ body {
 }
 
 .hub-main-tabs .btn-filter.active {
-  background: var(--accent-blue);
+  background: #2563EB;
   color: #ffffff;
-  box-shadow: 0 2px 8px rgba(0, 102, 255, 0.25);
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.28);
 }
 
 /* ==========================================================================
@@ -1054,7 +1054,7 @@ body {
 }
 
 .tab-btn.active {
-  background: var(--accent-blue);
+  background: #2563EB;
   color: #FFFFFF;
 }
 
@@ -1148,10 +1148,10 @@ body {
 }
 
 .subtab-btn.active, .btn-filter.active {
-  background: var(--accent-blue);
+  background: #2563EB;
   color: #FFFFFF !important;
   font-weight: 700;
-  box-shadow: 0 3px 10px rgba(59, 130, 246, 0.35);
+  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.35);
   border-color: transparent;
 }
 
@@ -5587,10 +5587,10 @@ html, body {
 }
 
 .hub-round-pill.active {
-  background: var(--accent-blue);
-  border-color: var(--accent-blue);
+  background: #2563EB;
+  border-color: #2563EB;
   color: #FFFFFF;
-  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.28);
 }
 
 .hrp-cnt {
@@ -5603,7 +5603,7 @@ html, body {
 }
 
 .hub-round-pill.active .hrp-cnt {
-  background: rgba(255, 255, 255, 0.22);
+  background: rgba(15, 23, 42, 0.30);
   color: #FFFFFF;
 }
 
@@ -6190,10 +6190,10 @@ html, body {
 }
 
 .ls-cat-pill.active {
-  background: var(--accent-blue);
-  border-color: var(--accent-blue);
+  background: #2563EB;
+  border-color: #2563EB;
   color: #FFFFFF;
-  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.22);
+  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.25);
 }
 
 .ls-controls-row {
@@ -7205,9 +7205,9 @@ html, body {
 }
 
 .share-opt-btn.active {
-  background: var(--accent-blue);
+  background: #2563EB;
   color: #FFFFFF;
-  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.28);
 }
 
 .share-preview-stage {
